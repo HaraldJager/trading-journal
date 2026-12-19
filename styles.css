@@ -209,3 +209,7 @@ td.good { color: var(--good-text); } td.bad { color: var(--bad-text); }
 .toast { position: fixed; left: 50%; bottom: calc(86px + var(--safe-b)); transform: translateX(-50%); background: var(--surface-3); border: 1px solid var(--line-2); border-left: 2px solid var(--accent); padding: 10px 16px; border-radius: var(--r-sm); z-index: 60; font-size: 13px; box-shadow: 0 8px 24px rgba(0, 0, 0, .55); max-width: calc(100vw - 32px); }
 .back { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 13px; padding: 2px 0 14px; cursor: pointer; }
 .filters + h2 { margin-top: 0; }
+
+/* Bandeau de mise à jour (appli Android) */
+.update-bar { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 10px; background: var(--accent-bg); border: 1px solid var(--accent); border-radius: var(--r-sm); color: var(--text); font: inherit; font-size: 13px; padding: 10px 12px; margin-bottom: 14px; cursor: pointer; text-align: left; }
+.update-bar b { color: var(--accent); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }

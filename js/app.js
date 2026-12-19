@@ -81,7 +81,7 @@ function renderDashboard(view) {
   const m = compute(weeks);
   const tabsel = (name, opts, cur) => `<div class="tabsel" data-set="${name}">${opts.map(([v, l]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${l}</button>`).join('')}</div>`;
 
-  let html = `<div class="filters">
+  let html = `${UPD.available ? `<button class="update-bar" id="upd-bar"><span>Mise à jour disponible · build ${UPD.build}</span><b>Installer</b></button>` : ''}<div class="filters">
     ${tabsel('dashAccount', [['all', 'Tous'], ['demo', 'Démo'], ['real', 'Réel']], s.dashAccount)}
     ${tabsel('dashPeriod', [['all', 'Tout'], ['year', 'An'], ['12w', '12S'], ['4w', '4S']], s.dashPeriod)}
   </div>`;
@@ -113,6 +113,7 @@ function renderDashboard(view) {
   html += `<a class="more" href="#settings">Personnaliser l’accueil</a>`;
   view.innerHTML = html;
   bindSegs(view);
+  $('#upd-bar', view)?.addEventListener('click', installUpdate);
   charts.forEach((c) => drawChart(c.id, $('#d-' + c.id, view), m));
 }
 
@@ -567,8 +568,10 @@ function renderSettings(view) {
       <button class="btn secondary" id="install" ${installPrompt ? '' : 'hidden'}>Installer l’appli sur l’écran d’accueil</button>
       <div class="hint">Raccourcis : appui long sur l’icône de l’appli → « ${esc(s.symbolLabel)} sur TradingView » ou « Nouvelle semaine ». Tu peux glisser ces raccourcis sur l’écran d’accueil.</div>
       ${window.TJBridge ? '' : `<a class="btn secondary" href="https://github.com/HaraldJager/trading-journal/releases/download/apk/trading-journal.apk">Télécharger l’appli Android (avec widget)</a>`}
+      ${window.TJBridge?.appVersion ? `<button class="btn ${UPD.available ? '' : 'secondary'}" id="upd-btn">${UPD.available ? `Mettre à jour (build ${UPD.build})` : 'Rechercher une mise à jour'}</button>
+      <div class="hint">Appli Android · build ${window.TJBridge.appVersion()}${UPD.available === false ? ' · à jour' : ''}</div>` : ''}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.4 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.5 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -625,6 +628,13 @@ function renderSettings(view) {
   });
   $('#install', view).addEventListener('click', async () => { if (installPrompt) { installPrompt.prompt(); installPrompt = null; route(); } });
   $('#uninstall', view).addEventListener('click', uninstall);
+  $('#upd-btn', view)?.addEventListener('click', async () => {
+    if (UPD.available) return installUpdate();
+    toast('Recherche…');
+    await checkUpdate();
+    toast(UPD.available ? `Build ${UPD.build} disponible` : UPD.available === false ? 'L’appli est à jour' : 'Vérification impossible (hors ligne ?)');
+    route();
+  });
 }
 
 function download(name, content, type) {
@@ -650,6 +660,25 @@ async function uninstall() {
     <p><b style="color:var(--text)">Dernière étape :</b> Android n’autorise pas une appli web à retirer elle-même son icône. Fais un appui long sur l’icône « Trading Journal » puis <b style="color:var(--text)">Désinstaller</b> (ou « Supprimer »).</p></div>`;
 }
 
+// ---------- Mise à jour de l'appli Android (depuis les « Releases » GitHub) ----------
+const UPD = { available: null, build: null, url: null };
+async function checkUpdate() {
+  try {
+    const r = await fetch('https://api.github.com/repos/HaraldJager/trading-journal/releases/tags/apk', { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const rel = await r.json();
+    const build = +((rel.name || '').match(/build (\d+)/) || [])[1];
+    const asset = (rel.assets || []).find((a) => a.name.endsWith('.apk'));
+    if (!build || !asset) throw new Error('release incomplète');
+    Object.assign(UPD, { build, url: asset.browser_download_url, available: build > window.TJBridge.appVersion() });
+  } catch (e) { UPD.available = null; }
+  return UPD;
+}
+function installUpdate() {
+  if (!UPD.url) return;
+  window.TJBridge.installUpdate(UPD.url);
+}
+
 // ---------- Widget Android (étape 2) : publie un résumé si l'appli tourne dans le conteneur Android ----------
 function publishWidget() {
   if (!window.TJBridge?.updateWidget) return;
@@ -669,3 +698,5 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.ser
 refreshHeader();
 publishWidget();
 route();
+// Appli Android : vérifie au démarrage si une nouvelle version est publiée
+if (window.TJBridge?.appVersion) checkUpdate().then(() => { if (UPD.available && (location.hash || '#dashboard') === '#dashboard') route(); });

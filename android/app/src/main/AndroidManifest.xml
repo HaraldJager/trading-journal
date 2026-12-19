@@ -3,6 +3,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <application
         android:label="Trading Journal"
@@ -36,6 +37,8 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/market_info" />
         </receiver>
+
+        <receiver android:name=".Updater" android:exported="false" />
 
         <service android:name=".MarketJob" android:exported="false" android:permission="android.permission.BIND_JOB_SERVICE" />
     </application>

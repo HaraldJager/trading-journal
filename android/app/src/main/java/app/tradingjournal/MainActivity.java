@@ -146,6 +146,17 @@ public class MainActivity extends Activity {
             }
         }
 
+        /** Numéro de build installé (comparé à la dernière version publiée sur GitHub). */
+        @JavascriptInterface
+        public int appVersion() { return Updater.currentVersion(MainActivity.this); }
+
+        /** Télécharge le nouvel APK et l'installe par-dessus (données conservées). */
+        @JavascriptInterface
+        public void installUpdate(String url) {
+            if (url == null || !url.startsWith("https://github.com/HaraldJager/trading-journal/")) return;
+            Updater.install(MainActivity.this, url);
+        }
+
         /** Ouvre la fenêtre Android de désinstallation de l'appli (après effacement des données). */
         @JavascriptInterface
         public void uninstallApp() {
