@@ -47,7 +47,7 @@ function byPeriod(weeks, key, custom) {
 }
 
 // ---------- Routage ----------
-const TITLES = { dashboard: 'Accueil', saisie: 'Nouvelle semaine', historique: 'Historique', analyse: 'Analyse', news: 'Actualités', settings: 'Paramètres', position: 'Position ouverte' };
+const TITLES = { dashboard: 'Accueil', saisie: 'Nouvelle semaine', historique: 'Historique', analyse: 'Analyse', news: 'Actualités', settings: 'Paramètres' };
 function route() {
   hideTip();
   const [tab, arg] = (location.hash.slice(1) || 'dashboard').split('/');
@@ -57,7 +57,7 @@ function route() {
   $('#btn-settings').classList.toggle('on', name === 'settings');
   $('#title').textContent = arg && name === 'historique' ? 'Modifier la semaine' : TITLES[name];
   const view = $('#view-' + name);
-  ({ dashboard: renderDashboard, saisie: renderSaisie, historique: renderHistorique, analyse: renderAnalyse, news: renderNews, settings: renderSettings, position: renderPosition })[name](view, arg);
+  ({ dashboard: renderDashboard, saisie: renderSaisie, historique: renderHistorique, analyse: renderAnalyse, news: renderNews, settings: renderSettings })[name](view, arg);
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
@@ -515,32 +515,6 @@ function timeAgo(d) {
   return `il y a ${Math.round(m / 1440)} j`;
 }
 
-// ================= POSITION OUVERTE (widget Marché) =================
-function renderPosition(view) {
-  const p = { open: false, side: 'long', entry: null, perPoint: 1, ...store.settings.position };
-  const cur = store.settings.currency;
-  const num = (v) => parseFloat(String(v).replace(',', '.'));
-  view.innerHTML = `<button class="back" onclick="history.back()"><svg class="i"><use href="#i-back"/></svg>Retour</button>
-    <div class="card form" id="pform">
-      <label class="toggle full" style="padding-top:0"><span>Position ouverte<small>Le widget affiche alors le P&L en direct</small></span><input type="checkbox" name="open" ${p.open ? 'checked' : ''}></label>
-      <div class="full seg" id="side">${[['long', 'Achat'], ['short', 'Vente']].map(([v, l]) => `<button type="button" data-v="${v}" class="${p.side === v ? 'on' : ''}">${l}</button>`).join('')}</div>
-      <label class="f">Prix d’entrée<input name="entry" type="number" inputmode="decimal" step="any" value="${p.entry ?? ''}" placeholder="ex. 7312,5"></label>
-      <label class="f">Gain par point (${esc(cur)})<input name="perPoint" type="number" inputmode="decimal" step="any" value="${p.perPoint ?? 1}"></label>
-      <div class="hint full">Gain par point = ce que tu gagnes quand le marché bouge d’1 point en ta faveur (taille × valeur du point chez ton broker). TradingView ne partage pas tes positions avec d’autres applis : indique-la ici à l’ouverture et décoche à la clôture.</div>
-      <div class="btn-row"><button class="btn" id="save-pos" type="button">Enregistrer</button></div>
-    </div>`;
-  const f = $('#pform', view);
-  $('#side', f).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) f.querySelectorAll('#side button').forEach((x) => x.classList.toggle('on', x === b)); });
-  $('#save-pos', f).addEventListener('click', () => {
-    const entry = num(f.querySelector('[name=entry]').value);
-    const open = f.querySelector('[name=open]').checked;
-    if (open && !isFinite(entry)) { toast('Indique le prix d’entrée'); return; }
-    store.setSettings({ position: { open, side: $('#side .on', f).dataset.v, entry: isFinite(entry) ? entry : null, perPoint: num(f.querySelector('[name=perPoint]').value) || 1 } });
-    toast(open ? 'Position enregistrée' : 'Aucune position ouverte');
-    location.hash = '#settings';
-  });
-}
-
 // ================= PARAMÈTRES =================
 let installPrompt = null;
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; });
@@ -576,8 +550,8 @@ function renderSettings(view) {
       <label class="f">Unité de temps<select name="chartTf">${TF.map(([v, l]) => `<option value="${v}" ${s.chartTf === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       <label class="f">Actualisation auto<select name="autoRefresh">${[[0, 'Désactivée'], [15, '15 min'], [30, '30 min'], [60, '1 h']].map(([v, l]) => `<option value="${v}" ${+s.autoRefresh === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       <label class="f full">Écart avec ton broker (points)<input name="feedOffset" type="number" inputmode="decimal" step="any" value="${esc(s.feedOffset)}"></label>
-      <div class="hint full">Cours affiché = source + écart. Compare une fois avec ${esc(s.symbolLabel)} sur TradingView et note la différence (ex. -70) pour que prix et P&L collent à ton broker. Android limite l’actualisation automatique à 15 min minimum ; le bouton du widget actualise tout de suite.</div>
-      <div class="btn-row"><button class="btn" id="save-mkt" type="button">Enregistrer</button><a class="btn secondary" href="#position">Position ouverte</a></div>
+      <div class="hint full">Cours affiché = source + écart. Compare une fois avec ${esc(s.symbolLabel)} sur TradingView et note la différence (ex. -70) pour que le prix colle à ton broker. Android limite l’actualisation automatique à 15 min minimum ; le bouton du widget actualise tout de suite.</div>
+      <div class="btn-row"><button class="btn" id="save-mkt" type="button">Enregistrer</button></div>
     </div>
 
     <h2>Données</h2>
@@ -594,7 +568,7 @@ function renderSettings(view) {
       <div class="hint">Raccourcis : appui long sur l’icône de l’appli → « ${esc(s.symbolLabel)} sur TradingView » ou « Nouvelle semaine ». Tu peux glisser ces raccourcis sur l’écran d’accueil.</div>
       ${window.TJBridge ? '' : `<a class="btn secondary" href="https://github.com/HaraldJager/trading-journal/releases/download/apk/trading-journal.apk">Télécharger l’appli Android (avec widget)</a>`}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.3 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.4 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -686,7 +660,6 @@ function publishWidget() {
     capital: m.capitalNow ?? null, lastPnl: m.lastWeek?.pnl ?? null, lastDate: m.lastWeek?.date ?? null,
     totalPnl: m.totalPnl ?? null, winRate: m.winRate ?? null, discipline: m.discipline ?? null, account: s.defaultAccount,
     tvUrl: tvUrl(), feedSymbol: s.feedSymbol, feedOffset: +s.feedOffset || 0, chartTf: s.chartTf, autoRefresh: +s.autoRefresh || 0,
-    position: s.position?.open && s.position.entry ? { side: s.position.side, entry: +s.position.entry, perPoint: +s.position.perPoint || 1 } : null,
   }));
 }
 store.onChange(publishWidget);

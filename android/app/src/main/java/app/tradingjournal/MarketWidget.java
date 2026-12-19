@@ -35,7 +35,7 @@ import java.util.Date;
 import java.util.Locale;
 
 /**
- * Widget « Marché » : courbe du cours, prix actuel, P&L de la position ouverte,
+ * Widget « Marché » : courbe du cours, prix actuel, clôture précédente,
  * bouton d'actualisation et actualisation automatique (JobScheduler, 15 min minimum).
  */
 public class MarketWidget extends AppWidgetProvider {
@@ -101,12 +101,12 @@ public class MarketWidget extends AppWidgetProvider {
         return o != null ? o : settings(ctx).optString("chartTf", "5m");
     }
 
-    /** Réglages qui demandent de recharger le cours (source, unité de temps, écart, actualisation, position). */
+    /** Réglages qui demandent de recharger le cours (source, unité de temps, écart, actualisation). */
     static String marketKey(String json) {
         try {
             JSONObject j = new JSONObject(json);
             return j.optString("feedSymbol") + "|" + j.optString("chartTf") + "|" + j.optDouble("feedOffset", 0) + "|"
-                    + j.optInt("autoRefresh") + "|" + j.optString("position") + "|" + j.optString("tvUrl");
+                    + j.optInt("autoRefresh") + "|" + j.optString("tvUrl");
         } catch (Exception e) {
             return "";
         }
@@ -232,26 +232,15 @@ public class MarketWidget extends AppWidgetProvider {
                 v.setTextViewText(R.id.m_change, sign(ch) + num(Math.abs(ch), 2) + "  " + sign(ch) + num(Math.abs(ch / prev * 100), 2) + " %");
                 v.setTextColor(R.id.m_change, ch > 0 ? GOOD : ch < 0 ? BAD : TEXT2);
             }
-            JSONObject pos = s.optJSONObject("position");
-            Double entry = null;
-            if (pos != null) {
-                entry = pos.optDouble("entry");
-                boolean lng = !"short".equals(pos.optString("side"));
-                double pnl = (price - entry) * (lng ? 1 : -1) * pos.optDouble("perPoint", 1);
-                v.setTextViewText(R.id.m_bottom_l, (lng ? "ACHAT" : "VENTE") + " @ " + num(entry, 2));
-                v.setTextViewText(R.id.m_bottom_v, sign(pnl) + num(Math.abs(pnl), 2) + " " + cur);
-                v.setTextColor(R.id.m_bottom_v, pnl > 0 ? GOOD : pnl < 0 ? BAD : TEXT);
-            } else {
-                v.setTextViewText(R.id.m_bottom_l, "AUCUNE POSITION");
-                v.setTextViewText(R.id.m_bottom_v, "Clôture préc. " + (Double.isNaN(prev) ? "—" : num(prev, 2)));
-                v.setTextColor(R.id.m_bottom_v, TEXT2);
-            }
+            v.setTextViewText(R.id.m_bottom_l, "CLÔTURE PRÉCÉDENTE");
+            v.setTextViewText(R.id.m_bottom_v, Double.isNaN(prev) ? "—" : num(prev, 2));
+            v.setTextColor(R.id.m_bottom_v, TEXT);
             long t = d.optLong("marketTime", 0) * 1000;
             String time = new SimpleDateFormat("HH:mm", Locale.FRANCE).format(new Date(t > 0 ? t : d.optLong("fetchedAt")));
             v.setTextViewText(R.id.m_time, (err != null ? "hors ligne · " : "") + time);
             try {
                 JSONArray pts = d.getJSONArray("points");
-                v.setImageViewBitmap(R.id.m_chart, chart(ctx, id, pts, offset, entry, prev));
+                v.setImageViewBitmap(R.id.m_chart, chart(ctx, id, pts, offset, prev));
             } catch (Exception ignored) { }
         }
 
@@ -263,14 +252,11 @@ public class MarketWidget extends AppWidgetProvider {
                 new Intent(ctx, MarketWidget.class).setAction(ACTION_REFRESH), flags));
         v.setOnClickPendingIntent(R.id.m_tf, PendingIntent.getBroadcast(ctx, 12,
                 new Intent(ctx, MarketWidget.class).setAction(ACTION_TF), flags));
-        v.setOnClickPendingIntent(R.id.m_bottom, PendingIntent.getActivity(ctx, 13,
-                new Intent(ctx, MainActivity.class).putExtra("hash", "#position")
-                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP), flags));
         return v;
     }
 
-    /** Dessine la courbe (ligne ambre + dégradé, ligne d'entrée de la position, clôture précédente). */
-    static Bitmap chart(Context ctx, int id, JSONArray pts, double offset, Double entry, double prev) throws Exception {
+    /** Dessine la courbe (ligne ambre + dégradé, clôture précédente en pointillés). */
+    static Bitmap chart(Context ctx, int id, JSONArray pts, double offset, double prev) throws Exception {
         DisplayMetrics dm = ctx.getResources().getDisplayMetrics();
         Bundle o = AppWidgetManager.getInstance(ctx).getAppWidgetOptions(id);
         int wDp = Math.max(160, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, 300));
@@ -282,7 +268,6 @@ public class MarketWidget extends AppWidgetProvider {
         int n = pts.length();
         double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
         for (int i = 0; i < n; i++) { double y = pts.getDouble(i) + offset; lo = Math.min(lo, y); hi = Math.max(hi, y); }
-        if (entry != null && !entry.isNaN()) { lo = Math.min(lo, entry); hi = Math.max(hi, entry); }
         double span = hi - lo == 0 ? 1 : hi - lo;
         float pad = 4 * scale;
         float[] xs = new float[n], ys = new float[n];
@@ -314,11 +299,6 @@ public class MarketWidget extends AppWidgetProvider {
         stroke.setStrokeJoin(Paint.Join.ROUND);
         stroke.setColor(ACCENT);
         c.drawPath(line, stroke);
-        if (entry != null && !entry.isNaN()) {
-            float y = (float) (pad + (h - 2 * pad) * (1 - (entry - lo) / span));
-            dash.setColor(TEXT2);
-            c.drawLine(0, y, w, y, dash);
-        }
         Paint dot = new Paint(Paint.ANTI_ALIAS_FLAG);
         dot.setColor(ACCENT);
         float r = 3.5f * scale;

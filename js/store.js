@@ -18,7 +18,6 @@ export const DEFAULT_SETTINGS = {
   feedOffset: 0,            // écart en points entre ce cours et celui du broker (ajouté au cours affiché)
   chartTf: '5m',            // unité de temps de la courbe
   autoRefresh: 15,          // minutes entre deux actualisations automatiques (0 = désactivée)
-  position: { open: false, side: 'long', entry: null, perPoint: 1 }, // position ouverte saisie à la main
 };
 
 function load() {

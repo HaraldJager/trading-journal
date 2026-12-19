@@ -13,5 +13,5 @@
     <color name="text2">#8D8D93</color>
     <color name="text3">#5C5C63</color>
     <string name="widget_desc">Capital, P&amp;L et accès direct à TradingView</string>
-    <string name="market_desc">Courbe du marché, prix et P&amp;L de ta position en direct</string>
+    <string name="market_desc">Courbe du marché et prix en direct</string>
 </resources>
