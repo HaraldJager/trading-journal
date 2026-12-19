@@ -260,6 +260,12 @@ public class MarketWidget extends AppWidgetProvider {
         int w = (int) ((wDp - 24) * scale), h = (int) (Math.max(24, hDp - 112) * scale);
         Bitmap bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
         Canvas c = new Canvas(bmp);
+        // Seulement les dernières bougies : environ 1 pour 4 dp de largeur (≈ 36 en 2x2), pour une courbe lisible
+        int keep = Math.max(24, Math.min(90, (wDp - 24) / 4));
+        int total = pts.length(), first = Math.max(0, total - keep);
+        JSONArray tail = new JSONArray();
+        for (int i = first; i < total; i++) tail.put(pts.getDouble(i));
+        pts = tail;
         int n = pts.length();
         double lo = Double.MAX_VALUE, hi = -Double.MAX_VALUE;
         for (int i = 0; i < n; i++) { double y = pts.getDouble(i) + offset; lo = Math.min(lo, y); hi = Math.max(hi, y); }
