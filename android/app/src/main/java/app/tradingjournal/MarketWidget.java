@@ -220,21 +220,16 @@ public class MarketWidget extends AppWidgetProvider {
         if (d == null) {
             v.setTextViewText(R.id.m_price, "—");
             v.setTextViewText(R.id.m_change, "");
-            v.setTextViewText(R.id.m_bottom_l, err != null ? err.toUpperCase(Locale.FRANCE) : "CHARGEMENT");
-            v.setTextViewText(R.id.m_bottom_v, "");
-            v.setTextViewText(R.id.m_time, "");
+            v.setTextViewText(R.id.m_time, err != null ? err : "Chargement…");
         } else {
             double price = d.optDouble("price") + offset;
             double prev = d.optDouble("prevClose") + offset;
             v.setTextViewText(R.id.m_price, num(price, 2));
             if (!Double.isNaN(prev) && prev != 0) {
                 double ch = price - prev;
-                v.setTextViewText(R.id.m_change, sign(ch) + num(Math.abs(ch), 2) + "  " + sign(ch) + num(Math.abs(ch / prev * 100), 2) + " %");
+                v.setTextViewText(R.id.m_change, sign(ch) + num(Math.abs(ch / prev * 100), 2) + " %  " + sign(ch) + num(Math.abs(ch), 1));
                 v.setTextColor(R.id.m_change, ch > 0 ? GOOD : ch < 0 ? BAD : TEXT2);
             }
-            v.setTextViewText(R.id.m_bottom_l, "CLÔTURE PRÉCÉDENTE");
-            v.setTextViewText(R.id.m_bottom_v, Double.isNaN(prev) ? "—" : num(prev, 2));
-            v.setTextColor(R.id.m_bottom_v, TEXT);
             long t = d.optLong("marketTime", 0) * 1000;
             String time = new SimpleDateFormat("HH:mm", Locale.FRANCE).format(new Date(t > 0 ? t : d.optLong("fetchedAt")));
             v.setTextViewText(R.id.m_time, (err != null ? "hors ligne · " : "") + time);
@@ -259,10 +254,10 @@ public class MarketWidget extends AppWidgetProvider {
     static Bitmap chart(Context ctx, int id, JSONArray pts, double offset, double prev) throws Exception {
         DisplayMetrics dm = ctx.getResources().getDisplayMetrics();
         Bundle o = AppWidgetManager.getInstance(ctx).getAppWidgetOptions(id);
-        int wDp = Math.max(160, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, 300));
-        int hDp = Math.max(160, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 180));
+        int wDp = Math.max(110, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, 170));
+        int hDp = Math.max(110, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 170));
         float scale = Math.min(dm.density, 2.5f);
-        int w = (int) ((wDp - 28) * scale), h = (int) (Math.max(40, hDp - 128) * scale);
+        int w = (int) ((wDp - 24) * scale), h = (int) (Math.max(24, hDp - 112) * scale);
         Bitmap bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
         Canvas c = new Canvas(bmp);
         int n = pts.length();
