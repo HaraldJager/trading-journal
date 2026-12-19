@@ -114,8 +114,11 @@ public class MainActivity extends Activity {
     class Bridge {
         @JavascriptInterface
         public void updateWidget(String json) {
+            String old = getSharedPreferences(WidgetProvider.PREFS, MODE_PRIVATE).getString("data", "");
             getSharedPreferences(WidgetProvider.PREFS, MODE_PRIVATE).edit().putString("data", json).apply();
             WidgetProvider.refresh(getApplicationContext());
+            if (!MarketWidget.marketKey(json).equals(MarketWidget.marketKey(old))) MarketWidget.onSettingsChanged(getApplicationContext());
+            else MarketWidget.renderAll(getApplicationContext());
         }
 
         @JavascriptInterface

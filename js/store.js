@@ -13,6 +13,12 @@ export const DEFAULT_SETTINGS = {
   disciplineThreshold: 0.8,
   hidden: {},               // id d'indicateur -> true si masqué sur le dashboard
   newsTv: true,             // widgets TradingView dans l'onglet actualités
+  // Widget « Marché » (appli Android)
+  feedSymbol: 'ES=F',       // cours Yahoo Finance : ES=F (contrat à terme, ~24 h/24) ou ^GSPC (indice, séance US)
+  feedOffset: 0,            // écart en points entre ce cours et celui du broker (ajouté au cours affiché)
+  chartTf: '5m',            // unité de temps de la courbe
+  autoRefresh: 15,          // minutes entre deux actualisations automatiques (0 = désactivée)
+  position: { open: false, side: 'long', entry: null, perPoint: 1 }, // position ouverte saisie à la main
 };
 
 function load() {

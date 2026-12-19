@@ -20,7 +20,8 @@ function toast(msg) {
 }
 
 // ---------- Liens TradingView / broker ----------
-export const tvUrl = () => `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(store.settings.symbol)}`;
+const TF = [['1m', '1 min', '1'], ['5m', '5 min', '5'], ['15m', '15 min', '15'], ['30m', '30 min', '30'], ['1h', '1 h', '60'], ['1d', '1 jour', 'D'], ['1wk', '1 sem.', 'W']];
+export const tvUrl = () => `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(store.settings.symbol)}&interval=${(TF.find((t) => t[0] === store.settings.chartTf) || TF[1])[2]}`;
 const brokerUrl = () => store.settings.brokerUrl || tvUrl();
 function refreshHeader() {
   $('#tv-link').href = brokerUrl();
@@ -46,7 +47,7 @@ function byPeriod(weeks, key, custom) {
 }
 
 // ---------- Routage ----------
-const TITLES = { dashboard: 'Accueil', saisie: 'Nouvelle semaine', historique: 'Historique', analyse: 'Analyse', news: 'Actualités', settings: 'Paramètres' };
+const TITLES = { dashboard: 'Accueil', saisie: 'Nouvelle semaine', historique: 'Historique', analyse: 'Analyse', news: 'Actualités', settings: 'Paramètres', position: 'Position ouverte' };
 function route() {
   hideTip();
   const [tab, arg] = (location.hash.slice(1) || 'dashboard').split('/');
@@ -56,7 +57,7 @@ function route() {
   $('#btn-settings').classList.toggle('on', name === 'settings');
   $('#title').textContent = arg && name === 'historique' ? 'Modifier la semaine' : TITLES[name];
   const view = $('#view-' + name);
-  ({ dashboard: renderDashboard, saisie: renderSaisie, historique: renderHistorique, analyse: renderAnalyse, news: renderNews, settings: renderSettings })[name](view, arg);
+  ({ dashboard: renderDashboard, saisie: renderSaisie, historique: renderHistorique, analyse: renderAnalyse, news: renderNews, settings: renderSettings, position: renderPosition })[name](view, arg);
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
@@ -478,22 +479,23 @@ async function renderNews(view) {
   if (N.err || !N.data) {
     html += `<div class="card"><b>Actualités indisponibles</b><p class="hint">Le fichier des news n’a pas pu être chargé (${esc(N.err)}). Il est mis à jour automatiquement toutes les heures une fois l’appli en ligne.</p></div>`;
   } else {
-    const items = N.data.items;
-    const bull = items.filter((i) => i.sentiment === 'bull').length, bear = items.filter((i) => i.sentiment === 'bear').length, neu = items.length - bull - bear;
+    // Les news neutres ne sont pas affichées : seules les haussières et les baissières comptent
+    const items = N.data.items.filter((i) => i.sentiment !== 'neutral');
+    const bull = items.filter((i) => i.sentiment === 'bull').length, bear = items.length - bull;
     const net = bull - bear;
-    const overall = net > 1 ? ['up', 'Plutôt haussier'] : net < -1 ? ['down', 'Plutôt baissier'] : ['flat', 'Neutre'];
+    const overall = net > 1 ? ['up', 'Plutôt haussier'] : net < -1 ? ['down', 'Plutôt baissier'] : ['flat', 'Équilibré'];
     const age = Math.round((Date.now() - new Date(N.data.generatedAt)) / 60000);
     html += `<div class="hero" style="margin-bottom:22px"><div class="lbl" style="display:flex;justify-content:space-between">Sentiment · ${esc(s.symbolLabel || 'S&P 500')}<button id="news-refresh" class="tabsel" style="background:none;border:0;color:var(--accent);font:inherit;font-size:11px;letter-spacing:.08em;cursor:pointer;padding:0">ACTUALISER</button></div>
       <div class="verdict ${overall[0]}">${overall[1]}</div>
-      <div class="gauge"><div style="flex:${bull};background:var(--good-text)"></div><div style="flex:${neu};background:var(--line-2)"></div><div style="flex:${bear};background:var(--bad-text)"></div></div>
-      <div class="legend"><span><i style="background:var(--good-text)"></i>${bull} haussières</span><span><i style="background:var(--line-2)"></i>${neu} neutres</span><span><i style="background:var(--bad-text)"></i>${bear} baissières</span></div>
+      <div class="gauge"><div style="flex:${bull};background:var(--good-text)"></div><div style="flex:${bear};background:var(--bad-text)"></div></div>
+      <div class="legend"><span><i style="background:var(--good-text)"></i>${bull} haussières</span><span><i style="background:var(--bad-text)"></i>${bear} baissières</span></div>
       <p class="hint" style="margin:10px 0 0">Il y a ${age < 60 ? age + ' min' : Math.round(age / 60) + ' h'} · analyse par mots-clés, indicative.</p></div>`;
     const cats = ['Toutes', ...new Set(items.map((i) => i.category))];
     html += `<div class="chips" id="n-sent">${[['all', 'Toutes'], ['bull', 'Haussières'], ['bear', 'Baissières']].map(([v, l]) => `<button data-v="${v}" class="${N.sent === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
     html += `<div class="chips" id="n-cat">${cats.map((c) => `<button data-v="${esc(c)}" class="${N.cat === c ? 'on' : ''}">${esc(c)}</button>`).join('')}</div>`;
     const list = items.filter((i) => (N.cat === 'Toutes' || i.category === N.cat) && (N.sent === 'all' || i.sentiment === N.sent));
     html += list.length ? `<div class="list">${list.map((i) => `<a class="news ${i.sentiment}" href="${esc(i.link)}" target="_blank" rel="noopener"><div class="n-t">${esc(i.title)}</div>
-      <div class="n-m"><span class="n-s">${i.sentiment === 'bull' ? 'Haussier' : i.sentiment === 'bear' ? 'Baissier' : 'Neutre'}</span><span>${esc(i.category)}</span><span>${esc(i.source || '')}</span><span>${timeAgo(i.date)}</span></div></a>`).join('')}</div>` : '<div class="empty">Aucune news pour ce filtre.</div>';
+      <div class="n-m"><span class="n-s">${i.sentiment === 'bull' ? 'Haussier' : 'Baissier'}</span><span>${esc(i.category)}</span><span>${esc(i.source || '')}</span><span>${timeAgo(i.date)}</span></div></a>`).join('')}</div>` : '<div class="empty">Aucune news pour ce filtre.</div>';
   }
   if (s.newsTv) html += `<h2>Calendrier économique (US)</h2><div class="tv-embed" id="tv-cal"></div><h2>Fil TradingView · ${esc(s.symbol)}</h2><div class="tv-embed" id="tv-tl"></div>`;
   view.innerHTML = html;
@@ -511,6 +513,32 @@ function timeAgo(d) {
   if (m < 60) return `il y a ${m} min`;
   if (m < 1440) return `il y a ${Math.round(m / 60)} h`;
   return `il y a ${Math.round(m / 1440)} j`;
+}
+
+// ================= POSITION OUVERTE (widget Marché) =================
+function renderPosition(view) {
+  const p = { open: false, side: 'long', entry: null, perPoint: 1, ...store.settings.position };
+  const cur = store.settings.currency;
+  const num = (v) => parseFloat(String(v).replace(',', '.'));
+  view.innerHTML = `<button class="back" onclick="history.back()"><svg class="i"><use href="#i-back"/></svg>Retour</button>
+    <div class="card form" id="pform">
+      <label class="toggle full" style="padding-top:0"><span>Position ouverte<small>Le widget affiche alors le P&L en direct</small></span><input type="checkbox" name="open" ${p.open ? 'checked' : ''}></label>
+      <div class="full seg" id="side">${[['long', 'Achat'], ['short', 'Vente']].map(([v, l]) => `<button type="button" data-v="${v}" class="${p.side === v ? 'on' : ''}">${l}</button>`).join('')}</div>
+      <label class="f">Prix d’entrée<input name="entry" type="number" inputmode="decimal" step="any" value="${p.entry ?? ''}" placeholder="ex. 7312,5"></label>
+      <label class="f">Gain par point (${esc(cur)})<input name="perPoint" type="number" inputmode="decimal" step="any" value="${p.perPoint ?? 1}"></label>
+      <div class="hint full">Gain par point = ce que tu gagnes quand le marché bouge d’1 point en ta faveur (taille × valeur du point chez ton broker). TradingView ne partage pas tes positions avec d’autres applis : indique-la ici à l’ouverture et décoche à la clôture.</div>
+      <div class="btn-row"><button class="btn" id="save-pos" type="button">Enregistrer</button></div>
+    </div>`;
+  const f = $('#pform', view);
+  $('#side', f).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) f.querySelectorAll('#side button').forEach((x) => x.classList.toggle('on', x === b)); });
+  $('#save-pos', f).addEventListener('click', () => {
+    const entry = num(f.querySelector('[name=entry]').value);
+    const open = f.querySelector('[name=open]').checked;
+    if (open && !isFinite(entry)) { toast('Indique le prix d’entrée'); return; }
+    store.setSettings({ position: { open, side: $('#side .on', f).dataset.v, entry: isFinite(entry) ? entry : null, perPoint: num(f.querySelector('[name=perPoint]').value) || 1 } });
+    toast(open ? 'Position enregistrée' : 'Aucune position ouverte');
+    location.hash = '#settings';
+  });
 }
 
 // ================= PARAMÈTRES =================
@@ -541,6 +569,17 @@ function renderSettings(view) {
       <div class="btn-row"><button class="btn" id="save-set" type="button">Enregistrer</button><a class="btn secondary" style="text-align:center;text-decoration:none" href="${esc(tvUrl())}" target="_blank" rel="noopener">Tester le lien</a></div>
     </div>
 
+    <h2>Widget Marché <small>appli Android</small></h2>
+    <div class="card form">
+      <label class="f full">Source du cours<select name="feedSymbol">
+        ${[['ES=F', 'S&P 500 futures (ES=F) · presque 24 h/24, jusqu’à 10 min de retard'], ['^GSPC', 'Indice S&P 500 (^GSPC) · séance US seulement'], ['NQ=F', 'Nasdaq 100 futures (NQ=F)'], ['YM=F', 'Dow Jones futures (YM=F)']].map(([v, l]) => `<option value="${v}" ${s.feedSymbol === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="f">Unité de temps<select name="chartTf">${TF.map(([v, l]) => `<option value="${v}" ${s.chartTf === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="f">Actualisation auto<select name="autoRefresh">${[[0, 'Désactivée'], [15, '15 min'], [30, '30 min'], [60, '1 h']].map(([v, l]) => `<option value="${v}" ${+s.autoRefresh === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="f full">Écart avec ton broker (points)<input name="feedOffset" type="number" inputmode="decimal" step="any" value="${esc(s.feedOffset)}"></label>
+      <div class="hint full">Cours affiché = source + écart. Compare une fois avec ${esc(s.symbolLabel)} sur TradingView et note la différence (ex. -70) pour que prix et P&L collent à ton broker. Android limite l’actualisation automatique à 15 min minimum ; le bouton du widget actualise tout de suite.</div>
+      <div class="btn-row"><button class="btn" id="save-mkt" type="button">Enregistrer</button><a class="btn secondary" href="#position">Position ouverte</a></div>
+    </div>
+
     <h2>Données</h2>
     <div class="card stack">
       <div class="hint">${store.weeks.length} semaine(s) enregistrée(s), stockées uniquement sur ce téléphone.</div>
@@ -555,7 +594,7 @@ function renderSettings(view) {
       <div class="hint">Raccourcis : appui long sur l’icône de l’appli → « ${esc(s.symbolLabel)} sur TradingView » ou « Nouvelle semaine ». Tu peux glisser ces raccourcis sur l’écran d’accueil.</div>
       ${window.TJBridge ? '' : `<a class="btn secondary" href="https://github.com/HaraldJager/trading-journal/releases/download/apk/trading-journal.apk">Télécharger l’appli Android (avec widget)</a>`}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.2 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.3 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -579,6 +618,12 @@ function renderSettings(view) {
     refreshHeader();
     toast('Paramètres enregistrés');
     route();
+  });
+  $('#save-mkt', view).addEventListener('click', () => {
+    const g = (n) => $(`[name="${n}"]`, view);
+    store.setSettings({ feedSymbol: g('feedSymbol').value, chartTf: g('chartTf').value, autoRefresh: +g('autoRefresh').value, feedOffset: +g('feedOffset').value || 0 });
+    refreshHeader();
+    toast('Widget Marché mis à jour');
   });
   $('#imp', view).addEventListener('change', async (e) => {
     const f = e.target.files[0]; if (!f) return;
@@ -640,6 +685,8 @@ function publishWidget() {
     symbol: s.symbol, label: s.symbolLabel, url: brokerUrl(), currency: s.currency,
     capital: m.capitalNow ?? null, lastPnl: m.lastWeek?.pnl ?? null, lastDate: m.lastWeek?.date ?? null,
     totalPnl: m.totalPnl ?? null, winRate: m.winRate ?? null, discipline: m.discipline ?? null, account: s.defaultAccount,
+    tvUrl: tvUrl(), feedSymbol: s.feedSymbol, feedOffset: +s.feedOffset || 0, chartTf: s.chartTf, autoRefresh: +s.autoRefresh || 0,
+    position: s.position?.open && s.position.entry ? { side: s.position.side, entry: +s.position.entry, perPoint: +s.position.perPoint || 1 } : null,
   }));
 }
 store.onChange(publishWidget);
