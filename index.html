@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Trading Journal</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="icons/icon-192.png" alt=""><span id="title">Dashboard</span></div>
+    <div class="top-actions">
+      <a id="tv-link" class="pill" href="#" target="_blank" rel="noopener">📈 <span id="tv-symbol">US500</span></a>
+      <button id="btn-settings" class="icon-btn" aria-label="Paramètres">⚙️</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-dashboard" class="view"></section>
+    <section id="view-saisie" class="view" hidden></section>
+    <section id="view-historique" class="view" hidden></section>
+    <section id="view-analyse" class="view" hidden></section>
+    <section id="view-news" class="view" hidden></section>
+    <section id="view-settings" class="view" hidden></section>
+  </main>
+
+  <nav class="tabs">
+    <a href="#dashboard" data-tab="dashboard"><span>🏠</span>Dashboard</a>
+    <a href="#saisie" data-tab="saisie"><span>➕</span>Saisie</a>
+    <a href="#historique" data-tab="historique"><span>🗂️</span>Historique</a>
+    <a href="#analyse" data-tab="analyse"><span>📊</span>Analyse</a>
+    <a href="#news" data-tab="news"><span>📰</span>News</a>
+  </nav>
+
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

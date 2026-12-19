@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ouverture…</title>
+  <style>body{background:#0b0b0b;color:#9c9c9c;font:15px system-ui;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}</style>
+</head>
+<body>
+  Ouverture de TradingView…
+  <script>
+    // Raccourci : ouvre le symbole (ou le broker) enregistré dans les paramètres
+    let s = {};
+    try { s = JSON.parse(localStorage.getItem('tj.v1')).settings || {}; } catch (e) {}
+    const symbol = s.symbol || 'ICMARKETS:US500';
+    const tv = 'https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(symbol);
+    const to = new URLSearchParams(location.search).get('to');
+    location.replace(to === 'broker' && s.brokerUrl ? s.brokerUrl : tv);
+  </script>
+</body>
+</html>

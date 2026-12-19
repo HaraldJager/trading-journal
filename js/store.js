@@ -1,0 +1,138 @@
+// Stockage local (uniquement sur le téléphone) : localStorage
+const KEY = 'tj.v1';
+
+export const DEFAULT_SETTINGS = {
+  currency: '€',
+  symbol: 'ICMARKETS:US500',
+  symbolLabel: 'US500',
+  brokerName: 'TradingView Paper Trading',
+  brokerUrl: '',            // vide = même lien que TradingView
+  defaultAccount: 'demo',   // compte utilisé par défaut pour une nouvelle semaine
+  dashAccount: 'all',       // filtre du dashboard : all | demo | real
+  dashPeriod: 'all',        // all | year | 12w | 26w
+  disciplineThreshold: 0.8,
+  hidden: {},               // id d'indicateur -> true si masqué sur le dashboard
+  newsTv: true,             // widgets TradingView dans l'onglet actualités
+};
+
+function load() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(KEY));
+    if (raw && Array.isArray(raw.weeks)) {
+      return { weeks: raw.weeks, settings: { ...DEFAULT_SETTINGS, ...raw.settings } };
+    }
+  } catch (e) { /* données illisibles : on repart de zéro */ }
+  return { weeks: [], settings: { ...DEFAULT_SETTINGS } };
+}
+
+const state = load();
+const listeners = new Set();
+
+function persist() {
+  localStorage.setItem(KEY, JSON.stringify(state));
+  listeners.forEach((fn) => fn(state));
+}
+
+export const store = {
+  get weeks() { return [...state.weeks].sort((a, b) => a.date.localeCompare(b.date)); },
+  get settings() { return state.settings; },
+  onChange(fn) { listeners.add(fn); },
+
+  upsertWeek(week, { propagate = false } = {}) {
+    if (!week.id) week.id = 'w' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    const i = state.weeks.findIndex((w) => w.id === week.id);
+    if (i >= 0) state.weeks[i] = week; else state.weeks.push(week);
+    if (propagate) propagateCapital(week.id);
+    persist();
+    return week;
+  },
+  deleteWeek(id) {
+    state.weeks = state.weeks.filter((w) => w.id !== id);
+    persist();
+  },
+  replaceAll(weeks) {
+    state.weeks = weeks;
+    persist();
+  },
+  mergeWeeks(weeks) {
+    // Fusion par date : une semaine importée remplace celle de la même date
+    for (const w of weeks) {
+      const i = state.weeks.findIndex((x) => x.date === w.date);
+      if (i >= 0) state.weeks[i] = { ...w, id: state.weeks[i].id };
+      else state.weeks.push({ ...w, id: w.id || 'w' + Math.random().toString(36).slice(2, 10) });
+    }
+    persist();
+  },
+  setSettings(patch) {
+    Object.assign(state.settings, patch);
+    persist();
+  },
+  exportJson() {
+    return JSON.stringify({ app: 'trading-journal', version: 1, exportedAt: new Date().toISOString(), ...state }, null, 2);
+  },
+  importJson(text) {
+    const data = JSON.parse(text);
+    if (!Array.isArray(data.weeks)) throw new Error('Fichier invalide : pas de semaines trouvées.');
+    state.weeks = data.weeks.map(sanitizeWeek);
+    if (data.settings) state.settings = { ...DEFAULT_SETTINGS, ...data.settings };
+    persist();
+  },
+};
+
+// Recalcule le capital de début des semaines suivantes du même compte
+function propagateCapital(fromId) {
+  const sorted = [...state.weeks].sort((a, b) => a.date.localeCompare(b.date));
+  const start = sorted.findIndex((w) => w.id === fromId);
+  if (start < 0) return;
+  const acc = sorted[start].account;
+  let prev = sorted[start];
+  for (let i = start + 1; i < sorted.length; i++) {
+    const w = sorted[i];
+    if (w.account !== acc) continue;
+    w.capital = round2(prev.capital + prev.deposits + prev.pnl);
+    prev = w;
+  }
+}
+
+export function sanitizeWeek(w) {
+  const num = (v) => (v === '' || v === null || v === undefined || isNaN(+v) ? null : +v);
+  return {
+    id: w.id,
+    date: String(w.date).slice(0, 10),
+    account: w.account === 'real' ? 'real' : 'demo',
+    capital: num(w.capital) ?? 0,
+    deposits: num(w.deposits) ?? 0,
+    pnl: num(w.pnl) ?? 0,
+    trades: num(w.trades) ?? 0,
+    wins: num(w.wins) ?? 0,
+    planOk: num(w.planOk) ?? 0,
+    grossWin: num(w.grossWin),
+    grossLoss: num(w.grossLoss),
+    bestTrade: num(w.bestTrade),
+    worstTrade: num(w.worstTrade),
+    mood: num(w.mood),
+    note: w.note ? String(w.note) : '',
+  };
+}
+
+export const round2 = (v) => Math.round(v * 100) / 100;
+
+// Efface absolument tout ce que l'appli a stocké sur l'appareil
+export async function wipeEverything() {
+  try { localStorage.clear(); } catch (e) {}
+  try { sessionStorage.clear(); } catch (e) {}
+  try {
+    if (indexedDB.databases) {
+      const dbs = await indexedDB.databases();
+      await Promise.all(dbs.map((d) => new Promise((r) => { const q = indexedDB.deleteDatabase(d.name); q.onsuccess = q.onerror = q.onblocked = r; })));
+    }
+  } catch (e) {}
+  try {
+    const keys = await caches.keys();
+    await Promise.all(keys.map((k) => caches.delete(k)));
+  } catch (e) {}
+  try {
+    const regs = await navigator.serviceWorker.getRegistrations();
+    await Promise.all(regs.map((r) => r.unregister()));
+  } catch (e) {}
+}
