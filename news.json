@@ -1,7 +1,316 @@
 {
- "generatedAt": "2026-12-19T15:05:14.992Z",
+ "generatedAt": "2026-12-19T19:11:54.596Z",
  "count": 80,
  "items": [
+  {
+   "title": "Bank of America resets Micron stock price target after earnings",
+   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings?.tsrc=rss",
+   "date": "2026-12-19T19:03:00.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "Here is what Bank of America says could happen to Micron shares next.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Résultats",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Byron Donalds cautions interest rates will crimp feds’ ability to help states",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU56V0djdDgxV3ZJeTdFWEZHNUNZQUhtaURMRW5McmUtWkd3TGhrSFpOZjZyVDgyU3pZeTFHZ1RPVUVaVUptSXdKdXlIMDJUOTdyblBnSkt0X0VKbVZkZldXMUY3Q2ljTVp4VldYMXNLaUJKS1g2Y0JNekswTlZsRDFWb0tWODktZVZiTHlnbWE2QldwUlRnd2hOSGJwTXg4VXZlYUlSczZBbFpFVnVLdmxtZTRqZ0VPNXFCV3Fn?oc=5",
+   "date": "2026-12-19T18:54:56.000Z",
+   "source": "Florida Politics",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU56V0djdDgxV3ZJeTdFWEZHNUNZQUhtaURMRW5McmUtWkd3TGhrSFpOZjZyVDgyU3pZeTFHZ1RPVUVaVUptSXdKdXlIMDJUOTdyblBnSkt0X0VKbVZkZldXMUY3Q2ljTVp4VldYMXNLaUJKS1g2Y0JNekswTlZsRDFWb0tWODktZVZiTHlnbWE2QldwUlRnd2hOSGJwTXg4VXZlYUlSczZBbFpFVnVLdmxtZTRqZ0VPNX",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Stock Market Week Ahead: Challenges To A New Uptrend",
+   "link": "https://finance.yahoo.com/m/b381d33b-c85a-3dea-a96e-1580e281e520/stock-market-week-ahead%3A.html?.tsrc=rss",
+   "date": "2026-12-19T18:20:24.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "The stock market's new uptrend is a Christmas gift to investors. Here are some key elements to watch during the holiday-shortened week.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcUxEaF9fSlRmalZSX2hLN1pmM2YzQVpZcko3VkZKeFo4UDhNV05mVnM4a0YxWklZcHJ6S2pqYUVsc0M2SHhFY1VCS2tIM1A1YUxiRGEyU0Flc0toSjJnSE9wcWFyQTZ4TXowX25tQXpuM0pZNzE2NF9vVnI4SS1ZSlc4RlVXUGlzYW84SHE0US1mOVZJWUlrd2dzLU9WSG4zSXVvQUNHTElmUzdYZWcxQU9KQk0ybk43bUtidGplRWx3Ujl4bDBxS1NJckMtT1pHTFJISFFDa2czd0lfZG96RUlsMFNlZmZTbl9nei1oeFFmUQ?oc=5",
+   "date": "2026-12-19T18:20:01.000Z",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcUxEaF9fSlRmalZSX2hLN1pmM2YzQVpZcko3VkZKeFo4UDhNV05mVnM4a0YxWklZcHJ6S2pqYUVsc0M2SHhFY1VCS2tIM1A1YUxiRGEyU0Flc0toSjJnSE9wcWFyQTZ4TXowX25tQXpuM0pZNzE2NF9vVnI4SS1ZSlc4RlVXUGlzYW84SHE0US1mOVZJWUlrd2dzLU9WSG4zSXVvQUNHTElmUzdYZWcxQU9KQk0ybk43bU",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Tech",
+   "hits": [
+    "correction"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
+   "date": "2026-12-19T18:06:00.000Z",
+   "source": "Nasdaq",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5\" target=",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "sell-off"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Wall Street has only three full trading days next week. Why thin holiday trading can turn small surprises",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNci05TVNyNFdsWkJ2MUI5WlBQME1rb3d5aFAzbmhQVFA0NmlNUUozY2JOWEFhbk1qeVB0Y3ZDQ2p1TDVlelJKN0wzQWk1RjUyQkQwdVVRUjdpQVBheGVkWks5cGNaNXh2Ql9qLWItUzJuWVpSMFdIajBlWW9mcHdQNkREM0s4bG5YVnkyMHJSc0VpeW5DSEtsWV8tNUdvTzAwWjJIcVN6czBTQ3Q5d1NiYWpDUzh6dkRjZ0otQ0ZYdDJfLTVhX09fLVYxZmcxajFyT1lXcDJaTnQyY3VlbGItM1VFdXVjdEVOVXZybWthV3N1TzhrZFR0alZvR3dYT2hXYlhJQ0QtQTR1RWZfZTh0MWJSOVZhbTVnRXRHaHQwcWLSAaYCQVVfeXFMT2ViOEdQTmIxekY2WDg5M1Y1NmFIaklQRXR1aEx2cUFMUVZkc3lZbVR1eXViaWpyeHk1SFM3cFM5YWlKSGJ1UTMxV0RCTDNrdVV5NHJiTGJNZ2lnc1pMMHVWa0ZiTGdycXNrWlB5T2pBTEo1NkFYemVCRkk0U1N5OUx6SkpBUURVQ05DX2JlNFUxa1ZjTm55c1pKNThMekFiM2ZXSjYwWThCWlNVeEJaZ1pHMTB3d1NNWDFsV2g5cUFZSzJPcVdfNXNSWExjZ2pvWGV2Z0NMVFhqT2lHU1hHZk1NMXgtejVTRXNmRzlheHNrX1JoMTNmdVFPUVMyUHhiMVoyMXBuUWFNcEdHR2JtM2N4VGxiMEtGZzBSSFZtY3VUUXp4Q193?oc=5",
+   "date": "2026-12-19T17:35:04.000Z",
+   "source": "The Economic Times",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxNci05TVNyNFdsWkJ2MUI5WlBQME1rb3d5aFAzbmhQVFA0NmlNUUozY2JOWEFhbk1qeVB0Y3ZDQ2p1TDVlelJKN0wzQWk1RjUyQkQwdVVRUjdpQVBheGVkWks5cGNaNXh2Ql9qLWItUzJuWVpSMFdIajBlWW9mcHdQNkREM0s4bG5YVnkyMHJSc0VpeW5DSEtsWV8tNUdvTzAwWjJIcVN6czBTQ3Q5d1NiYWpDUzh6dkRjZ0",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Should You Buy Vanguard Total International Stock ETF (VXUS) in December With $2,000?",
+   "link": "https://www.fool.com/investing/2026/12/19/should-you-buy-vanguard-total-international-stock-etf-vxus-in-december-with-usd2-000/?.tsrc=rss",
+   "date": "2026-12-19T17:35:01.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "An ETF most U.S. investors ignore might be the cheapest way to offset a market leaning heavily on a few tech giants.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2hFOVRwTkpuUlVkb3UzbFlwN3ZiY044dW5nX0dkYS1ua3dNYjZiNFgwVXhqTHpNalJnWEZMZ2F3SW1EVFR1djZqSmd4TDJPNC1kc1h2UEVlQ3hiRG9nVG50NEh1TnBReDgteGdHa2tETVh6ZVdxR0lCY3Q4MjZOY0tpRlJUTE9YZUh0eDhNYktOWWNHRFdKTldNRERQUzFuSld6djg1SmRQQmJQT0ZrOFBWWnFBb3d5Tk9j?oc=5",
+   "date": "2026-12-19T17:33:01.000Z",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2hFOVRwTkpuUlVkb3UzbFlwN3ZiY044dW5nX0dkYS1ua3dNYjZiNFgwVXhqTHpNalJnWEZMZ2F3SW1EVFR1djZqSmd4TDJPNC1kc1h2UEVlQ3hiRG9nVG50NEh1TnBReDgteGdHa2tETVh6ZVdxR0lCY3Q4MjZOY0tpRlJUTE9YZUh0eDhNYktOWWNHRFdKTldNRERQUzFuSld6djg1SmRQQmJQT0ZrOFBWWnFBb3d5Tk",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "S&P 500 Shows Signs of Bottoming as Jefferies and JPMorgan Cut 2027 Targets",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMlBJN2U4OGV2a1VzU0xQU21zUkV5N2RQVUZaOV95dkJJdjk5NU4xc1JmN3l2bi1OeUN2OHQtMHBjMmExYXlSYVJoekkwaFNjNHgyWVVwWl8wLUpJU0RLT2RZdTVYUWtoOTVPNUZDYng4YXlsWUdFY3hNdWRMbDN3U2lISElrU0xyX3ZOZzc4Z2JrTjNWbl9GVklaXzI0MjNYR1JMT0FVTHQtX3ZiOF9pUWxidnc3THFHSk0taEdvZGtKZV8tTmZEN3FiWQ?oc=5",
+   "date": "2026-12-19T17:30:04.000Z",
+   "source": "Benzinga",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPMlBJN2U4OGV2a1VzU0xQU21zUkV5N2RQVUZaOV95dkJJdjk5NU4xc1JmN3l2bi1OeUN2OHQtMHBjMmExYXlSYVJoekkwaFNjNHgyWVVwWl8wLUpJU0RLT2RZdTVYUWtoOTVPNUZDYng4YXlsWUdFY3hNdWRMbDN3U2lISElrU0xyX3ZOZzc4Z2JrTjNWbl9GVklaXzI0MjNYR1JMT0FVTHQtX3ZiOF9pUWxidnc3THFHSk",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Stocks have risen in Christmas week about two out of three times since 1953. Why that history is not a rea",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORDh5UVB0ZWVWSC1wM2hxVXlVTDR5TWNzTjhOalhiN0dHS05aODh6Mm1wMlFBUXhuT2llR2hjanhVcFRHWjA4dUR6bGJ4TWFXVnlnTzhuY2tMdWtIaGZqWFFiN21WR20tYVZqT0I5WHJLSlRfUWVJZWdfLU5KanpfcTRnemFrZnJuS2xfUndoZVZONjcyNk1NNmNmTjJZczVJb1VKMDVCOHhWYXZJelNHSkJDR3lIRVBNMkl4Z0I5emJNVmhDb2lxWGkzT3RhbW1aa3h1SWJBclFCeFVwbXY4ZGFodW9TQnQ3T25NUmt3TlplSmJUZldMbkpuT0VBV2xsTUJVcWcxUDhwMV85bWs2VEoxRHFYSGPSAZwCQVVfeXFMT2VaRzFxMDdfQkFKV0R4VE40Q1FEQWNubzRvRktMTFdaRFdZQjV1VjdMeGZPUE8xZHhGc1BMRzdWd24xRVdqTTRjeXRvS2dxa0FUSGxFYTVSSWJTWTdJcnQwOHAyX3JKQkg3eE9HZl9aX2daWHhsOUZEaENPUHdaMk9LSVQyUXNpTERoMXdQclYxa3N6c1kta0NVdmVXVjh3N0JCaUM3LXAwLTZkazhxSjNzbFFFSWp3T0xmT1dTR29HYXJxd1ZwLWJHUm5HT2FqY2IyRzlUNHlKNy14SFNjc3RGVEpUYktYV1phMF9uOU4zME9NbHJFeXFEZ2NkNmo4bThpOGJndXF1dzRwSmNHLXBkSkZpTzVsa1RSbjY?oc=5",
+   "date": "2026-12-19T17:17:38.000Z",
+   "source": "The Economic Times",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxORDh5UVB0ZWVWSC1wM2hxVXlVTDR5TWNzTjhOalhiN0dHS05aODh6Mm1wMlFBUXhuT2llR2hjanhVcFRHWjA4dUR6bGJ4TWFXVnlnTzhuY2tMdWtIaGZqWFFiN21WR20tYVZqT0I5WHJLSlRfUWVJZWdfLU5KanpfcTRnemFrZnJuS2xfUndoZVZONjcyNk1NNmNmTjJZczVJb1VKMDVCOHhWYXZJelNHSkJDR3lIRVBNMk",
+   "score": 1,
+   "sentiment": "bull",
+   "category": "Tech",
+   "hits": [
+    "risen"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Stocks vs. Bonds in 2026: Which One Deserves Your Money Going Forward?",
+   "link": "https://moneylion.com/trending/money/stocks-vs-bonds-2026-which-deserves-money?.tsrc=rss",
+   "date": "2026-12-19T17:00:40.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "Stocks have led bonds this year and over the past decade. Here's what those numbers mean for retirees, young investors and anyone building a portfolio.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2RuVXVqVXZvOXZHMG9IeEt5VXh0Rjg4djE5SUUxSEw1TDRZWjg0QVg4ZVRIMGJ1Z281MWlnT3ViREFPQmhCOFFxTDlHZEd4bFE3N29JYmhlMG9USC1SUmliV21hS1RtaGRLQTJJYnFLWnhnV0UtRG90QzJZVGpkNHBfektmb0hjcW9Zb1lubkJ6bnBjMl9tTGRuRWp0TXFXN3k0R2U2c1Y?oc=5",
+   "date": "2026-12-19T16:57:00.000Z",
+   "source": "24/7 Wall St.",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2RuVXVqVXZvOXZHMG9IeEt5VXh0Rjg4djE5SUUxSEw1TDRZWjg0QVg4ZVRIMGJ1Z281MWlnT3ViREFPQmhCOFFxTDlHZEd4bFE3N29JYmhlMG9USC1SUmliV21hS1RtaGRLQTJJYnFLWnhnV0UtRG90QzJZVGpkNHBfektmb0hjcW9Zb1lubkJ6bnBjMl9tTGRuRWp0TXFXN3k0R2U2c1Y?oc=5\" target=\"_blank\">",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+   "date": "2026-12-19T16:23:00.000Z",
+   "source": "Investor's Business Daily",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVXl2bWJkbVdkQ1ZmXzNiMDc2LVlhRThacy1VMnJRRFdoQTUtUS0xQzhTeV9BMUVrc3Y3N3dDUUlvZk42VXdScjYweHJYWW9meWlsNnFfemgwck42QWVlSW14SkhGUWZYV29VNXJXVzZ0TlJEcHpFZ1hJekw4eWZPTGFacjdCM09yYjk0VzBTV2c0NUpuUzlsUlRyNFpRWFVlSHJGV3Z5YnlXN190MDhLaTdyY3pBUUZBTlNJLVp6eHAyTHBuV05BZzV2Z0RYM1NhMDJJTjFWekdOT0U2OUVFbFNUZVRJRnFIQ2NESjBfNTF3NmVlemR5OHF3?oc=5",
+   "date": "2026-12-19T16:21:40.000Z",
+   "source": "TIKR.com",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVXl2bWJkbVdkQ1ZmXzNiMDc2LVlhRThacy1VMnJRRFdoQTUtUS0xQzhTeV9BMUVrc3Y3N3dDUUlvZk42VXdScjYweHJYWW9meWlsNnFfemgwck42QWVlSW14SkhGUWZYV29VNXJXVzZ0TlJEcHpFZ1hJekw4eWZPTGFacjdCM09yYjk0VzBTV2c0NUpuUzlsUlRyNFpRWFVlSHJGV3Z5YnlXN190MDhLaTdyY3pBUUZBTl",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Résultats",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research",
+   "link": "https://www.fool.com/investing/2026/12/19/prediction-these-4-investments-could-diversify-your-portfolio-in-2027-according-to-fidelity-research/?.tsrc=rss",
+   "date": "2026-12-19T16:20:02.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "Precious metals, energy, and real estate investment trusts (REITs) could put your money to work in different ways for better risk protection and growth in 2027.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWhnaEFiRVVJY3ZJbm9QU3huQ20yQlUzbjF3Nk15aEx0X19VZEVSMkpnU0pkcHVvdk94QmY2WW9oR0R1SjhEbXZKVFdKVnZHY2J6Z0tGaDQ0UWtHcGtfTDVUODIxMWwtclRLcnlDX2FDUjFRVnMwaERydXBGM0dhaThBUVZjUjh0MUVGdUd0SUt0UDZubk9UUjBBek1ER0tj?oc=5",
+   "date": "2026-12-19T16:20:00.000Z",
+   "source": "Nasdaq",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWhnaEFiRVVJY3ZJbm9QU3huQ20yQlUzbjF3Nk15aEx0X19VZEVSMkpnU0pkcHVvdk94QmY2WW9oR0R1SjhEbXZKVFdKVnZHY2J6Z0tGaDQ0UWtHcGtfTDVUODIxMWwtclRLcnlDX2FDUjFRVnMwaERydXBGM0dhaThBUVZjUjh0MUVGdUd0SUt0UDZubk9UUjBBek1ER0tj?oc=5\" target=\"_blank\">This Altern",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html?.tsrc=rss",
+   "date": "2026-12-19T16:09:52.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "A sharp AI-led selloff has wiped roughly $4.5t from the S&P 500 since October, yet Big Tech is still planning more than $1t in AI spending by 2027. That mix of falling prices and rising investment has created a rare window where fear and long-term ambition collide. This article walks through three h",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Inflation",
+   "hits": [
+    "rising",
+    "selloff",
+    "fear"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027 (SPY)",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WHJ6OTdB?oc=5",
+   "date": "2026-12-19T15:54:46.000Z",
+   "source": "Seeking Alpha",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHEwY2RrNGdPcUE4ZU1UOEZjVzJmNTIwWDRCSHRsaHRGUWpCbldmWWRKek53Y2d0MFNMVmVqZmpXeVR3VWRBM2QxSllHcENvN1FRV3ptZ0VfcWstRFJ3dHNOSTEwRzA0ODdBSFllQUFGTWdUd0wyaTNZOHhNUzNPMldhU1Y5MkRFZG1fRWVoZUxieGIwOU9HOWxvd0w4SEk2UU9aT0lHcWJjWmFiV0U3MDVCeUlNYmJ0WH",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "If Wall Street Is Right, Here's What Robinhood Stock Will Be Worth at the End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGVwREJTRThvTUlSd054VWxITWFnaTBreHNiRnVFNi1Ubk1RVDZhNE83Rlp1b1dyNnYxcTkxNlBpZnk1aFU4QXI3eGZVUzZTWWZrVUJZbHhua2Z5N1JCLW1wRWpmM3gwN1JmdnJJLTZibFJwWGxhU1VEZGwwZ085REhhS0lMSlV4M2pCSXVHMWRndzNBVUdKbFYzc21KaVJFcVh1VzBtZE1OSXU4OFctUnNDa0R5VDNxaE5qTU1jWENsMUFFMEE?oc=5",
+   "date": "2026-12-19T15:27:01.000Z",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGVwREJTRThvTUlSd054VWxITWFnaTBreHNiRnVFNi1Ubk1RVDZhNE83Rlp1b1dyNnYxcTkxNlBpZnk1aFU4QXI3eGZVUzZTWWZrVUJZbHhua2Z5N1JCLW1wRWpmM3gwN1JmdnJJLTZibFJwWGxhU1VEZGwwZ085REhhS0lMSlV4M2pCSXVHMWRndzNBVUdKbFYzc21KaVJFcVh1VzBtZE1OSXU4OFctUnNDa0R5VDNxaE",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Cyberattacks raise questions about unemployment claims figures - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2R1MWc1UXNqSTJWWmV2aVZDTE5kY0FFNkltd2tlMmdEaWI1V1JVYlhPa2FiOVdaT3pERl9KQmtkTTNVeDNPZEFwZnFXc3UzREtWM0l2NFEwMkJZTmZUN09PeWR6ZmlFUkF0a0E1U01iNEZwMndVYlhBR1pSWDd1VEJ3QVRMUk5kR0ZOdTJvU1p6R0JZMXc?oc=5",
+   "date": "2026-12-19T15:11:28.000Z",
+   "source": "IndexBox",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2R1MWc1UXNqSTJWWmV2aVZDTE5kY0FFNkltd2tlMmdEaWI1V1JVYlhPa2FiOVdaT3pERl9KQmtkTTNVeDNPZEFwZnFXc3UzREtWM0l2NFEwMkJZTmZUN09PeWR6ZmlFUkF0a0E1U01iNEZwMndVYlhBR1pSWDd1VEJ3QVRMUk5kR0ZOdTJvU1p6R0JZMXc?oc=5\" target=\"_blank\">Cyberattacks raise quest",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Emploi",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVdObXZ6Q3poTzVka3l6VU1tNm05X2ttQXNtTjQtVDJtLWlJRVc3dERrdDVvUTlhM0lOWkJPYjlrZjNWUFBjTk1jbTBFV2kwNUM4RlRVb2VXeE9MRmtCUVBZYnI0c25QMVhIUlREb1ItUVZIeXZvMW96ZWhRWDlTU0ZNa001R1ZPWkFpbmw1aEYzZVBxZWhVLUtjRHV2X0tENG5CMm1oV1pJV1dqWlhScFRlakRnZHY1Tjh0eklvdUVKeHV6d185ODZDdVFJeEt2b2UwQWU1aHhCWURwdnJ0UHVVNjctS09TT0RhaHpRUEk?oc=5",
+   "date": "2026-12-19T15:00:00.000Z",
+   "source": "Eagle-Tribune",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVdObXZ6Q3poTzVka3l6VU1tNm05X2ttQXNtTjQtVDJtLWlJRVc3dERrdDVvUTlhM0lOWkJPYjlrZjNWUFBjTk1jbTBFV2kwNUM4RlRVb2VXeE9MRmtCUVBZYnI0c25QMVhIUlREb1ItUVZIeXZvMW96ZWhRWDlTU0ZNa001R1ZPWkFpbmw1aEYzZVBxZWhVLUtjRHV2X0tENG5CMm1oV1pJV1dqWlhScFRlakRnZHY1Tj",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+   "date": "2026-12-19T14:52:00.000Z",
+   "source": "24/7 Wall St.",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5\" target=\"",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Géopolitique",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "E-mini S&P 500 Growth Index Futures Volume & Open Interest",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb25ZTlZ0UHRzb1JtWHlQal95RTdpeGpZeG1pNEhDYW03UVUxdVN6cGlaTDVNZ2RXUGdGaUhaTzFlS1VYd25JZkdzWTBWR0lpSHZBZ3BVSENwQldDVGtBbUx2ak9TYjJtXzlvczVaNmNsaWN4QjFob1hVR0xvVTBodHFUTWJ3UDU2?oc=5",
+   "date": "2026-12-19T14:50:39.000Z",
+   "source": "CME Group",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb25ZTlZ0UHRzb1JtWHlQal95RTdpeGpZeG1pNEhDYW03UVUxdVN6cGlaTDVNZ2RXUGdGaUhaTzFlS1VYd25JZkdzWTBWR0lpSHZBZ3BVSENwQldDVGtBbUx2ak9TYjJtXzlvczVaNmNsaWN4QjFob1hVR0xvVTBodHFUTWJ3UDU2?oc=5\" target=\"_blank\">E-mini S&P 500 Growth Index Futures Volume ",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
   {
    "title": "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0pwSmh2eG5SOEFtbDE1R2w2YXVfVmZwaTA0R25CSVNtWlRFeXdCbjFIZzhiY0NTUkpHMEY4amxHTThqN3Ftc1QzMUlmYmtUd3RpOGlOZDRuQlVDUTZmdkljUnN1cWxTOGlvMFVicE1kRjAxWktkNVR1V3JrU1lXRXhjTXJJTUkxSWhhcU43Q3RSVEpQZlVTSU1mSm5FTEhxUTRIcl9oSTlPMjFGNUoxM0MwdGtMQkRs?oc=5",
@@ -12,6 +321,19 @@
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "HELOC Rates Forecast 2027: What the Fed’s Path Means for Borrowers",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFRQbkRmanZhZ0t4S1d1S3l1TFJqbnFKN3AyRGFYcFl0ZzJRX2gzbE9CTndBdG1aQ1RVbVM1ZjM1TW51c05HTy1wQ19vUkxnWHBuVjZfOEpqekhNOTRUR01CTHRmT2ZNUXJVVnRyN0JJNklFZ3NjSElWMDZ2Y2hReWp5OHh6Y2MybFRoN2lKV3RaOXQ3bHc?oc=5",
+   "date": "2026-12-19T14:39:53.000Z",
+   "source": "Norada Real Estate Investments",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFRQbkRmanZhZ0t4S1d1S3l1TFJqbnFKN3AyRGFYcFl0ZzJRX2gzbE9CTndBdG1aQ1RVbVM1ZjM1TW51c05HTy1wQ19vUkxnWHBuVjZfOEpqekhNOTRUR01CTHRmT2ZNUXJVVnRyN0JJNklFZ3NjSElWMDZ2Y2hReWp5OHh6Y2MybFRoN2lKV3RaOXQ3bHc?oc=5\" target=\"_blank\">HELOC Rates Forecast 202",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
    "hits": [],
    "strength": 0
   },
@@ -94,6 +416,19 @@
    "strength": 0
   },
   {
+   "title": "Credit spreads signal more S&P 500 volatility ahead, Mott Capital’s Kramer says",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWVoRGt0RHhMOGdiOVZnZTVBYTJLc0VLOW93eW1uaUVZb3pPM2NLenNiS2h1LXptSEpRdUJzTXAzWHFqQ0t2cHlmRlNNMFp5Y3ppODVSXzlfUGJqR2dvMmJXb092R1VuOGE2alJ3Y19Ta1pkOGpVNm1wS0hIS183N0FlVXBhYUlZQkRhcW0yaVJHTG9BTFY2TEh1X2JSU19zbWpRNEVn?oc=5",
+   "date": "2026-12-19T14:02:08.000Z",
+   "source": "PrimeXBT",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWVoRGt0RHhMOGdiOVZnZTVBYTJLc0VLOW93eW1uaUVZb3pPM2NLenNiS2h1LXptSEpRdUJzTXAzWHFqQ0t2cHlmRlNNMFp5Y3ppODVSXzlfUGJqR2dvMmJXb092R1VuOGE2alJ3Y19Ta1pkOGpVNm1wS0hIS183N0FlVXBhYUlZQkRhcW0yaVJHTG9BTFY2TEh1X2JSU19zbWpRNEVn?oc=5\" target=\"_blank\">Cre",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
    "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
    "date": "2026-12-19T13:50:51.000Z",
@@ -113,6 +448,19 @@
    "source": "Yahoo Finance",
    "lang": "en",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPMUt3QVgtMWJ6a2VUdW9TRkMySXozYjVhTTVleVItRXUyVVFGaU5rSjNZaUZ6YzFOb0dBZXhtNV90MHZwQlVaMkNLMzFUdHFjX0R0WFh3WXJHLXRvcE01aTFrRmI4RUZLeklEVTJKLU9tTGlZWXJrc0FEMlR3Y2o3WExlV28zd055cGtUakZkaVgyUDhmTTJNVG9hN2tjQQ?oc=5\" target=\"_blank\">Here's What a",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "iPath CBOE S&P 500 BuyWrite Index(SM) ETN (BWVTF) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnYnN6OHItZmFsYlMyUGNUWkljblotSUd6LXlzNnFkaExhTFZpcU5aLWR3OTNGbk8xZHc4VmdWNkI1LTVpalB6bENIbnlncXBia3prVWRTZ2MtazBmWGU2dWVnSQ?oc=5",
+   "date": "2026-12-19T13:49:50.000Z",
+   "source": "Yahoo! Finance Canada",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnYnN6OHItZmFsYlMyUGNUWkljblotSUd6LXlzNnFkaExhTFZpcU5aLWR3OTNGbk8xZHc4VmdWNkI1LTVpalB6bENIbnlncXBia3prVWRTZ2MtazBmWGU2dWVnSQ?oc=5\" target=\"_blank\">iPath CBOE S&P 500 BuyWrite Index(SM) ETN (BWVTF) Seasonal Returns Chart - Yahoo Finance</a> ",
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
@@ -146,21 +494,6 @@
    "strength": 0
   },
   {
-   "title": "Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZmRxbnlpQlpIRFJr?oc=5",
-   "date": "2026-12-19T13:31:00.000Z",
-   "source": "MarketWatch",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZm",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Fed / taux",
-   "hits": [
-    "selloff"
-   ],
-   "strength": 0.2
-  },
-  {
    "title": "AI Boosts Productivity but Fails to Tame Inflation? Fed Raises 2027 Core PCE Forecast to 2.7%",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOS1dMT092Z01mb2xKSkRFV19qNHNjYWQ0SGk1QmNkTWFsd0pENGxZZm1LalVHb0J3Y29jV1dkWDFqRkd2ZzlyTl83Sl9TZ3BSQmJKQnNHVDBaalIyN1JQTjQzclE5RjdRWng3Y0c2MDZzU08tQkE?oc=5",
    "date": "2026-12-19T13:25:00.000Z",
@@ -187,21 +520,6 @@
    "strength": 0
   },
   {
-   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
-   "date": "2026-12-19T13:03:42.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "advance"
-   ],
-   "strength": 0.2
-  },
-  {
    "title": "The average investor has forgotten how to invest",
    "link": "https://finance.yahoo.com/markets/article/the-average-investor-has-forgotten-how-to-invest-130000554.html?.tsrc=rss",
    "date": "2026-12-19T13:00:00.000Z",
@@ -213,6 +531,21 @@
    "category": "Marché",
    "hits": [],
    "strength": 0
+  },
+  {
+   "title": "Prediction: The S&P 500 Will Rise by 19.2% in 2027, According to 9 Wall Street Banks",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVRjSWJ1OVVvMGJQMUdqay1pdVBhOVZuUGtfQmFKOGhWaWVoV2RmamdrY09vM2JTOGkzMm8tVEF5Sl84OWQwcFY4VElnUHZUUXRvMi01R1dibzR2VlhidTlubmphNi1qN0xOcEtOaF82emdNdVhmTzJnT2thU2hJUm5mSWJNS3cyakRfd2xnUjZib28?oc=5",
+   "date": "2026-12-19T12:51:01.000Z",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVRjSWJ1OVVvMGJQMUdqay1pdVBhOVZuUGtfQmFKOGhWaWVoV2RmamdrY09vM2JTOGkzMm8tVEF5Sl84OWQwcFY4VElnUHZUUXRvMi01R1dibzR2VlhidTlubmphNi1qN0xOcEtOaF82emdNdVhmTzJnT2thU2hJUm5mSWJNS3cyakRfd2xnUjZib28?oc=5\" target=\"_blank\">Prediction: The S&P 500 Will",
+   "score": 1,
+   "sentiment": "bull",
+   "category": "Tech",
+   "hits": [
+    "rise"
+   ],
+   "strength": 0.2
   },
   {
    "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
@@ -239,21 +572,6 @@
    "category": "Tech",
    "hits": [
     "crash"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Prediction: The S&P 500 Will Rise by 19.2% in 2027, According to 9 Wall Street Banks",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVFMdWtrUTJRUjRKSm5Rb0FCWDR3MFJtMG5kUUxRSWk1N3NVZTNSb29jWG9mb2ZxTjhybU40RTlVNHhURVFIWDZTOS0xcExIeE5ZNmlyYWpUQUR5SkF1QkUySTBXT2FEWGMxcGFfdGZ0dVpGRzJwVmd3dXlvZ01KYVhCWXByZXBkVFlXMnlGcXpEeHE3ZVZTX0p1ek5tY29vSUR4Z2FyVWRCUFNxV0E?oc=5",
-   "date": "2026-12-19T12:31:01.000Z",
-   "source": "The Motley Fool",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVFMdWtrUTJRUjRKSm5Rb0FCWDR3MFJtMG5kUUxRSWk1N3NVZTNSb29jWG9mb2ZxTjhybU40RTlVNHhURVFIWDZTOS0xcExIeE5ZNmlyYWpUQUR5SkF1QkUySTBXT2FEWGMxcGFfdGZ0dVpGRzJwVmd3dXlvZ01KYVhCWXByZXBkVFlXMnlGcXpEeHE3ZVZTX0p1ek5tY29vSUR4Z2FyVWRCUFNxV0E?oc=5\" target=\"",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "rise"
    ],
    "strength": 0.2
   },
@@ -297,21 +615,6 @@
    "strength": 0
   },
   {
-   "title": "Anthropic-Nvidia deal rescues chip stocks, easing market worries",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5",
-   "date": "2026-12-19T12:04:00.000Z",
-   "source": "Detroit Free Press",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTn",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Tech",
-   "hits": [
-    "worries"
-   ],
-   "strength": 0.2
-  },
-  {
    "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
    "link": "https://247wallst.com/investing/2026/12/19/the-magnificent-7-are-set-to-trail-the-other-493-stocks-for-the-first-time-since-2022/?.tsrc=rss",
    "date": "2026-12-19T12:01:27.000Z",
@@ -353,19 +656,17 @@
    "strength": 0
   },
   {
-   "title": "Fed’s Beth Hammack signals more rate hikes in 2027: What it could mean for job market",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTWxPa05FcFVRSEY0d2pCbnBxZzI2alFoSEhJME04aHVGaGNm0gHjAUFVX3lxTE5sTE5OQ1VkeWJyWmZ3dzE3WjVUYlBvT3pCVDJxSUxIX2syall2QUpHdC0zeFMxczZEeXR3dlZUbEh4UWhtY2FpVHJYSDdlMDM3c3BsdTJqcnA2cnpyaUs1eUs4Ukw5bTh4ZXE4VEZ0N1RoOEZBWTEzODhkVkxRWHcyMXNZYzRGdXZfVVd0bkFDdHVwVEczdmxGeWtvSVlpS1NKZE05dGFjb0VXc1hPMWYtREZkN1k2SEFJV0RTTFE1UUdxNHhDSW9wbzVhbkNrS041YXVoRkNqMTd6Tm1vWlZNMTQ0?oc=5",
-   "date": "2026-12-19T11:52:09.000Z",
-   "source": "The Financial Express",
+   "title": "The Hormuz Trade Nobody Was Watching for NYSE:MOS by AlgoNorth",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWVFQjBlMDlfa1dJUU40WTBxZGYxSXN5bkVPTEtOY0JmSS04WHVTUFMxSUFwYlRNR3ozcG8yb21rRlhXUGk3UjloLWRkcUNkdDV4cFVHZ1RPaHlROVo0NlI4Uk5CX3VuREM0YVZvYWc0VHJjU0NlQXVZa0dFcGwtTlc2VTcydWY4Wko1Qg?oc=5",
+   "date": "2026-12-19T11:50:54.000Z",
+   "source": "TradingView",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTW",
-   "score": -3,
-   "sentiment": "bear",
-   "category": "Fed / taux",
-   "hits": [
-    "rate hikes"
-   ],
-   "strength": 0.6
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWVFQjBlMDlfa1dJUU40WTBxZGYxSXN5bkVPTEtOY0JmSS04WHVTUFMxSUFwYlRNR3ozcG8yb21rRlhXUGk3UjloLWRkcUNkdDV4cFVHZ1RPaHlROVo0NlI4Uk5CX3VuREM0YVZvYWc0VHJjU0NlQXVZa0dFcGwtTlc2VTcydWY4Wko1Qg?oc=5\" target=\"_blank\">The Hormuz Trade Nobody Was Watching ",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Géopolitique",
+   "hits": [],
+   "strength": 0
   },
   {
    "title": "Stock market this week: Oracle jumps 24%, best since April",
@@ -383,28 +684,15 @@
    "strength": 0.2
   },
   {
-   "title": "Magna International Inc. (MGA) Latest Stock News & Headlines - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05d3J4aG16NnVieVE0Qnd1RHVoLTY3ZHQ3b0FLTFdnZ0c3cXRrVEtPUkc1SEFaUlBYemNiMC1ZcnYyREdoVlUta21Qd01jaUpjSXRZclBQNA?oc=5",
-   "date": "2026-12-19T11:41:32.000Z",
-   "source": "Yahoo! Finance Canada",
+   "title": "Wall Street’s S&P 500 Bets Are Sending Conflicting Signals",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTVEV0R0VTItOU14ems1MWNpM09aUThNdWwtUkZfZURKclJRazJlcnF5dWdNano2cUdkc25mYWVHaVRsWHZmUkl2bXdrSks4NVBIdWJsRHNhTkN5bDc2d3hQTnNUMEJtU3Q0VHVNMjlybnhib2lUNUF5YXNFQVJkM3BWb2o3U2dSd2Zrd3Y0aUNHemgtbW0zdFpYNThwLWVXMkdV?oc=5",
+   "date": "2026-12-19T11:21:40.000Z",
+   "source": "Investing.com",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE05d3J4aG16NnVieVE0Qnd1RHVoLTY3ZHQ3b0FLTFdnZ0c3cXRrVEtPUkc1SEFaUlBYemNiMC1ZcnYyREdoVlUta21Qd01jaUpjSXRZclBQNA?oc=5\" target=\"_blank\">Magna International Inc. (MGA) Latest Stock News & Headlines - Yahoo Finance</a> <font color=\"#6f6f6f\">Yahoo!",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTVEV0R0VTItOU14ems1MWNpM09aUThNdWwtUkZfZURKclJRazJlcnF5dWdNano2cUdkc25mYWVHaVRsWHZmUkl2bXdrSks4NVBIdWJsRHNhTkN5bDc2d3hQTnNUMEJtU3Q0VHVNMjlybnhib2lUNUF5YXNFQVJkM3BWb2o3U2dSd2Zrd3Y0aUNHemgtbW0zdFpYNThwLWVXMkdV?oc=5\" target=\"_blank\">Wall St",
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Is Starbucks Stock a Buy Before 2027?",
-   "link": "https://www.fool.com/investing/2026/12/19/is-starbucks-stock-a-buy-before-2027/?.tsrc=rss",
-   "date": "2026-12-19T11:20:02.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Its recovery is happening.",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Marché",
    "hits": [],
    "strength": 0
   },
@@ -420,21 +708,6 @@
    "category": "Géopolitique",
    "hits": [],
    "strength": 0
-  },
-  {
-   "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
-   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html?.tsrc=rss",
-   "date": "2026-12-19T11:11:07.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Nvidia’s 40% slide from its peak has shaken faith in the AI trade, yet it has also opened up a rare chance to rethink where the real plumbing of this boom sits. When a single giant still ranks as the third-largest S&P 500 stock and swings index returns, investors start hunting for other businesses t",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Géopolitique",
-   "hits": [
-    "fell"
-   ],
-   "strength": 0.2
   },
   {
    "title": "Gold investors face fresh uncertainty as rate outlook overshadows demand prospects",
@@ -455,7 +728,7 @@
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster (Editorial)",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGV3Q1BuajU5aU50QUxCZVBqeFRUWmpwM3YteHVTaHY5VVpSSV9ZMjgzaUs0R1l1Mk5BcnBTZTZUVGJEUkVSZHp5WHZQYVFzTk1oY19Gem9WUHlFMGhOSjFiQ1VFMEdocTZSUXpkemVlRkNYUVJLRVJ6MGtCQ1JPaWluRUtjOFBlREJENEg0SmFPcXZmZnFrdFBzSzUzZw?oc=5",
    "date": "2026-12-19T11:03:15.000Z",
-   "source": "Daily Camera",
+   "source": "Boulder Daily Camera",
    "lang": "en",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQTGV3Q1BuajU5aU50QUxCZVBqeFRUWmpwM3YteHVTaHY5VVpSSV9ZMjgzaUs0R1l1Mk5BcnBTZTZUVGJEUkVSZHp5WHZQYVFzTk1oY19Gem9WUHlFMGhOSjFiQ1VFMEdocTZSUXpkemVlRkNYUVJLRVJ6MGtCQ1JPaWluRUtjOFBlREJENEg0SmFPcXZmZnFrdFBzSzUzZw?oc=5\" target=\"_blank\">Credit Fed Ch",
    "score": 0,
@@ -463,6 +736,34 @@
    "category": "Fed / taux",
    "hits": [],
    "strength": 0
+  },
+  {
+   "title": "Volkswagen : la dynastie Porsche-Piëch est sous pression",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGMwWV92cEhCVEdWM1RJTjQ3ZTBtSnRfWUFyOE83MmZGWUVjODVnNFhESGZ1ZDVaWlVHaTdfbm1sbTBoQkdsZ0E2TTdDZXNKVnQ4RnVYVDM0b1h1U2VLemU5endGa19mdFJULWFta3dQcWVRZUlXdTJWV09lMU1nUHFldjBCTFo3bHFjdF9uUE52NUdUdDRQZW10MEVvczltc2czZWlydUU5WjZtcGZtZ1JkTQ?oc=5",
+   "date": "2026-12-19T10:45:00.000Z",
+   "source": "Le Revenu",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGMwWV92cEhCVEdWM1RJTjQ3ZTBtSnRfWUFyOE83MmZGWUVjODVnNFhESGZ1ZDVaWlVHaTdfbm1sbTBoQkdsZ0E2TTdDZXNKVnQ4RnVYVDM0b1h1U2VLemU5endGa19mdFJULWFta3dQcWVRZUlXdTJWV09lMU1nUHFldjBCTFo3bHFjdF9uUE52NUdUdDRQZW10MEVvczltc2czZWlydUU5WjZtcGZtZ1JkTQ?oc=5\" t",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcG5PV2x4OWtsWHVmdW1yODZiaWJLT25ILWs3bU5tN1hPNFU0ZjJGTWZqWk9mOFFmVGw2TUU4OXJ2WGs0WGZfWXJGRmx4cDREOG1RRlE4WHpLLWh1VUhRQjZ4eEhEaFdFM0ZWbDFPMFRDbDAtWlF3YmxWWGZXM1BPbDR3Q0MxLWhWcXBqRHdBU2pvOXJ2UVRGaGtGZVNNRUc3Wll3Nm1WdlA2YnVDQzFNWEF3eTRjdkFSaEZKODB5Sk44SDJyaElpUktCRm5IaVFIVDFYUm9KTDJET21GaVd4bXBmVndaN05hZTA3UFpZYjJhZ1cxOUloYjYxd05ValFMd0dWRER6RWlZY1l5X0ZTdNIBlgJBVV95cUxPbnZORFVjWHc2ZW9GY0tOX3I0SnJ3V3ZFRGE2U2hzemNTU0JxN29LcXRKYXFxTXRZZGVzVWtscFFGQjFFakQ4SFF2LWlWWmU3MWppWGVoXzRYX1d4SmM2RGJoS292X2ViNzNORlR0U2c1UzVMd2dmS3FlRUU3M2xjYWJacGlnT3dmeW1PVEFzOG5NZkdtWHIyaEM2anBIS3ZoTlFWbUxOeElaeG44dmpRUm16YmVNdGdYZ3UwZTVSSl9abmVHZGNPR2NvTWhZU293Y3F5eUtfYW04VVJlYXBxUVRrdUlqUjQ3b29sRzRUUkdzWkk3UDZKR2dfUGlTbjQzaEN5ZHBoSUt5X2ppMjdVbEVIQng5dw?oc=5",
+   "date": "2026-12-19T10:36:33.000Z",
+   "source": "Livemint",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxOcG5PV2x4OWtsWHVmdW1yODZiaWJLT25ILWs3bU5tN1hPNFU0ZjJGTWZqWk9mOFFmVGw2TUU4OXJ2WGs0WGZfWXJGRmx4cDREOG1RRlE4WHpLLWh1VUhRQjZ4eEhEaFdFM0ZWbDFPMFRDbDAtWlF3YmxWWGZXM1BPbDR3Q0MxLWhWcXBqRHdBU2pvOXJ2UVRGaGtGZVNNRUc3Wll3Nm1WdlA2YnVDQzFNWEF3eTRjdkFSaE",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "fear"
+   ],
+   "strength": 0.2
   },
   {
    "title": "Wall Street's \"Buy the Dip\" Strategy Fails: S&P 500 Gains Just 7% for the Year, Gold Plunges 16% in Worst Showing in Over a Decade",
@@ -494,6 +795,19 @@
    "strength": 0
   },
   {
+   "title": "Week ahead: PCE inflation tests AI valuations",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYk5nSnBJS2s5R3lGLV9kcFgtd3lHb01TeVZjVlVCZ3FCM3NSSjIxU2htVVNyaHltSHlmcnVuYzhTVjBrMDdsVGZkeVRlSV83RHhfbHpLT3A4SGV0WXJDc2F1TmlkWGMycVkzd3p0dm5iWXJ1MUN3MjJzb3VsNmc?oc=5",
+   "date": "2026-12-19T10:14:18.000Z",
+   "source": "Crisis Monitor",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYk5nSnBJS2s5R3lGLV9kcFgtd3lHb01TeVZjVlVCZ3FCM3NSSjIxU2htVVNyaHltSHlmcnVuYzhTVjBrMDdsVGZkeVRlSV83RHhfbHpLT3A4SGV0WXJDc2F1TmlkWGMycVkzd3p0dm5iWXJ1MUN3MjJzb3VsNmc?oc=5\" target=\"_blank\">Week ahead: PCE inflation tests AI valuations</a> <font ",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Inflation",
+   "hits": [],
+   "strength": 0
+  },
+  {
    "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbi1OUGFJd1hLSl8zTTJwS2dzTnJzUkdWVnlfYk9hQjdONkpOZjlIYTA1VFNSaGtmXzc1MWRtbHVjMDNlQ2RNdF9ldktrcDBlQUdxNkw2bHprNlVvOTZDaEVLRy1KZnNPUXBjMTZObU9uR1l6SG9IR21UNW1hT0hpS2JDRFQ5bzFPTU1XSTdFdGVldTgzNGUyUHVuazZ4WHhfaGc?oc=5",
    "date": "2026-12-19T10:12:01.000Z",
@@ -503,19 +817,6 @@
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
-   "link": "https://247wallst.com/investing/2026/12/19/charlie-munger-said-the-mungers-are-different-when-warren-buffett-chose-an-index-fund-for-his-wife-heres-which-rule-fits-a-71-year-old-husband-with-600000-in-one-stock/?.tsrc=rss",
-   "date": "2026-12-19T10:12:00.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Charlie Munger wanted his family to hold Berkshire. Warren Buffett's will is reported to put his wife's $100 million in index funds. Here is how $1 million in each plan has done since 2017, and which one fits a 71-year-old husband with $600,000 in one stock.",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Marché",
    "hits": [],
    "strength": 0
   },
@@ -531,6 +832,22 @@
    "category": "Tech",
    "hits": [],
    "strength": 0
+  },
+  {
+   "title": "S&P 500 Jumps 5.9% in Three Sessions, but Fed Tightening Outlook Barely Changes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGdKd0hXQXlVcFItVlo1NkVuLWpBS1J5eGdyQm1YVVAyRnd4Nmh1QXIzblhodlBreU5FcVZmTE54azF5N1pVbFYzVC1VSXR0MmE1T2E4SGZuVVlXMUxMMUFBeDR2bXdFQ1RQei0tRGRYRDRKSGNGS1NocnZnYnVVdWh5Z05xS0IxUDNZdkFHZkhmMjlLbE5oMnlWU1FCVHFZY1dTSkpB?oc=5",
+   "date": "2026-12-19T10:01:53.000Z",
+   "source": "PrimeXBT",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxORGdKd0hXQXlVcFItVlo1NkVuLWpBS1J5eGdyQm1YVVAyRnd4Nmh1QXIzblhodlBreU5FcVZmTE54azF5N1pVbFYzVC1VSXR0MmE1T2E4SGZuVVlXMUxMMUFBeDR2bXdFQ1RQei0tRGRYRDRKSGNGS1NocnZnYnVVdWh5Z05xS0IxUDNZdkFHZkhmMjlLbE5oMnlWU1FCVHFZY1dTSkpB?oc=5\" target=\"_blank\">S&P",
+   "score": -2,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "tightening",
+    "jumps"
+   ],
+   "strength": 0.4
   },
   {
    "title": "Anthropic veut ralentir concernant l’IA, mais Wall Street parie sur une accélération",
@@ -559,12 +876,12 @@
    "strength": 0
   },
   {
-   "title": "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here's What Happens Next",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEZqQzUzTzNnSlpzUmNoamkxMTBUVXRaWWRLOTNMYUJYS3VjYzc5QjdQSnQxdkkxSnlERkZaX2ZnRDVHOHpRUUJOMWMxQ3NQVVptdEdKVHFHY0FRWVBMMWVBN0NPZmw3ZF9xMlZ0UTFrLWNYS1VGV3EwZkJ6MkNhUWNtd3V2NlpnSV9jc1pZeWtLY19xWHBfVzdQM0JyY2dZNTd2QndmV0FETWl5N3pVaGF1V3NJZDRoNjllZ3JnSnVsdWJWNTY1RjVPZVBGc25nUzZNM0xxQXNydVhHSEtQWG1SY2lRYXM?oc=5",
-   "date": "2026-12-19T09:49:00.000Z",
-   "source": "24/7 Wall St.",
+   "title": "S&P 500 On Track For Grim Milestone Last Seen In 1941. 98 Years Of Market History Says Here’s What Happens Next",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVhiU3Z2ems1SHVzcW1ZR1JQdGdicG5vRmdOYW9vOS1HRWk1eU5xVHZ0YkdQa1hvb3I5MmRwNVNIZUdyYzM0V0NEN1Y3UWNuOEZhUkxoZEFmT3B1RHJoUm5QRU9Ua2JjeTZxSXdBMVV5RXpMd3lrRXJoTk5EWW1EdXJYcUtrOV96NTNKUHlHbHUwSUNpeUE?oc=5",
+   "date": "2026-12-19T09:49:56.000Z",
+   "source": "Yahoo Finance",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEZqQzUzTzNnSlpzUmNoamkxMTBUVXRaWWRLOTNMYUJYS3VjYzc5QjdQSnQxdkkxSnlERkZaX2ZnRDVHOHpRUUJOMWMxQ3NQVVptdEdKVHFHY0FRWVBMMWVBN0NPZmw3ZF9xMlZ0UTFrLWNYS1VGV3EwZkJ6MkNhUWNtd3V2NlpnSV9jc1pZeWtLY19xWHBfVzdQM0JyY2dZNTd2QndmV0FETWl5N3pVaGF1V3NJZDRoNj",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVhiU3Z2ems1SHVzcW1ZR1JQdGdicG5vRmdOYW9vOS1HRWk1eU5xVHZ0YkdQa1hvb3I5MmRwNVNIZUdyYzM0V0NEN1Y3UWNuOEZhUkxoZEFmT3B1RHJoUm5QRU9Ua2JjeTZxSXdBMVV5RXpMd3lrRXJoTk5EWW1EdXJYcUtrOV96NTNKUHlHbHUwSUNpeUE?oc=5\" target=\"_blank\">S&P 500 On Track For Gri",
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
@@ -585,21 +902,6 @@
    "strength": 0
   },
   {
-   "title": "Warren Buffett Delivered His Final Warning to Wall Street in 2026. Here’s What That Signals for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZU53d0NSRlpzaVlkdVVGRjJLR1dHUHhKN1lhWXRnaGNZMDlmZEl2bll0cHFxUE5BZGNMWTQwNEgxQTNCWmh2ZjlNd3dxaDZLblVNdGVmdTRaT1BSQ1BoTXYtZ05MbWZQQTUtbklaT00zNHdGZ0JWeHlMdHpRY2pyYlBKZmRFaWEzQ1l3ZXVuM3FRZWdWMC0yNDF6dDczbkEtUWJPMHJn?oc=5",
-   "date": "2026-12-19T09:30:02.000Z",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZU53d0NSRlpzaVlkdVVGRjJLR1dHUHhKN1lhWXRnaGNZMDlmZEl2bll0cHFxUE5BZGNMWTQwNEgxQTNCWmh2ZjlNd3dxaDZLblVNdGVmdTRaT1BSQ1BoTXYtZ05MbWZQQTUtbklaT00zNHdGZ0JWeHlMdHpRY2pyYlBKZmRFaWEzQ1l3ZXVuM3FRZWdWMC0yNDF6dDczbkEtUWJPMHJn?oc=5\" target=\"_blank\">War",
-   "score": -2,
-   "sentiment": "bear",
-   "category": "Géopolitique",
-   "hits": [
-    "war"
-   ],
-   "strength": 0.4
-  },
-  {
    "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQQ?oc=5",
    "date": "2026-12-19T09:14:39.000Z",
@@ -613,6 +915,19 @@
     "rally",
     "crash"
    ],
+   "strength": 0
+  },
+  {
+   "title": "Warren Buffett Delivered His Final Warning to Wall Street in 2026. Here’s What That Signals for 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNemZtLXdzaERpWkhjTHdYVGxkNmQ0bEZYTlYyZTQwTl9IaTBROTg4RW50NVV5eWVfS0RVcWhTU0ZOZ2NNM2hmeFlZRE9QVGlab1RBRGxFblktLUw5eEFuakFnYTNfYUtYWDRJb0VLMEtPNEVvamZSSDBmNDI1dW1LQjJxal9sSEFyNmhBbXBSV1FYdmNpb3hYdEFqTHItZmdpaEJCWkM2TTdvVGhTRTBRbUxvUzJmZEVyR3ZBYS12WXV2UEFvSkJaRUZIZEJ1Z2plSEdTbS1nMmF6Zw?oc=5",
+   "date": "2026-12-19T09:10:02.000Z",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNemZtLXdzaERpWkhjTHdYVGxkNmQ0bEZYTlYyZTQwTl9IaTBROTg4RW50NVV5eWVfS0RVcWhTU0ZOZ2NNM2hmeFlZRE9QVGlab1RBRGxFblktLUw5eEFuakFnYTNfYUtYWDRJb0VLMEtPNEVvamZSSDBmNDI1dW1LQjJxal9sSEFyNmhBbXBSV1FYdmNpb3hYdEFqTHItZmdpaEJCWkM2TTdvVGhTRTBRbUxvUzJmZEVyR3",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
    "strength": 0
   },
   {
@@ -631,7 +946,7 @@
   {
    "title": "Inflation and how consumers feel about the economy remain the big focus this week",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUxnUS1vVHNqUGNTNDJ4aUg4cnhPTzdsdDdIeVZSbGtvRXBPLUNfMkl2LUlNWTRnUnRkazdvbks3cTR0Z2NTbGQtSXctM0V3VUpIcm9UZVZrN0Zhd2thU1RWbW9FZE5ESlduUkRyZ2p6bnkwSTlEVzU1X19mcktvdkxpT0puQzFrZ051eUdSTGxwOGJOY2tvTXNrdHB2dF9TVUxyQ0dVSlA?oc=5",
-   "date": "2026-12-19T09:06:56.000Z",
+   "date": "2026-12-19T09:06:41.000Z",
    "source": "The Edwardsville Intelligencer",
    "lang": "en",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUxnUS1vVHNqUGNTNDJ4aUg4cnhPTzdsdDdIeVZSbGtvRXBPLUNfMkl2LUlNWTRnUnRkazdvbks3cTR0Z2NTbGQtSXctM0V3VUpIcm9UZVZrN0Zhd2thU1RWbW9FZE5ESlduUkRyZ2p6bnkwSTlEVzU1X19mcktvdkxpT0puQzFrZ051eUdSTGxwOGJOY2tvTXNrdHB2dF9TVUxyQ0dVSlA?oc=5\" target=\"_blank\">",
@@ -683,38 +998,12 @@
    "strength": 0
   },
   {
-   "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
-   "link": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/?.tsrc=rss",
-   "date": "2026-12-19T08:20:01.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "It's outperforming the market this year, as usual.",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
    "title": "5 S&P 500 Stocks Hit 52-Week Lows On Friday",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkJNTDFwemxtOU9VVUNVamtiOUl5VXN3X3FPM1BzZjlKbkNIR1dxN01tZnhQbTZTYThIcHdlNEF1M3ZrMTZGSWM3WVIxNHY3aU9WeUQ5MktXWXlmbUY1dXZGSzI5U0tBYm94bXVhSUNmQ2F4VUVyNHJ1SEZxeDYtWFdxellxLTNBQzRqNS02cExzWkJQcnVlSWFGaVZ2VGV3SHBOOA?oc=5",
    "date": "2026-12-19T08:10:34.000Z",
    "source": "Trefis",
    "lang": "en",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkJNTDFwemxtOU9VVUNVamtiOUl5VXN3X3FPM1BzZjlKbkNIR1dxN01tZnhQbTZTYThIcHdlNEF1M3ZrMTZGSWM3WVIxNHY3aU9WeUQ5MktXWXlmbUY1dXZGSzI5U0tBYm94bXVhSUNmQ2F4VUVyNHJ1SEZxeDYtWFdxellxLTNBQzRqNS02cExzWkJQcnVlSWFGaVZ2VGV3SHBOOA?oc=5\" target=\"_blank\">5 S&P",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Invesco S and P 500 BuyWrite ETF (PBP) ETF Price and Holdings",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUFUYVRTbnVPS0x6TjAyd19kNTBJNmgxMlVNTUdyR0d1NkprNFZWNkdDYTNrcmhDZUliMDlPWEZpWG9xSldjV09uUm96dFlyX2t1WERDc01odU5pdUMzUjdSTlRjaXJnZFpDTW94dm1sTlNIdFhGbzlfQ1F4eVFlc2RCYTk2OVR0TjBmcGF3?oc=5",
-   "date": "2026-12-19T08:07:36.000Z",
-   "source": "Business Insider",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUFUYVRTbnVPS0x6TjAyd19kNTBJNmgxMlVNTUdyR0d1NkprNFZWNkdDYTNrcmhDZUliMDlPWEZpWG9xSldjV09uUm96dFlyX2t1WERDc01odU5pdUMzUjdSTlRjaXJnZFpDTW94dm1sTlNIdFhGbzlfQ1F4eVFlc2RCYTk2OVR0TjBmcGF3?oc=5\" target=\"_blank\">Invesco S and P 500 BuyWrite ETF (P",
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
@@ -786,312 +1075,6 @@
    "sentiment": "neutral",
    "category": "Tech",
    "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
-   "date": "2026-12-19T07:38:50.000Z",
-   "source": "NiftyTrader",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5\" target=\"_blank\">Global Markets Today, Dec 19: Nasdaq Surges 5.51% T",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "surges"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Wall Street : le retour en grâce, mais pas là où on l’attendait",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5",
-   "date": "2026-12-19T07:15:00.000Z",
-   "source": "Le Revenu",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5\" target=\"_blank\">Wall St",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Trump Renews Attack on Fed Governor Lisa Cook, Calls Her 'Incompetent' | Trump Vs US Federal Reserve",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLWZEeFBnMGNtQTVKa3I0WTRBMFQ2NmhsSXRMR3VfZFRVRUxqS3hLaVBCU0xMc1UtQnVaUEtVOTV5T3o2YUJiZEwxWkdrak9OekZHTlZuU2dxbElQSzNhOFJoaEh6VGU1OFpBOTdfczFUUVdOQW1XWmNhZ0pWWUlIVXVROEN4Y3dVMGZ6c3Nmd0hOTzEyS1p5NHlWWG5GZEFveldsWGN1Qi1xdkZubFBTWjM0U0V6VDZNaG03c2VfbnRXdTVpNVJrSFlUSmJGWWN0aFpWcDVkdlc0ejVyYXBxYtIB5gFBVV95cUxPbkpycGpxajVGU3NzejdXZG9Qc1ZKcm4zVm5sRzZoOGVoQXVfTDVIQTl0d09qSWRWUmFHUjBjQXBsaU9RQW1WOHo2RE5kVGJMUkdXSTBVeXlrdVJUQURRV0ZPYUxuQmF6RldpclB6VHlCNjZpOHlEN2RrbDdkWlFRZlB0TUtiWjQtMEs2WWRKNzRMTFBIMW16OGxRckIta0VIWlQtZTdjaWxqaVEzbGVYNEJvUXNHc3JqOVo2TkZ2MnNIU1F0WGZ1b0N5WGJhMXZNSVVnRHd5bTYxZjRGcEJrLVpFdHRGdw?oc=5",
-   "date": "2026-12-19T07:10:36.000Z",
-   "source": "Livemint",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLWZEeFBnMGNtQTVKa3I0WTRBMFQ2NmhsSXRMR3VfZFRVRUxqS3hLaVBCU0xMc1UtQnVaUEtVOTV5T3o2YUJiZEwxWkdrak9OekZHTlZuU2dxbElQSzNhOFJoaEh6VGU1OFpBOTdfczFUUVdOQW1XWmNhZ0pWWUlIVXVROEN4Y3dVMGZ6c3Nmd0hOTzEyS1p5NHlWWG5GZEFveldsWGN1Qi1xdkZubFBTWjM0U0V6VDZNaG",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Nasdaq 100 forecast: What does today’s CPI mean for US stocks?",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXJ1bE1mT1Q5bmJ3bUFZZWc4RlJ6eHhUOWVMYW9LUmM1VzJDcGI1SE1jQlpEVFdNT3RMUjBuOFBlbnY0Ui1CdXlGTGpJUmdISE9WVjNFUzRXeVBrcFZyYTlzblFlRkt1M2ItdVZFOGFqTVNSOS0xMWhFcXFqMm11TUJmM0FCNk5jMkZia25rYTZrdUk0a2NpQWxqRUJaSmV5ZFZLRlJ1cVFtVzA?oc=5",
-   "date": "2026-12-19T07:02:10.000Z",
-   "source": "Forex.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcXJ1bE1mT1Q5bmJ3bUFZZWc4RlJ6eHhUOWVMYW9LUmM1VzJDcGI1SE1jQlpEVFdNT3RMUjBuOFBlbnY0Ui1CdXlGTGpJUmdISE9WVjNFUzRXeVBrcFZyYTlzblFlRkt1M2ItdVZFOGFqTVNSOS0xMWhFcXFqMm11TUJmM0FCNk5jMkZia25rYTZrdUk0a2NpQWxqRUJaSmV5ZFZLRlJ1cVFtVzA?oc=5\" target=\"_bla",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "iPath Series B S&P 500 VIX Short-Term Futures ETN (VXX)",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQTI4SGhET0R6LXRVTHRQc1pGU0lCTzdXcWtiVkJlN3VkenJGWnZHTDZla3NDXzlON1NQR3lwTDlYdFlmaUY5bXU4RDl3VnFpWW5yTVZyUGRSOHZNMGVlZmVSLURsTVlBekFkWGNsX2FmNTE1SnU4ZzFtVGxtbkVEbFVDTFhvWG9DVV8ySGx0WUk?oc=5",
-   "date": "2026-12-19T06:50:01.000Z",
-   "source": "Yahoo! Finance Canada",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPQTI4SGhET0R6LXRVTHRQc1pGU0lCTzdXcWtiVkJlN3VkenJGWnZHTDZla3NDXzlON1NQR3lwTDlYdFlmaUY5bXU4RDl3VnFpWW5yTVZyUGRSOHZNMGVlZmVSLURsTVlBekFkWGNsX2FmNTE1SnU4ZzFtVGxtbkVEbFVDTFhvWG9DVV8ySGx0WUk?oc=5\" target=\"_blank\">iPath Series B S&P 500 VIX Short",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "No rate hike likely till Union Budget, FY27 GDP growth may hit 7.7 pc: SBI",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHpyN2JiVDJBTVJRbjYtUzJlOTRNa1cwVmJDZGVMZGd0c2lIX3NCZEdFVWRGeHdNMkk0UzJiNVBZdHo2QWNFNERUanNxM0tXcUlNRDNZV1Zva3RzdGRfb0VfOXJEY0xwdThZbTJ4U1B3WnhjVGdwQVFIWW5iSHFaSC03V1ZWUlhPQjdaUzJZZlE5ODQzM2o0ZWxidFQ4OEN0Y2lNT041V05tUVozMGZyZNIBsAFBVV95cUxQMHpyN2JiVDJBTVJRbjYtUzJlOTRNa1cwVmJDZGVMZGd0c2lIX3NCZEdFVWRGeHdNMkk0UzJiNVBZdHo2QWNFNERUanNxM0tXcUlNRDNZV1Zva3RzdGRfb0VfOXJEY0xwdThZbTJ4U1B3WnhjVGdwQVFIWW5iSHFaSC03V1ZWUlhPQjdaUzJZZlE5ODQzM2o0ZWxidFQ4OEN0Y2lNT041V05tUVozMGZyZA?oc=5",
-   "date": "2026-12-19T06:40:34.000Z",
-   "source": "Social News XYZ",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHpyN2JiVDJBTVJRbjYtUzJlOTRNa1cwVmJDZGVMZGd0c2lIX3NCZEdFVWRGeHdNMkk0UzJiNVBZdHo2QWNFNERUanNxM0tXcUlNRDNZV1Zva3RzdGRfb0VfOXJEY0xwdThZbTJ4U1B3WnhjVGdwQVFIWW5iSHFaSC03V1ZWUlhPQjdaUzJZZlE5ODQzM2o0ZWxidFQ4OEN0Y2lNT041V05tUVozMGZyZNIBsAFBVV95cU",
-   "score": -3,
-   "sentiment": "bear",
-   "category": "Fed / taux",
-   "hits": [
-    "rate hike"
-   ],
-   "strength": 0.6
-  },
-  {
-   "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5",
-   "date": "2026-12-19T06:18:16.000Z",
-   "source": "富途牛牛",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5\" target=\"_blank\">The stronger the \"S",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Fed / taux",
-   "hits": [
-    "rally"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbks5ZkNZZ2tHTXlOb3hJaVhXS0ZqdU42OUp0V1k2RkQxNkZWR1J4UWt4TUdQVklxMkthUWlPX1RIMDlyQmE0bXBWSWhWcVE1N3lTNjBBNzE5bU8zRFJ3aGNudnJEN1RGLVlzT3dwWUZ2SXVxb25pZVhoUWdqSnlDMjhYN1dyUUVTd1lBeVFsR0I0SExhTTYyTTI5UlplcEE?oc=5",
-   "date": "2026-12-19T05:23:00.000Z",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbks5ZkNZZ2tHTXlOb3hJaVhXS0ZqdU42OUp0V1k2RkQxNkZWR1J4UWt4TUdQVklxMkthUWlPX1RIMDlyQmE0bXBWSWhWcVE1N3lTNjBBNzE5bU8zRFJ3aGNudnJEN1RGLVlzT3dwWUZ2SXVxb25pZVhoUWdqSnlDMjhYN1dyUUVTd1lBeVFsR0I0SExhTTYyTTI5UlplcEE?oc=5\" target=\"_blank\">The Stock Ma",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Spain’s inflation outlook improves, but unemployment is forecast to remain above 10%",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmdZRVlXT2tGYlFKRXBSN3IwZV9OMDhpSjVGYm1Xc0VYdk5tYmdaUFN5M1hUV3lKVUNJc1EtNVBqLUZpeTAzampYOXY5UmZzMzQzcDV1eGtva1BwUE1aUXVESTVNajg3bnJGN2V5ZlBxS01TUEN0aFYtbHVlR2FhMEF6ek1senlUdHZPVVZNeTlLb1dqYVVBSEpvTnA?oc=5",
-   "date": "2026-12-19T05:19:31.000Z",
-   "source": "www.razonysaber.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmdZRVlXT2tGYlFKRXBSN3IwZV9OMDhpSjVGYm1Xc0VYdk5tYmdaUFN5M1hUV3lKVUNJc1EtNVBqLUZpeTAzampYOXY5UmZzMzQzcDV1eGtva1BwUE1aUXVESTVNajg3bnJGN2V5ZlBxS01TUEN0aFYtbHVlR2FhMEF6ek1senlUdHZPVVZNeTlLb1dqYVVBSEpvTnA?oc=5\" target=\"_blank\">Spain’s inflatio",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Les indices boursiers américains ont fortement progressé en fin de semaine.",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5acDlKT19xc1hzcFd0bDJhbElVRW9HSllmNFBUNDNBMGFSaVdHQWhnMkRuMktSOEdCMzVzUnYzVDM3MFlxVWdHUk9KY0VTSm1ZVVFmLTlabjNsMG5GVFJFY3ZRbTBUTVdnM1dsbC1XRUhxQ2oyVk4zdzlRVTU?oc=5",
-   "date": "2026-12-19T04:41:21.000Z",
-   "source": "Vietnam.vn",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5acDlKT19xc1hzcFd0bDJhbElVRW9HSllmNFBUNDNBMGFSaVdHQWhnMkRuMktSOEdCMzVzUnYzVDM3MFlxVWdHUk9KY0VTSm1ZVVFmLTlabjNsMG5GVFJFY3ZRbTBUTVdnM1dsbC1XRUhxQ2oyVk4zdzlRVTU?oc=5\" target=\"_blank\">Les indices boursiers américains ont fortement progressé en ",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Tech Volatility, Broader Resilience",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVNiU0xNejdGa3pUbWxSeFdHaWtyZGNRWmx1TV9TNnhpbG5kMHZnNVI5QlNzVVltWTFKSHk5ZkNYaUhNNWNYQXRqNGVpZmliTkRoVms0Y1lVN0dqdXl2NENJeE9BMHdveEJGZHAxU3JoSlZXRDVIQVo1SHlGaUVKdmdSclE5dmxwQW1ydHg2eGR6Nm5yMHFyZldIZVdHVFFmNlZqay04cDM5SDgxRzJWbldrS09hb3RHNXBj?oc=5",
-   "date": "2026-12-19T04:21:20.000Z",
-   "source": "BNY",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVNiU0xNejdGa3pUbWxSeFdHaWtyZGNRWmx1TV9TNnhpbG5kMHZnNVI5QlNzVVltWTFKSHk5ZkNYaUhNNWNYQXRqNGVpZmliTkRoVms0Y1lVN0dqdXl2NENJeE9BMHdveEJGZHAxU3JoSlZXRDVIQVo1SHlGaUVKdmdSclE5dmxwQW1ydHg2eGR6Nm5yMHFyZldIZVdHVFFmNlZqay04cDM5SDgxRzJWbldrS09hb3RHNX",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "The S&P 500 Notches Its First Three Straight 1% Gains Since April 2025 as All 11 Sectors Rise Again",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbThHeEY0X0lRNHdJNHZ0M2xWVnlmZlJSZ3hfMzVQNERaUEd0cERKc1E4dmctaDhGQWVPOVpzNEhuOFhwM3R5Z0d4cFBGVVNQWW9TYXZ0R0QxU0hhTTU5WjRfMEQtNnlnMHEzVE1BVE1jN1gydmFRRXRUcWYxcEVfajQyV2lUWFBULW1yMlFWLUs3QWE3b2dBdUJ4YmEyM05JY1hfYnR3RjRyemlHLUxzV0tMZVd2a1pjdVlLUHRsRVhRQTNiR1FhX09oZ3ZJZEc1TnNyYUJDSmU?oc=5",
-   "date": "2026-12-19T04:14:46.000Z",
-   "source": "RealMoney Pro",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbThHeEY0X0lRNHdJNHZ0M2xWVnlmZlJSZ3hfMzVQNERaUEd0cERKc1E4dmctaDhGQWVPOVpzNEhuOFhwM3R5Z0d4cFBGVVNQWW9TYXZ0R0QxU0hhTTU5WjRfMEQtNnlnMHEzVE1BVE1jN1gydmFRRXRUcWYxcEVfajQyV2lUWFBULW1yMlFWLUs3QWE3b2dBdUJ4YmEyM05JY1hfYnR3RjRyemlHLUxzV0tMZVd2a1pjdV",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "gains"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Amcor (AMCR) Stock Still Looks Undervalued Following A 10% Five Year Decline",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV25qUko0di1IQnVmdzJYeUsyMnAwcWtyS1BFMURfMm5XM3FpRFNFRmcweTlWaGoyUUhubnVBcmwxUXJ4Q0gwakppNzIwMVdwb3p2VlBqME41MzFxZ0xFTG1odDN6X3o0NzBMSjV2ME5ZejlFbWtoUDQ4RzB1UU9EdnNNMA?oc=5",
-   "date": "2026-12-19T03:55:57.000Z",
-   "source": "Yahoo! Finance Canada",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNV25qUko0di1IQnVmdzJYeUsyMnAwcWtyS1BFMURfMm5XM3FpRFNFRmcweTlWaGoyUUhubnVBcmwxUXJ4Q0gwakppNzIwMVdwb3p2VlBqME41MzFxZ0xFTG1odDN6X3o0NzBMSjV2ME5ZejlFbWtoUDQ4RzB1UU9EdnNNMA?oc=5\" target=\"_blank\">Amcor (AMCR) Stock Still Looks Undervalued Follow",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONVZ0U1pJMjhmNWdTY0xDVzRsSU5SQUpMTGNyMVZMVXZBUlRMbGhobWlCbTVLYS1YUDJqWEhOVXF3MW9UM3lNZjE3bkpoVC1XTWVMZFZXaGRiZTJSbGt6b1g3V29QUXFwSUdUUHBWRkRxS2o4RFlidXJWRVFzRkFXdkQtYzE4VkU1dnl6N29GM2dXT3R3eHlIcjZIY2dycmVNUEs5WW9fc3JkWEplZTk3QkEtTFFmN2tBb0NiZGNUZi14WmNOZmxHYlYzYlZkRjJIQ3I5Tm5JNnVDQi1rSkJaVEk0cnlsX3hGLXFBRnRja2JHTjdvbnFGOGFNNlNOZENnekFOUXdmS3FIZjNLTmfSAZMCQVVfeXFMT0ZwWTFGVUI5Z2FlZU9ab3R2QmxSM2kzb0lJQzFsQVVoeWV1LTFwY0RPU1NLRGNmN2NCdTdlNjE0UE4weURGNWVtVThaUEdRNnVmaUVLTV9IY0Q1NWMxQzZleVpFLXVSOUU0UWNKNHVwNW05MmxPMU9ReFF2R1hkQ1M5MmRDT3dHV3FGX0F3MGpmcG1pLW82NDNfaWE0VFNETUFrYjB0TmVJR3BMcG5jMldRbWR4NG82SWVGaW1oWHlOSnVtRGlCd25xb19iSnBoQ20zWVVtWGV1M1M1dFd0RGctYVVDUkplNm45LXVJeE1xTVF0ZUJEcXpIeUxFamR3LXV1ckJDWkZWMXhQcjVOVlhmX0k?oc=5",
-   "date": "2026-12-19T03:42:49.000Z",
-   "source": "The Economic Times",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxONVZ0U1pJMjhmNWdTY0xDVzRsSU5SQUpMTGNyMVZMVXZBUlRMbGhobWlCbTVLYS1YUDJqWEhOVXF3MW9UM3lNZjE3bkpoVC1XTWVMZFZXaGRiZTJSbGt6b1g3V29QUXFwSUdUUHBWRkRxS2o4RFlidXJWRVFzRkFXdkQtYzE4VkU1dnl6N29GM2dXT3R3eHlIcjZIY2dycmVNUEs5WW9fc3JkWEplZTk3QkEtTFFmN2tBb0",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Inflation",
-   "hits": [
-    "rally"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Stock Market Today: S&P 500 and Nasdaq Rise Ahead of $7.6 Trillion Triple Witching",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQmJSOEpTSk5zNXkyQjRhVFZoWmFPWWVDYmdsdkplY0J6TDRnNWVGU0NCaWlua1lQVXMwREJzY2RvTkIyU2tkaEc3bF9pNUlydnV4Q1lYaG51OFhnQmYzZ2x5c2Q2UmM0MTF1b3ZSN2xOM05zOFM4M01ueklXTmYyREE2ODZhb3RxZGhDOVhwdUd6clhNczJOVkZYc2tTN0hLVmxrZk9XaVUzcURVOUlHcUMwQnc5TlJFMHZTdWQ4Zw?oc=5",
-   "date": "2026-12-19T03:32:37.000Z",
-   "source": "CryptoRank",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNQmJSOEpTSk5zNXkyQjRhVFZoWmFPWWVDYmdsdkplY0J6TDRnNWVGU0NCaWlua1lQVXMwREJzY2RvTkIyU2tkaEc3bF9pNUlydnV4Q1lYaG51OFhnQmYzZ2x5c2Q2UmM0MTF1b3ZSN2xOM05zOFM4M01ueklXTmYyREE2ODZhb3RxZGhDOVhwdUd6clhNczJOVkZYc2tTN0hLVmxrZk9XaVUzcURVOUlHcUMwQnc5TlJFMH",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "rise"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3ZaT1BQVFNEaEFLZlpXOU9NLXotdlcxMFhPOVczVHFQdk5rZjNWQVNOOUM5OTZzMEJ1S0FiWXVFbmtJSEx6NEcxeVpITDJpeEhzRjBTa1dvZDNHdWdueTktdjNBbjl1U0lZTnd5c0pIRy1JY3pRN2lTU2w4Vzg5OExMcFB2TUNUUDFzb0xkT2hDNkw4TVR1UlJxZGJ4SFJTSmpaLWFPOHIzSlowWUU0dGhIZ0lBbXhSaVNkTURUN0NfLWd1aGc?oc=5",
-   "date": "2026-12-19T03:29:55.000Z",
-   "source": "Forex.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3ZaT1BQVFNEaEFLZlpXOU9NLXotdlcxMFhPOVczVHFQdk5rZjNWQVNOOUM5OTZzMEJ1S0FiWXVFbmtJSEx6NEcxeVpITDJpeEhzRjBTa1dvZDNHdWdueTktdjNBbjl1U0lZTnd5c0pIRy1JY3pRN2lTU2w4Vzg5OExMcFB2TUNUUDFzb0xkT2hDNkw4TVR1UlJxZGJ4SFJTSmpaLWFPOHIzSlowWUU0dGhIZ0lBbXhSaV",
-   "score": -3,
-   "sentiment": "bear",
-   "category": "Fed / taux",
-   "hits": [
-    "tariff",
-    "fears"
-   ],
-   "strength": 0.6
-  },
-  {
-   "title": "$iShares Core S&P 500 ETF (IVV.US)$$Vanguard S&P 500 ETF (VOO.US)$$SPDR S&P 500 ETF (SPY.US)$$Xtrackers S&P 500 UCITS ETF (XUS.SG)$ SP500 was almost reaching a death cross (50 day MA blue line going below 200 day MA pink line). But s",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3FodXdwSjgySUhLVm1MZmxhLThQZmtjQ0pqRHJLZVEydHFCaDdRNlZtRzFOYjZYZ3lUMmtlRWo0VFVaWHAzc1lLWTIxSWVXYjRpc2k4NHRqQjdsTHUyRUQyb01OZU9QU1FXYzBxVlZEampkR0JjUUktTkNKM0hGMDRlb3VBQVZLaVRfRjYyQXI3NmlWMU5haWh6ZzE?oc=5",
-   "date": "2026-12-19T02:44:13.000Z",
-   "source": "Moomoo",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3FodXdwSjgySUhLVm1MZmxhLThQZmtjQ0pqRHJLZVEydHFCaDdRNlZtRzFOYjZYZ3lUMmtlRWo0VFVaWHAzc1lLWTIxSWVXYjRpc2k4NHRqQjdsTHUyRUQyb01OZU9QU1FXYzBxVlZEampkR0JjUUktTkNKM0hGMDRlb3VBQVZLaVRfRjYyQXI3NmlWMU5haWh6ZzE?oc=5\" target=\"_blank\">$iShares Core S&",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3dLa09IMTE5Rlcwa0ctcjJ0SzdDaUpISjNtcWdLbkNxWjJqQkpOcUVsZV8xNm1MSUVHcHJsV1pfTlctcHdVYml2LXNzeFEwMF9NTTBUSDVoRThVbG9JNnJqMXBJNzJDTGZWWGFkNHYxanZrbnRiZ0xEOTdkWWFnREFObWtLVHJkTU5Nb1FfckdGVjRrQWk2dE5wUXFOUmIwUm1RZGMzSW00a0g0YUsteGd6WjM?oc=5",
-   "date": "2026-12-19T02:15:30.000Z",
-   "source": "WXLV",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3dLa09IMTE5Rlcwa0ctcjJ0SzdDaUpISjNtcWdLbkNxWjJqQkpOcUVsZV8xNm1MSUVHcHJsV1pfTlctcHdVYml2LXNzeFEwMF9NTTBUSDVoRThVbG9JNnJqMXBJNzJDTGZWWGFkNHYxanZrbnRiZ0xEOTdkWWFnREFObWtLVHJkTU5Nb1FfckdGVjRrQWk2dE5wUXFOUmIwUm1RZGMzSW00a0g0YUsteGd6WjM?oc=5\" ",
-   "score": -2,
-   "sentiment": "bear",
-   "category": "Géopolitique",
-   "hits": [
-    "tariffs"
-   ],
-   "strength": 0.4
-  },
-  {
-   "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXl0V1gzV0szOXU5OWhuVlhQcEYzN2QyNTI4WExaT3BxTjVfN0RIQS04MzdBZmYtSFhMWFYtVGpnbFJzMXFfMklvZ29WblJHeFQzanhqYVgwdWllZ1dxRzNhZWpSSFBPSW9nNVdoOWo2OEVSTXdSWWlLT3g3cjVnR2lteDAtVGtaTmYwSTJvWW02LXVHeTYxRnFldjNVUG9RV0xYWkliQUdYdnV0M2M0X0pZVm1qY21YUlNWeHNIeGd0VHJX?oc=5",
-   "date": "2026-12-19T01:46:00.000Z",
-   "source": "The Motley Fool",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXl0V1gzV0szOXU5OWhuVlhQcEYzN2QyNTI4WExaT3BxTjVfN0RIQS04MzdBZmYtSFhMWFYtVGpnbFJzMXFfMklvZ29WblJHeFQzanhqYVgwdWllZ1dxRzNhZWpSSFBPSW9nNVdoOWo2OEVSTXdSWWlLT3g3cjVnR2lteDAtVGtaTmYwSTJvWW02LXVHeTYxRnFldjNVUG9RV0xYWkliQUdYdnV0M2M0X0pZVm1qY21YUl",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Gold, silver prices today, 19 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNb3RlR2UwTzlJVnVMYVN6TTI4UFlwdS1WOHd3QndSTDF0ZXhDR3NwZ1JKV1RrNmtMSVlIX3BsM1hhVzM1ZmMxRHQ1RE9VMTZhcXhCRDdyUUhsZEFFd2V3alZvdURnaVNuOEtkR1lXWGxibWJVR1hxQ3Exb0l4ZmdLV1F0dmtZcENIT2xlQWhJYk1HbFdSdW5EUHNuaVlVbHVLQmtSaFA2LTRZajdEQzNmaDBmYkM3ZEJhSzVRdG5iTjVwRFpCTXVyWFdnQ3Q1U09OdVVzSlJLMW5lWEE4NDN5Tk5hSUxMNDBkUDh6LWJ2bFYwaEVPZ21oU3pWRl9zTmJaemF6UERCODdvQdIBjwJBVV95cUxNWmVLU3FBcGttTG9SalBjaTBLcjZIRHFRaU1vbm5LYjFIdWZjcm5UN1BXV1N5bjB2UUxFbVZ6SXpvV2FOOV9LeDlmYWJxSFpDWnVGRnk5WHNQaUtJNnQ1RlF5aEVEc3pSdzFCbFhLUjFaTF8xZDZrNllvWTE4N05aaEhXMThMdkw5OU9rUXRoVTN6ZmRkVHpxRmpGUnR4Mm91Q0cySWN4UVJ4c2RDRXBaRmhsaVY4WjV3T1d2aXMxcXQ4OFBBVjhwODEwN3hqUTlDbnE5eUo5MVVmdlQ2bG5uWWFOTml3QmtjTXlrVFBtQVZNX0htQ2p0cllfT3FtM1ZGZlkySnNwYWhqZVkyWFdv?oc=5",
-   "date": "2026-12-19T01:41:52.000Z",
-   "source": "Livemint",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNb3RlR2UwTzlJVnVMYVN6TTI4UFlwdS1WOHd3QndSTDF0ZXhDR3NwZ1JKV1RrNmtMSVlIX3BsM1hhVzM1ZmMxRHQ1RE9VMTZhcXhCRDdyUUhsZEFFd2V3alZvdURnaVNuOEtkR1lXWGxibWJVR1hxQ3Exb0l4ZmdLV1F0dmtZcENIT2xlQWhJYk1HbFdSdW5EUHNuaVlVbHVLQmtSaFA2LTRZajdEQzNmaDBmYkM3ZEJhSz",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "E-mini S&P 500 Quality Index Futures Quotes",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVYUVBMTTVGN3o3d2lzU0NvVEdEbTZMSWo0UkQ4S01UaXc3Y0dqM0ZJQnB2YlFUYk1BRklfNkJ0UEVFRTVQWVZNNlhNaEJzSFVkSHN0RjVUZnlQOEJjNlNWeFAzNHBScDlUS3M5eVB0QXZRdk8tX3U3WmtqMEV6QjgxeXZVUnkyaVE?oc=5",
-   "date": "2026-12-19T01:38:39.000Z",
-   "source": "CME Group",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVYUVBMTTVGN3o3d2lzU0NvVEdEbTZMSWo0UkQ4S01UaXc3Y0dqM0ZJQnB2YlFUYk1BRklfNkJ0UEVFRTVQWVZNNlhNaEJzSFVkSHN0RjVUZnlQOEJjNlNWeFAzNHBScDlUS3M5eVB0QXZRdk8tX3U3WmtqMEV6QjgxeXZVUnkyaVE?oc=5\" target=\"_blank\">E-mini S&P 500 Quality Index Futures Quo",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5",
-   "date": "2026-12-19T01:32:23.000Z",
-   "source": "CEO Economy",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5\" target=\"_blank\">Can the S&P 500 rally while most stocks fall? The m",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [
-    "rally",
-    "fall"
-   ],
    "strength": 0
   }
  ]
