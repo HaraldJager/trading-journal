@@ -24,7 +24,7 @@ export function weekRow(w) {
     ret: div(w.pnl, base),                 // Rendement (%) = P&L / (capital + apports)
     winRate: div(w.wins, w.trades),        // Win rate = gagnants / trades
     avgTrade: div(w.pnl, w.trades),        // P&L moyen / trade
-    discipline: div(w.planOk, w.trades),   // Discipline = trades respectant le plan / trades
+    discipline: w.planOk === null || w.planOk === undefined ? null : div(w.planOk, w.trades), // Discipline = trades respectant le plan / trades
     capitalEnd: base + w.pnl,
   };
 }
@@ -41,10 +41,11 @@ export function compute(weeksIn, threshold = store.settings.disciplineThreshold)
   m.trades = sum(weeks.map((w) => w.trades));
   m.wins = sum(weeks.map((w) => w.wins));
   m.losses = m.trades - m.wins;
-  m.planOk = sum(weeks.map((w) => w.planOk));
+  const withPlan = weeks.filter((w) => w.planOk !== null && w.planOk !== undefined);
+  m.planOk = sum(withPlan.map((w) => w.planOk));
   m.winRate = div(m.wins, m.trades);
   m.avgTrade = div(m.totalPnl, m.trades);
-  m.discipline = div(m.planOk, m.trades);
+  m.discipline = div(m.planOk, sum(withPlan.map((w) => w.trades)));
   m.tradesPerWeek = m.trades / n;
   m.deposits = sum(weeks.map((w) => w.deposits));
   m.capitalStart = weeks[0].capital;
@@ -140,7 +141,60 @@ export function compute(weeksIn, threshold = store.settings.disciplineThreshold)
 
   // Variation semaine vs semaine précédente
   if (m.prevWeek) m.wowPnl = m.lastWeek.pnl - m.prevWeek.pnl;
+
+  // Détail par trade (trades récupérés automatiquement depuis cTrader) sur les mêmes semaines
+  const keys = new Set(weeks.map((w) => w.date + '|' + w.account));
+  const tl = store.trades.filter((t) => keys.has(weekOfMs(t.close) + '|' + t.account)).sort((a, b) => a.close - b.close);
+  m.tradeList = tl;
+  if (tl.length) tradeStats(m, tl);
   return m;
+}
+
+// Lundi (date locale) de la semaine d'un horodatage
+export function weekOfMs(ms) {
+  const d = new Date(ms - new Date(ms).getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const t = new Date(d + 'T00:00:00Z');
+  t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7));
+  return t.toISOString().slice(0, 10);
+}
+
+export const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+function tradeStats(m, tl) {
+  const nets = tl.map((t) => t.net);
+  const win = tl.filter((t) => t.net > 0), loss = tl.filter((t) => t.net < 0);
+  const dur = (l) => mean(l.filter((t) => t.open).map((t) => (t.close - t.open) / 60000));
+  m.tdCount = tl.length;
+  m.avgDuration = dur(tl);
+  m.avgDurWin = dur(win);
+  m.avgDurLoss = dur(loss);
+  m.medianTrade = median(nets);
+  m.fees = sum(tl.map((t) => (t.fees || 0) + Math.min(0, t.swap || 0)));
+  const side = (s) => { const l = tl.filter((t) => t.side === s); return { n: l.length, pnl: sum(l.map((t) => t.net)), wr: div(l.filter((t) => t.net > 0).length, l.length) }; };
+  m.long = side('long');
+  m.short = side('short');
+  // Séries de trades
+  let cur = 0, maxL = 0, maxW = 0;
+  for (const v of nets) { cur = v > 0 ? (cur > 0 ? cur + 1 : 1) : v < 0 ? (cur < 0 ? cur - 1 : -1) : 0; maxW = Math.max(maxW, cur); maxL = Math.min(maxL, cur); }
+  m.maxWinTrades = maxW;
+  m.maxLossTrades = -maxL;
+  // Par heure et par jour de clôture (heure du téléphone)
+  m.byHour = Array.from({ length: 24 }, () => ({ pnl: 0, n: 0, w: 0 }));
+  m.byDay = Array.from({ length: 7 }, () => ({ pnl: 0, n: 0, w: 0 }));
+  tl.forEach((t) => {
+    const d = new Date(t.open || t.close);
+    for (const [arr, k] of [[m.byHour, d.getHours()], [m.byDay, d.getDay()]]) { arr[k].pnl += t.net; arr[k].n++; if (t.net > 0) arr[k].w++; }
+  });
+  const pick = (arr, better) => arr.reduce((b, x, i) => (x.n && (b < 0 || (better ? x.pnl > arr[b].pnl : x.pnl < arr[b].pnl)) ? i : b), -1);
+  m.bestHour = pick(m.byHour, true); m.worstHour = pick(m.byHour, false);
+  m.bestDay = pick(m.byDay, true); m.worstDay = pick(m.byDay, false);
+}
+
+export function fmtDuration(min) {
+  if (min === null || min === undefined || isNaN(min)) return '—';
+  if (min < 1) return Math.round(min * 60) + ' s';
+  if (min < 60) return Math.round(min) + ' min';
+  if (min < 1440) { const h = Math.floor(min / 60), r = Math.round(min % 60); return `${h} h ${String(r).padStart(2, '0')}`; }
+  const d = Math.floor(min / 1440), h = Math.round((min % 1440) / 60); return `${d} j ${h} h`;
 }
 
 function corr(x, y) {
@@ -247,6 +301,19 @@ export const INDICATORS = [
   { id: 'avgGreenWeek', group: 'Régularité', label: 'Semaine verte moyenne', get: (m) => m.avgGreenWeek, f: 'moneyS', good: () => null, better: 1 },
   { id: 'avgRedWeek', group: 'Régularité', label: 'Semaine rouge moyenne', get: (m) => m.avgRedWeek, f: 'moneyS', good: () => null, better: 1 },
   { id: 'weekProfitFactor', group: 'Régularité', label: 'Profit factor (semaines)', get: (m) => m.weekProfitFactor, f: 'num', good: (m) => (m.weekProfitFactor == null ? null : m.weekProfitFactor >= 1), better: 1, hint: 'Somme des semaines vertes / somme des semaines rouges' },
+  // Détail des trades (cTrader)
+  { id: 'avgDuration', group: 'Détail des trades', label: 'Durée moyenne d’un trade', get: (m) => m.avgDuration, f: 'dur', good: () => null, better: 0, hint: 'Calculée sur les trades récupérés de cTrader' },
+  { id: 'avgDurWin', group: 'Détail des trades', label: 'Durée moyenne des gagnants', get: (m) => m.avgDurWin, f: 'dur', good: () => null, better: 0 },
+  { id: 'avgDurLoss', group: 'Détail des trades', label: 'Durée moyenne des perdants', get: (m) => m.avgDurLoss, f: 'dur', good: (m) => (m.avgDurLoss == null || m.avgDurWin == null ? null : m.avgDurLoss <= m.avgDurWin), better: -1, hint: 'Vert si tu coupes tes pertes plus vite que tu ne laisses courir tes gains' },
+  { id: 'medianTrade', group: 'Détail des trades', label: 'Trade médian', get: (m) => m.medianTrade, f: 'moneyS', good: (m) => pos(m.medianTrade), better: 1, hint: 'La moitié des trades fait mieux, l’autre moitié moins bien' },
+  { id: 'longPnl', group: 'Détail des trades', label: 'Achats : P&L', get: (m) => m.long?.pnl, f: 'moneyS', good: (m) => pos(m.long?.pnl), better: 1, sub: (m) => m.long && `${m.long.n} trades · WR ${fmt.pct(m.long.wr)}` },
+  { id: 'shortPnl', group: 'Détail des trades', label: 'Ventes : P&L', get: (m) => m.short?.pnl, f: 'moneyS', good: (m) => pos(m.short?.pnl), better: 1, sub: (m) => m.short && `${m.short.n} trades · WR ${fmt.pct(m.short.wr)}` },
+  { id: 'bestHour', group: 'Détail des trades', label: 'Meilleure heure', get: (m) => (m.bestHour >= 0 ? `${m.bestHour} h` : null), f: 'text', good: () => null, better: 0, sub: (m) => m.bestHour >= 0 && fmt.money(m.byHour[m.bestHour].pnl, true), hint: 'Heure d’ouverture des trades (heure du téléphone)' },
+  { id: 'worstHour', group: 'Détail des trades', label: 'Pire heure', get: (m) => (m.worstHour >= 0 ? `${m.worstHour} h` : null), f: 'text', good: () => null, better: 0, sub: (m) => m.worstHour >= 0 && fmt.money(m.byHour[m.worstHour].pnl, true) },
+  { id: 'bestDay', group: 'Détail des trades', label: 'Meilleur jour', get: (m) => (m.bestDay >= 0 ? DAYS[m.bestDay] : null), f: 'text', good: () => null, better: 0, sub: (m) => m.bestDay >= 0 && fmt.money(m.byDay[m.bestDay].pnl, true) },
+  { id: 'worstDay', group: 'Détail des trades', label: 'Pire jour', get: (m) => (m.worstDay >= 0 ? DAYS[m.worstDay] : null), f: 'text', good: () => null, better: 0, sub: (m) => m.worstDay >= 0 && fmt.money(m.byDay[m.worstDay].pnl, true) },
+  { id: 'maxLossTrades', group: 'Détail des trades', label: 'Plus longue série de trades perdants', get: (m) => m.maxLossTrades, f: 'int', good: () => null, better: -1 },
+  { id: 'fees', group: 'Détail des trades', label: 'Frais payés', get: (m) => m.fees, f: 'money', good: () => null, better: 1, hint: 'Commissions, frais de conversion et swaps payés' },
   // Risque
   { id: 'maxDD', group: 'Risque', label: 'Drawdown max', get: (m) => m.maxDD, f: 'pct', good: (m) => m.maxDD > -0.1, better: 1, hint: 'Plus forte baisse depuis un sommet (rendements composés). Vert si moins de 10 %.' },
   { id: 'maxDDEur', group: 'Risque', label: 'Drawdown max (€)', get: (m) => m.maxDDEur, f: 'money', good: () => null, better: 1 },
@@ -266,6 +333,8 @@ export const CHARTS = [
   { id: 'chart_rates', label: 'Win rate et discipline' },
   { id: 'chart_dist', label: 'Répartition des rendements' },
   { id: 'chart_scatter', label: 'Discipline vs rendement' },
+  { id: 'chart_hours', label: 'P&L par heure' },
+  { id: 'chart_days', label: 'P&L par jour de la semaine' },
   { id: 'chart_tv', label: 'Cours en direct (TradingView)' },
 ];
 
@@ -288,6 +357,8 @@ export function formatValue(ind, m) {
     case 'pctS': return fmt.pct(v, true);
     case 'int': return fmt.int(v);
     case 'num1': return fmt.num(v, 1);
+    case 'dur': return fmtDuration(v);
+    case 'text': return v ?? '—';
     case 'weeks': return v == null ? '—' : `${v} sem.`;
     case 'streak': { if (v == null) return '—'; if (v === 0) return '0'; const a = Math.abs(v); return `${a} ${v > 0 ? 'verte' : 'rouge'}${a > 1 ? 's' : ''}`; }
     default: return fmt.num(v);

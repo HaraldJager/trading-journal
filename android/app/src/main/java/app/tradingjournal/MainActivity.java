@@ -16,7 +16,11 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
 
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
 import java.io.OutputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
 /** Appli Android : affiche la web-app Trading Journal et alimente le widget. */
@@ -37,6 +41,8 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setSupportMultipleWindows(false);
+        // Agent de navigateur de bureau : la connexion cTrader via Google le demande dans une WebView
+        s.setUserAgentString("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36");
         web.addJavascriptInterface(new Bridge(), "TJBridge");
 
         web.setWebViewClient(new WebViewClient() {
@@ -45,6 +51,9 @@ public class MainActivity extends Activity {
                 if (!req.isForMainFrame()) return false;
                 String url = req.getUrl().toString();
                 if (url.startsWith(BASE)) return false;
+                String host = req.getUrl().getHost();
+                // Connexion cTrader : reste dans l'appli pour revenir ensuite sur le journal avec le code
+                if ("id.ctrader.com".equals(host) || "accounts.google.com".equals(host)) return false;
                 openExternal(req.getUrl()); // TradingView, broker, articles : appli ou navigateur
                 return true;
             }
@@ -143,6 +152,28 @@ public class MainActivity extends Activity {
                 return true;
             } catch (Exception e) {
                 return false;
+            }
+        }
+
+        /** Échange ou renouvellement du jeton cTrader (l'API n'autorise pas cet appel depuis une page web). */
+        @JavascriptInterface
+        public String ctraderToken(String query) {
+            try {
+                HttpURLConnection c = (HttpURLConnection) new URL("https://openapi.ctrader.com/apps/token?" + query).openConnection();
+                c.setRequestProperty("Accept", "application/json");
+                c.setConnectTimeout(15000);
+                c.setReadTimeout(20000);
+                int code = c.getResponseCode();
+                InputStream in = code >= 400 ? c.getErrorStream() : c.getInputStream();
+                if (in == null) return "{\"errorCode\":\"HTTP " + code + "\"}";
+                ByteArrayOutputStream buf = new ByteArrayOutputStream();
+                byte[] b = new byte[8192];
+                int n;
+                while ((n = in.read(b)) > 0) buf.write(b, 0, n);
+                in.close();
+                return buf.toString("UTF-8");
+            } catch (Exception e) {
+                return "{\"errorCode\":\"NETWORK\",\"description\":\"Connexion à cTrader impossible\"}";
             }
         }
 

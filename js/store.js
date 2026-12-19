@@ -24,10 +24,10 @@ function load() {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY));
     if (raw && Array.isArray(raw.weeks)) {
-      return { weeks: raw.weeks, settings: { ...DEFAULT_SETTINGS, ...raw.settings } };
+      return { weeks: raw.weeks, trades: Array.isArray(raw.trades) ? raw.trades : [], settings: { ...DEFAULT_SETTINGS, ...raw.settings } };
     }
   } catch (e) { /* données illisibles : on repart de zéro */ }
-  return { weeks: [], settings: { ...DEFAULT_SETTINGS } };
+  return { weeks: [], trades: [], settings: { ...DEFAULT_SETTINGS } };
 }
 
 const state = load();
@@ -41,6 +41,40 @@ function persist() {
 export const store = {
   get weeks() { return [...state.weeks].sort((a, b) => a.date.localeCompare(b.date)); },
   get settings() { return state.settings; },
+  get trades() { return state.trades; },
+
+  // Trades importés de cTrader (fusion par identifiant de deal) ; renvoie le nombre de nouveaux trades
+  mergeTrades(list) {
+    const ids = new Map(state.trades.map((t, i) => [t.id, i]));
+    let added = 0;
+    for (const t of list) {
+      if (ids.has(t.id)) state.trades[ids.get(t.id)] = { ...state.trades[ids.get(t.id)], ...t };
+      else { state.trades.push(t); added++; }
+    }
+    persist();
+    return added;
+  },
+  // Semaines calculées à partir des trades : met à jour les chiffres, garde « selon le plan », l'état mental et les notes.
+  // Une semaine saisie à la main à la même date n'est jamais écrasée.
+  applySyncedWeeks(account, rows) {
+    let created = 0, updated = 0, skipped = 0;
+    for (const r of rows) {
+      const i = state.weeks.findIndex((w) => w.date === r.date && w.account === account);
+      if (i >= 0 && state.weeks[i].source !== 'ctrader') { skipped++; continue; }
+      if (i >= 0) { state.weeks[i] = { ...state.weeks[i], ...r }; updated++; }
+      else {
+        state.weeks.push({ id: 'w' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), account, source: 'ctrader', planOk: null, mood: null, note: '', ...r });
+        created++;
+      }
+    }
+    persist();
+    return { created, updated, skipped };
+  },
+  deleteSynced() {
+    state.trades = [];
+    state.weeks = state.weeks.filter((w) => w.source !== 'ctrader');
+    persist();
+  },
   onChange(fn) { listeners.add(fn); },
 
   upsertWeek(week, { propagate = false } = {}) {
@@ -79,6 +113,7 @@ export const store = {
     const data = JSON.parse(text);
     if (!Array.isArray(data.weeks)) throw new Error('Fichier invalide : pas de semaines trouvées.');
     state.weeks = data.weeks.map(sanitizeWeek);
+    state.trades = Array.isArray(data.trades) ? data.trades : [];
     if (data.settings) state.settings = { ...DEFAULT_SETTINGS, ...data.settings };
     persist();
   },
@@ -110,13 +145,14 @@ export function sanitizeWeek(w) {
     pnl: num(w.pnl) ?? 0,
     trades: num(w.trades) ?? 0,
     wins: num(w.wins) ?? 0,
-    planOk: num(w.planOk) ?? 0,
+    planOk: num(w.planOk), // vide = non renseigné (semaines remplies par cTrader)
     grossWin: num(w.grossWin),
     grossLoss: num(w.grossLoss),
     bestTrade: num(w.bestTrade),
     worstTrade: num(w.worstTrade),
     mood: num(w.mood),
     note: w.note ? String(w.note) : '',
+    ...(w.source === 'ctrader' ? { source: 'ctrader' } : {}),
   };
 }
 

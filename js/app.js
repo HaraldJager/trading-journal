@@ -1,5 +1,6 @@
 import { store, sanitizeWeek, round2, wipeEverything } from './store.js';
-import { compute, weekRow, groupBy, INDICATORS, CHARTS, isVisible, formatValue, fmt, weekLabel, periodLabel, DEFAULT_VISIBLE } from './metrics.js';
+import { compute, weekRow, groupBy, INDICATORS, CHARTS, isVisible, formatValue, fmt, weekLabel, periodLabel, DEFAULT_VISIBLE, weekOfMs, fmtDuration, DAYS } from './metrics.js';
+import * as ct from './ctrader.js';
 import { lineChart, barChart, histogram, scatter, C, hideTip } from './charts.js';
 import { readXlsx } from './xlsx.js';
 import { analyze } from './sentiment.js';
@@ -150,7 +151,7 @@ function kpiTile(ind, m) {
 document.addEventListener('click', (e) => { const i = e.target.closest('.info'); if (i) toast(i.dataset.hint); });
 
 function chartSub(id) {
-  return { chart_equity: 'fin de semaine', chart_weekly: 'vert = gain, rouge = perte', chart_drawdown: 'distance au sommet', chart_dist: 'nb de semaines', chart_scatter: 'chaque point = une semaine', chart_tv: esc(store.settings.symbol) }[id] || '';
+  return { chart_equity: 'fin de semaine', chart_weekly: 'vert = gain, rouge = perte', chart_drawdown: 'distance au sommet', chart_dist: 'nb de semaines', chart_scatter: 'chaque point = une semaine', chart_hours: 'heure d’ouverture · trades cTrader', chart_days: 'jour d’ouverture · trades cTrader', chart_tv: esc(store.settings.symbol) }[id] || '';
 }
 const legendRates = () => `<div class="legend"><span><i style="background:${C.accent}"></i>Win rate</span><span><i style="background:${C.blue}"></i>Discipline</span></div>`;
 
@@ -179,6 +180,14 @@ function drawChart(id, box, m) {
       return histogram(box, { values: m.weeks.map((w) => w.ret ?? 0), fmtX: (v) => fmt.pct(v) });
     case 'chart_scatter':
       return scatter(box, { points: m.weeks.filter((w) => w.discipline !== null).map((w) => ({ x: w.discipline, y: w.ret ?? 0, label: weekLabel(w.date) })), fmtX: pct0, fmtY: (v) => fmt.pct(v) });
+    case 'chart_hours': {
+      const hs = (m.byHour || []).map((x, h) => ({ ...x, h })).filter((x) => x.n);
+      return barChart(box, { labels: hs.map((x) => `${x.h} h`), values: hs.map((x) => x.pnl), fmtY: money, tipFmt: (v) => fmt.money(v, true), subs: hs.map((x) => `${x.n} trades · WR ${fmt.pct(x.w / x.n)}`) });
+    }
+    case 'chart_days': {
+      const ds = [1, 2, 3, 4, 5, 6, 0].map((d) => ({ ...(m.byDay || [])[d], d })).filter((x) => x.n);
+      return barChart(box, { labels: ds.map((x) => DAYS[x.d].slice(0, 3) + '.'), values: ds.map((x) => x.pnl), fmtY: money, tipFmt: (v) => fmt.money(v, true), subs: ds.map((x) => `${x.n} trades · WR ${fmt.pct(x.w / x.n)}`) });
+    }
     case 'chart_tv':
       return tvWidget(box, 'mini-symbol-overview', { symbol: store.settings.symbol, width: '100%', height: 220, locale: 'fr', dateRange: '1M', colorTheme: 'dark', isTransparent: true, autosize: true });
   }
@@ -250,13 +259,14 @@ function renderHistorique(view, id) {
   if (id) {
     const w = store.weeks.find((x) => x.id === id);
     if (!w) { location.hash = '#historique'; return; }
-    view.innerHTML = `<button class="back" onclick="location.hash='#historique'"><svg class="i"><use href="#i-back"/></svg>Historique</button><div class="card">${weekForm(w, true)}</div>`;
+    view.innerHTML = `<button class="back" onclick="location.hash='#historique'"><svg class="i"><use href="#i-back"/></svg>Historique</button><div class="card">${weekForm(w, true)}</div>${weekTrades(w)}`;
     bindForm(view, w);
     return;
   }
   const filter = renderHistorique.filter || 'all';
   const weeks = byAccount(store.weeks, filter).map(weekRow).reverse();
   let html = `<div class="filters"><div class="tabsel" id="h-filter">${[['all', 'Tous'], ['demo', 'Démo'], ['real', 'Réel']].map(([v, l]) => `<button data-v="${v}" class="${v === filter ? 'on' : ''}">${l}</button>`).join('')}</div></div>`;
+  if (ct.ready()) html += `<div class="sync-line"><span>Trades cTrader · ${ct.cfg().lastSync ? timeAgo(ct.cfg().lastSync) : 'jamais synchronisé'}</span><button type="button" id="h-sync">Synchroniser</button></div>`;
   if (!weeks.length) html += `<div class="empty">Aucune semaine.<br><a class="btn" href="#saisie">Ajouter une semaine</a></div>`;
   let month = '';
   for (const w of weeks) {
@@ -268,7 +278,7 @@ function renderHistorique(view, id) {
     }
     const g = w.pnl > 0 ? 'good' : w.pnl < 0 ? 'bad' : '';
     html += `<div class="wk ${g}" data-id="${w.id}">
-      <div class="w-main"><div class="w-d">${weekLabel(w.date)}<span class="tag ${w.account}">${w.account === 'real' ? 'Réel' : 'Démo'}</span></div>
+      <div class="w-main"><div class="w-d">${weekLabel(w.date)}<span class="tag ${w.account}">${w.account === 'real' ? 'Réel' : 'Démo'}</span>${w.source === 'ctrader' ? '<span class="tag">auto</span>' : ''}</div>
       <div class="w-s">${w.trades} trades · WR ${fmt.pct(w.winRate)} · Discipline ${fmt.pct(w.discipline)}</div></div>
       <div class="w-p">${fmt.money(w.pnl, true)}<div class="w-s">${fmt.pct(w.ret, true)}</div></div></div>`;
   }
@@ -276,22 +286,35 @@ function renderHistorique(view, id) {
   view.innerHTML = html;
   $('#h-filter', view).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { renderHistorique.filter = b.dataset.v; route(); } });
   $$('.wk', view).forEach((el) => el.addEventListener('click', () => (location.hash = '#historique/' + el.dataset.id)));
+  $('#h-sync', view)?.addEventListener('click', () => runSync(true));
+}
+
+// Trades d'une semaine (récupérés de cTrader)
+const dayTime = (ms) => new Date(ms).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit' });
+function weekTrades(w) {
+  const tl = store.trades.filter((t) => t.account === w.account && weekOfMs(t.close) === w.date).sort((a, b) => a.close - b.close);
+  if (!tl.length) return '';
+  return `<h2><span>Trades de la semaine</span><span style="letter-spacing:0">${tl.length}</span></h2><div class="list">${tl.map((t) => `<div class="wk ${t.net > 0 ? 'good' : t.net < 0 ? 'bad' : ''}">
+    <div class="w-main"><div class="w-d">${t.side === 'long' ? 'Achat' : 'Vente'} ${esc(t.symbol)}<span class="tag">${fmt.num(t.volume, t.volume % 1 ? 2 : 0)}</span></div>
+    <div class="w-s">${dayTime(t.close)} · ${fmt.num(t.entry)} → ${fmt.num(t.exit)}${t.open ? ' · ' + fmtDuration((t.close - t.open) / 60000) : ''}</div></div>
+    <div class="w-p">${fmt.money(t.net, true)}${t.fees ? `<div class="w-s">frais ${fmt.money(t.fees)}</div>` : ''}</div></div>`).join('')}</div>`;
 }
 
 function weekForm(w, editing) {
   const v = (k) => (w[k] === null || w[k] === undefined ? '' : esc(w[k]));
   const num = (k, label, extra = '') => `<label class="f">${label}<input type="number" inputmode="decimal" step="any" name="${k}" value="${v(k)}" ${extra}></label>`;
-  const int = (k, label) => `<label class="f">${label}<input type="number" inputmode="numeric" min="0" step="1" name="${k}" value="${v(k)}" required></label>`;
+  const int = (k, label, req = true) => `<label class="f">${label}<input type="number" inputmode="numeric" min="0" step="1" name="${k}" value="${v(k)}" ${req ? 'required' : ''}></label>`;
   const hasAdv = ['grossWin', 'grossLoss', 'bestTrade', 'worstTrade', 'mood', 'note'].some((k) => w[k] !== null && w[k] !== undefined && w[k] !== '');
   return `<form class="form" id="wform" novalidate>
     <div class="full seg" id="acc-seg">${[['demo', 'Compte démo'], ['real', 'Compte réel']].map(([a, l]) => `<button type="button" data-v="${a}" class="${(w.account || 'demo') === a ? 'on' : ''}">${l}</button>`).join('')}</div>
+    ${w.source === 'ctrader' ? `<div class="hint full auto-note">Semaine remplie automatiquement à partir de tes trades cTrader : les chiffres sont recalculés à chaque synchro. Complète « Selon le plan », ton état mental et tes notes.</div>` : ''}
     <label class="f full">Début de semaine<input type="date" name="date" value="${v('date')}" required></label>
     ${num('capital', `Capital début (${store.settings.currency})`, 'required')}
     ${num('deposits', `Apports nets (${store.settings.currency})`)}
     ${num('pnl', `P&L net (${store.settings.currency})`, 'required')}
     ${int('trades', 'Nb trades')}
     ${int('wins', 'Trades gagnants')}
-    ${int('planOk', 'Selon le plan')}
+    ${int('planOk', 'Selon le plan', w.source !== 'ctrader')}
     <div class="preview" id="preview"></div>
     <details class="adv" ${hasAdv ? 'open' : ''}><summary>Détails avancés (facultatif, débloque plus d’indicateurs)</summary>
       <div class="form">
@@ -555,6 +578,8 @@ function renderSettings(view) {
       <div class="btn-row"><button class="btn" id="save-mkt" type="button">Enregistrer</button></div>
     </div>
 
+    ${syncSection()}
+
     <h2>Données</h2>
     <div class="card stack">
       <div class="hint">${store.weeks.length} semaine(s) enregistrée(s), stockées uniquement sur ce téléphone.</div>
@@ -571,7 +596,7 @@ function renderSettings(view) {
       ${window.TJBridge?.appVersion ? `<button class="btn ${UPD.available ? '' : 'secondary'}" id="upd-btn">${UPD.available ? `Mettre à jour (build ${UPD.build})` : 'Rechercher une mise à jour'}</button>
       <div class="hint">Appli Android · build ${window.TJBridge.appVersion()}${UPD.available === false ? ' · à jour' : ''}</div>` : ''}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.5 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.6 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -602,6 +627,7 @@ function renderSettings(view) {
     refreshHeader();
     toast('Widget Marché mis à jour');
   });
+  bindSync(view);
   $('#imp', view).addEventListener('change', async (e) => {
     const f = e.target.files[0]; if (!f) return;
     try {
@@ -660,6 +686,64 @@ async function uninstall() {
     <p><b style="color:var(--text)">Dernière étape :</b> Android n’autorise pas une appli web à retirer elle-même son icône. Fais un appui long sur l’icône « Trading Journal » puis <b style="color:var(--text)">Désinstaller</b> (ou « Supprimer »).</p></div>`;
 }
 
+// ---------- Trades automatiques (cTrader) ----------
+function syncSection() {
+  const c = ct.cfg();
+  let body;
+  if (!ct.available()) {
+    body = `<div class="hint">La récupération automatique des trades fonctionne dans l’appli Android : cTrader n’autorise pas la connexion depuis une simple page web.</div>`;
+  } else if (!ct.connected()) {
+    body = `<ol class="steps full">
+        <li>Sur <a href="https://openapi.ctrader.com/apps" target="_blank" rel="noopener">openapi.ctrader.com</a>, connecte-toi avec ton identifiant cTrader (celui de ton compte IC Markets) et crée une application (gratuit).</li>
+        <li>Dans « Redirect URIs » de cette application, ajoute exactement :<code class="redir">${ct.REDIRECT}</code><button type="button" class="mini" id="ct-copy">Copier</button></li>
+        <li>Quand cTrader a validé l’application, ouvre « Credentials » et colle ici le Client ID et le Secret.</li></ol>
+      <label class="f full">Client ID<input name="ctId" value="${esc(c.clientId || '')}" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <label class="f full">Secret<input name="ctSecret" type="password" value="${esc(c.clientSecret || '')}" autocomplete="off"></label>
+      <div class="btn-row"><button class="btn" id="ct-login" type="button">Se connecter à cTrader</button></div>
+      <div class="hint full">Accès en lecture seule : l’appli lit tes trades fermés et ton solde, elle ne peut passer aucun ordre. Tout reste sur ce téléphone.</div>`;
+  } else {
+    const acc = c.accounts || [];
+    body = `<label class="f full">Compte à suivre<select name="ctAccount"><option value="">Choisir…</option>${acc.map((a) => `<option value="${a.id}" ${a.id === c.accountId ? 'selected' : ''}>${esc(a.broker || 'cTrader')} · ${esc(a.login ?? a.id)} · ${a.isLive ? 'Réel' : 'Démo'}</option>`).join('')}</select></label>
+      ${c.accountId ? `<div class="hint full">Trades enregistrés dans le compte <b>${c.journal === 'real' ? 'Réel' : 'Démo'}</b> du journal. ${c.lastSync ? 'Dernière synchro ' + timeAgo(c.lastSync) : 'Pas encore synchronisé'}${c.balance != null ? ' · solde ' + fmt.money(c.balance) : ''}.<br>Synchro automatique à l’ouverture de l’appli et toutes les 15 min tant qu’elle est ouverte. Les semaines se remplissent seules ; une semaine déjà saisie à la main n’est jamais remplacée.</div>` : `<div class="hint full">Choisis le compte dont les trades doivent remplir le journal.</div>`}
+      <div class="btn-row"><button class="btn" id="ct-sync" type="button" ${c.accountId ? '' : 'disabled'}>Synchroniser maintenant</button><button class="btn secondary" id="ct-out" type="button">Déconnecter</button></div>`;
+  }
+  return `<h2>Trades automatiques <small>cTrader</small></h2><div class="card form">${body}</div>`;
+}
+
+function bindSync(view) {
+  $('#ct-copy', view)?.addEventListener('click', () => { navigator.clipboard?.writeText(ct.REDIRECT).then(() => toast('Adresse copiée'), () => toast(ct.REDIRECT)); });
+  $('#ct-login', view)?.addEventListener('click', () => {
+    const id = $('[name="ctId"]', view).value.trim(), secret = $('[name="ctSecret"]', view).value.trim();
+    if (!id || !secret) { toast('Colle le Client ID et le Secret de ton application cTrader'); return; }
+    ct.saveCfg({ clientId: id, clientSecret: secret });
+    location.href = ct.authUrl(id);
+  });
+  $('[name="ctAccount"]', view)?.addEventListener('change', (e) => { if (!e.target.value) return; ct.chooseAccount(e.target.value); route(); runSync(true); });
+  $('#ct-sync', view)?.addEventListener('click', () => runSync(true));
+  $('#ct-out', view)?.addEventListener('click', () => {
+    if (!confirm('Se déconnecter de cTrader ? Les trades déjà récupérés restent dans le journal.')) return;
+    ct.forget();
+    toast('Déconnecté de cTrader');
+    route();
+  });
+}
+
+async function runSync(manual) {
+  if (!ct.ready()) return;
+  try {
+    if (manual) toast('Synchronisation cTrader…');
+    const r = await ct.syncNow((p) => { if (manual) toast(`Récupération de l’historique… ${Math.round(p * 100)} %`); });
+    const pl = r.added > 1 ? 's' : '';
+    if (manual || r.added) toast(r.added ? `${r.added} nouveau${r.added > 1 ? 'x' : ''} trade${pl} récupéré${pl}` : 'Trades déjà à jour');
+    if (manual && r.skipped) setTimeout(() => toast(`${r.skipped} semaine(s) déjà saisie(s) à la main : non remplacée(s)`), 2800);
+    ct.saveCfg({ lastError: null });
+    if (manual || (r.added && ['', '#dashboard', '#historique', '#analyse'].includes(location.hash))) route();
+  } catch (e) {
+    ct.saveCfg({ lastError: e.message });
+    if (manual) toast(e.message);
+  }
+}
+
 // ---------- Mise à jour de l'appli Android (depuis les « Releases » GitHub) ----------
 const UPD = { available: null, build: null, url: null };
 async function checkUpdate() {
@@ -697,6 +781,17 @@ store.onChange(publishWidget);
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 refreshHeader();
 publishWidget();
+const ctRedirect = ct.handleRedirect(); // retour de la page de connexion cTrader (?code=…)
 route();
+ctRedirect.then((acc) => {
+  if (acc === null) return;
+  toast(acc.length === 1 ? 'Connecté à cTrader' : 'Connecté : choisis le compte à suivre');
+  route();
+  if (ct.ready()) runSync(true);
+}).catch((e) => { toast('Connexion cTrader : ' + e.message); route(); });
+// Synchro automatique : au démarrage, au retour dans l'appli et toutes les 15 min
+if (ct.ready()) setTimeout(() => runSync(false), 1500);
+setInterval(() => { if (document.visibilityState === 'visible') runSync(false); }, 15 * 60000);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && Date.now() - (ct.cfg().lastSync || 0) > 5 * 60000) runSync(false); });
 // Appli Android : vérifie au démarrage si une nouvelle version est publiée
 if (window.TJBridge?.appVersion) checkUpdate().then(() => { if (UPD.available && (location.hash || '#dashboard') === '#dashboard') route(); });
