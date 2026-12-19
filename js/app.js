@@ -307,14 +307,13 @@ function weekForm(w, editing) {
   const hasAdv = ['grossWin', 'grossLoss', 'bestTrade', 'worstTrade', 'mood', 'note'].some((k) => w[k] !== null && w[k] !== undefined && w[k] !== '');
   return `<form class="form" id="wform" novalidate>
     <div class="full seg" id="acc-seg">${[['demo', 'Compte démo'], ['real', 'Compte réel']].map(([a, l]) => `<button type="button" data-v="${a}" class="${(w.account || 'demo') === a ? 'on' : ''}">${l}</button>`).join('')}</div>
-    ${w.source === 'ctrader' ? `<div class="hint full auto-note">Semaine remplie automatiquement à partir de tes trades cTrader : les chiffres sont recalculés à chaque synchro. Complète « Selon le plan », ton état mental et tes notes.</div>` : ''}
+    ${w.source === 'ctrader' ? `<div class="hint full auto-note">Semaine remplie automatiquement à partir de tes trades cTrader : les chiffres sont recalculés à chaque synchro. Tu peux y ajouter ton état mental et tes notes.</div>` : ''}
     <label class="f full">Début de semaine<input type="date" name="date" value="${v('date')}" required></label>
     ${num('capital', `Capital début (${store.settings.currency})`, 'required')}
     ${num('deposits', `Apports nets (${store.settings.currency})`)}
     ${num('pnl', `P&L net (${store.settings.currency})`, 'required')}
     ${int('trades', 'Nb trades')}
     ${int('wins', 'Trades gagnants')}
-    ${int('planOk', 'Selon le plan', w.source !== 'ctrader')}
     <div class="preview" id="preview"></div>
     <details class="adv" ${hasAdv ? 'open' : ''}><summary>Détails avancés (facultatif, débloque plus d’indicateurs)</summary>
       <div class="form">
@@ -356,7 +355,7 @@ function bindForm(view, existing) {
     const w = weekRow(readForm(form, existing));
     const p = (label, val, g) => `<div>${label}<b class="${g === undefined ? '' : cls(g)}">${val}</b></div>`;
     $('#preview', form).innerHTML = p('Rendement', fmt.pct(w.ret, true), w.pnl > 0 ? true : w.pnl < 0 ? false : null)
-      + p('Win rate', fmt.pct(w.winRate)) + p('P&L/trade', fmt.money(w.avgTrade, true)) + p('Discipline', fmt.pct(w.discipline), w.discipline === null ? null : w.discipline >= store.settings.disciplineThreshold);
+      + p('Win rate', fmt.pct(w.winRate)) + p('P&L/trade', fmt.money(w.avgTrade, true));
   };
   form.addEventListener('input', update);
   update();
@@ -370,7 +369,6 @@ function bindForm(view, existing) {
     if (form.capital.value === '') bad('capital', 'Indique le capital de début.');
     if (form.pnl.value === '') bad('pnl', 'Indique le P&L net.');
     if (w.wins > w.trades) bad('wins', 'Les trades gagnants ne peuvent pas dépasser le nombre de trades.');
-    if (w.planOk > w.trades) bad('planOk', 'Les trades respectant le plan ne peuvent pas dépasser le nombre de trades.');
     if (w.grossLoss !== null && w.grossLoss > 0) w.grossLoss = -w.grossLoss;
     const dup = store.weeks.find((x) => x.date === w.date && x.account === w.account && x.id !== w.id);
     if (dup) errs.push(`Une semaine du ${weekLabel(w.date)} existe déjà sur ce compte : modifie-la depuis l’historique.`);
