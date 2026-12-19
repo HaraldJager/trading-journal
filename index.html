@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0b0b">
+  <meta name="theme-color" content="#0a0a0b">
   <title>Trading Journal</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png">
@@ -11,11 +11,22 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-dash" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7"/><rect x="13.5" y="3.5" width="7" height="7"/><rect x="3.5" y="13.5" width="7" height="7"/><rect x="13.5" y="13.5" width="7" height="7"/></symbol>
+    <symbol id="i-add" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="i-hist" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
+    <symbol id="i-ana" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9z"/><path d="M12 8v4l2.5 2.5"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><rect x="14" y="5" width="4" height="4"/><rect x="6" y="15" width="4" height="4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  </svg>
+
   <header class="top">
-    <div class="brand"><img src="icons/icon-192.png" alt=""><span id="title">Dashboard</span></div>
+    <div class="brand"><span id="title">Dashboard</span></div>
     <div class="top-actions">
-      <a id="tv-link" class="pill" href="#" target="_blank" rel="noopener">📈 <span id="tv-symbol">US500</span></a>
-      <button id="btn-settings" class="icon-btn" aria-label="Paramètres">⚙️</button>
+      <a id="tv-link" class="pill" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-chart"/></svg><span id="tv-symbol">US500</span></a>
+      <button id="btn-settings" class="icon-btn" aria-label="Paramètres"><svg class="i"><use href="#i-gear"/></svg></button>
     </div>
   </header>
 
@@ -29,11 +40,11 @@
   </main>
 
   <nav class="tabs">
-    <a href="#dashboard" data-tab="dashboard"><span>🏠</span>Dashboard</a>
-    <a href="#saisie" data-tab="saisie"><span>➕</span>Saisie</a>
-    <a href="#historique" data-tab="historique"><span>🗂️</span>Historique</a>
-    <a href="#analyse" data-tab="analyse"><span>📊</span>Analyse</a>
-    <a href="#news" data-tab="news"><span>📰</span>News</a>
+    <a href="#dashboard" data-tab="dashboard"><svg class="i"><use href="#i-dash"/></svg>Accueil</a>
+    <a href="#saisie" data-tab="saisie"><svg class="i"><use href="#i-add"/></svg>Saisie</a>
+    <a href="#historique" data-tab="historique"><svg class="i"><use href="#i-hist"/></svg>Historique</a>
+    <a href="#analyse" data-tab="analyse"><svg class="i"><use href="#i-ana"/></svg>Analyse</a>
+    <a href="#news" data-tab="news"><svg class="i"><use href="#i-news"/></svg>News</a>
   </nav>
 
   <div id="toast" class="toast" hidden></div>

@@ -270,8 +270,8 @@ export const CHARTS = [
 ];
 
 // Indicateurs affichés par défaut sur le dashboard (les autres sont masqués mais activables)
-export const DEFAULT_VISIBLE = new Set(['insights', 'capitalNow', 'totalPnl', 'twr', 'lastPnl', 'winRate', 'avgTrade', 'discipline', 'greenWeeksRate', 'maxDD', 'streak', 'best', 'worst', 'weekProfitFactor', 'sharpe',
-  'chart_equity', 'chart_weekly', 'chart_monthly', 'chart_drawdown', 'chart_rates', 'chart_tv']);
+export const DEFAULT_VISIBLE = new Set(['insights', 'capitalNow', 'totalPnl', 'twr', 'lastPnl', 'winRate', 'avgTrade', 'discipline', 'maxDD', 'weekProfitFactor',
+  'chart_weekly', 'chart_monthly']);
 
 export function isVisible(id) {
   const h = store.settings.hidden;

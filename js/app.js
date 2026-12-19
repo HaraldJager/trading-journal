@@ -46,13 +46,14 @@ function byPeriod(weeks, key, custom) {
 }
 
 // ---------- Routage ----------
-const TITLES = { dashboard: 'Dashboard', saisie: 'Nouvelle semaine', historique: 'Historique', analyse: 'Analyse', news: 'Actualités', settings: 'Paramètres' };
+const TITLES = { dashboard: 'Accueil', saisie: 'Nouvelle semaine', historique: 'Historique', analyse: 'Analyse', news: 'Actualités', settings: 'Paramètres' };
 function route() {
   hideTip();
   const [tab, arg] = (location.hash.slice(1) || 'dashboard').split('/');
   const name = TITLES[tab] ? tab : 'dashboard';
   $$('.view').forEach((v) => (v.hidden = v.id !== 'view-' + name));
   $$('.tabs a').forEach((a) => a.classList.toggle('active', a.dataset.tab === name));
+  $('#btn-settings').classList.toggle('on', name === 'settings');
   $('#title').textContent = arg && name === 'historique' ? 'Modifier la semaine' : TITLES[name];
   const view = $('#view-' + name);
   ({ dashboard: renderDashboard, saisie: renderSaisie, historique: renderHistorique, analyse: renderAnalyse, news: renderNews, settings: renderSettings })[name](view, arg);
@@ -70,18 +71,18 @@ function renderDashboard(view) {
   const s = store.settings;
   const all = store.weeks;
   if (!all.length) {
-    view.innerHTML = `<div class="empty"><div style="font-size:48px">📒</div><p>Aucune semaine enregistrée pour l’instant.</p>
+    view.innerHTML = `<div class="empty"><div class="mark"></div><p>Aucune semaine enregistrée pour l’instant.</p>
       <a class="btn" href="#saisie">Saisir ma première semaine</a>
-      <p class="hint" style="margin-top:18px">Ou importe ton fichier Excel dans ⚙️ Paramètres → Données.</p></div>`;
+      <p class="hint" style="margin-top:18px">Ou importe ton fichier Excel : Paramètres → Données.</p></div>`;
     return;
   }
   const weeks = byPeriod(byAccount(all, s.dashAccount), s.dashPeriod);
   const m = compute(weeks);
-  const seg = (name, opts, cur) => `<div class="seg" data-set="${name}">${opts.map(([v, l]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  const tabsel = (name, opts, cur) => `<div class="tabsel" data-set="${name}">${opts.map(([v, l]) => `<button data-v="${v}" class="${v === cur ? 'on' : ''}">${l}</button>`).join('')}</div>`;
 
-  let html = `<div class="stack" style="margin-bottom:12px">
-    ${seg('dashAccount', [['all', 'Tous comptes'], ['demo', 'Démo'], ['real', 'Réel']], s.dashAccount)}
-    ${seg('dashPeriod', [['all', 'Tout'], ['year', 'Année'], ['12w', '12 sem.'], ['4w', '4 sem.']], s.dashPeriod)}
+  let html = `<div class="filters">
+    ${tabsel('dashAccount', [['all', 'Tous'], ['demo', 'Démo'], ['real', 'Réel']], s.dashAccount)}
+    ${tabsel('dashPeriod', [['all', 'Tout'], ['year', 'An'], ['12w', '12S'], ['4w', '4S']], s.dashPeriod)}
   </div>`;
 
   if (!m.n) {
@@ -89,17 +90,17 @@ function renderDashboard(view) {
     bindSegs(view);
     return;
   }
-  const totalGood = m.totalPnl > 0 ? true : m.totalPnl < 0 ? false : null;
-  html += `<div class="card">
-    <div class="hero">
-      <div><div class="lbl">Capital actuel</div><div class="big">${fmt.money(m.capitalNow)}</div>
-        <div class="lbl">${m.n} semaine${m.n > 1 ? 's' : ''} · depuis le ${shortLabel(m.weeks[0].date)}</div></div>
-      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-        <div class="badge ${cls(totalGood)}">${m.totalPnl >= 0 ? '▲' : '▼'} ${fmt.money(m.totalPnl, true)}</div>
-        <div class="badge ${cls(totalGood)}">${fmt.pct(m.twr, true)}</div>
-        <div class="lbl">P&L total · rendement cumulé</div>
-      </div>
-    </div></div>`;
+  const dir = (v) => (v > 0 ? 'up' : v < 0 ? 'down' : 'flat');
+  const cur = s.currency;
+  const capTxt = fmt.money(m.capitalNow);
+  const capMain = capTxt.endsWith(cur) ? capTxt.slice(0, -cur.length).trim() : capTxt;
+  html += `<div class="hero">
+      <div class="lbl">Capital</div>
+      <div class="big">${capMain}${capTxt.endsWith(cur) ? `<span>${esc(cur)}</span>` : ''}</div>
+      <div class="row"><span class="${dir(m.totalPnl)}">${fmt.money(m.totalPnl, true)}</span><span class="${dir(m.twr)}">${fmt.pct(m.twr, true)}</span>
+        <span class="meta">${m.n} sem. · depuis le ${shortLabel(m.weeks[0].date)}</span></div>
+      ${sparkline([m.weeks[0].capital, ...m.weeks.map((w) => w.capitalEnd)])}
+    </div>`;
 
   if (isVisible('insights')) html += insightsCard(m, weeks);
 
@@ -108,14 +109,30 @@ function renderDashboard(view) {
 
   const charts = CHARTS.filter((c) => isVisible(c.id));
   html += charts.map((c) => `<div class="card"><div class="card-t">${c.label}<small>${chartSub(c.id)}</small></div><div class="chart" id="d-${c.id}"></div>${c.id === 'chart_rates' ? legendRates() : ''}</div>`).join('');
-  html += `<p class="hint" style="text-align:center">Choisis les indicateurs affichés dans ⚙️ Paramètres.</p>`;
+  html += `<a class="more" href="#settings">Personnaliser l’accueil</a>`;
   view.innerHTML = html;
   bindSegs(view);
   charts.forEach((c) => drawChart(c.id, $('#d-' + c.id, view), m));
 }
 
+// Mini courbe du capital dans l'en-tête du dashboard
+function sparkline(values) {
+  const v = values.filter((x) => x !== null && isFinite(x));
+  if (v.length < 2) return '';
+  const W = 320, H = 64, p = 4;
+  const lo = Math.min(...v), hi = Math.max(...v), span = hi - lo || 1;
+  const pts = v.map((y, i) => [p + (i / (v.length - 1)) * (W - 2 * p), p + (1 - (y - lo) / span) * (H - 2 * p)]);
+  const d = pts.map((q, i) => `${i ? 'L' : 'M'}${q[0].toFixed(1)},${q[1].toFixed(1)}`).join(' ');
+  const last = pts[pts.length - 1];
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="spk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.accent}" stop-opacity=".22"/><stop offset="1" stop-color="${C.accent}" stop-opacity="0"/></linearGradient></defs>
+    <path class="anim-fade" d="${d} L${last[0]},${H} L${pts[0][0]},${H} Z" fill="url(#spk)"/>
+    <path class="anim-line" pathLength="1000" style="--len:1000" d="${d}" fill="none" stroke="${C.accent}" stroke-width="2.4" stroke-linejoin="round"/>
+  </svg>`;
+}
+
 function bindSegs(view) {
-  $$('.seg[data-set]', view).forEach((sg) => sg.addEventListener('click', (e) => {
+  $$('[data-set]', view).forEach((sg) => sg.addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     store.setSettings({ [sg.dataset.set]: b.dataset.v });
     route();
@@ -125,16 +142,15 @@ function bindSegs(view) {
 function kpiTile(ind, m) {
   const g = ind.good(m);
   const sub = ind.sub ? ind.sub(m) : '';
-  const icon = g === true ? '▲' : g === false ? '▼' : '';
-  return `<div class="kpi ${cls(g)}"><div class="k-l">${esc(ind.label)}${ind.hint ? `<span class="info" title="${esc(ind.hint)}" data-hint="${esc(ind.hint)}">i</span>` : ''}</div>
-    <div class="k-v">${icon ? `<span class="ico">${icon}</span> ` : ''}${formatValue(ind, m)}</div>${sub ? `<div class="k-s">${esc(sub)}</div>` : ''}</div>`;
+  return `<div class="kpi ${cls(g)}"><div class="k-l"><span>${esc(ind.label)}</span>${ind.hint ? `<span class="info" title="${esc(ind.hint)}" data-hint="${esc(ind.hint)}">i</span>` : ''}</div>
+    <div class="k-v">${formatValue(ind, m)}</div>${sub ? `<div class="k-s">${esc(sub)}</div>` : ''}</div>`;
 }
 document.addEventListener('click', (e) => { const i = e.target.closest('.info'); if (i) toast(i.dataset.hint); });
 
 function chartSub(id) {
   return { chart_equity: 'fin de semaine', chart_weekly: 'vert = gain, rouge = perte', chart_drawdown: 'distance au sommet', chart_dist: 'nb de semaines', chart_scatter: 'chaque point = une semaine', chart_tv: esc(store.settings.symbol) }[id] || '';
 }
-const legendRates = () => `<div class="legend"><span><i style="background:${C.blue}"></i>Win rate</span><span><i style="background:${C.orange}"></i>Discipline</span></div>`;
+const legendRates = () => `<div class="legend"><span><i style="background:${C.accent}"></i>Win rate</span><span><i style="background:${C.blue}"></i>Discipline</span></div>`;
 
 function drawChart(id, box, m) {
   if (!box) return;
@@ -144,7 +160,7 @@ function drawChart(id, box, m) {
   const pct0 = (v) => Math.round(v * 100) + ' %';
   switch (id) {
     case 'chart_equity':
-      return lineChart(box, { labels: longLabels, series: [{ name: 'Capital', color: C.blue, values: m.weeks.map((w) => w.capitalEnd) }], fmtY: money, tipFmt: (v) => fmt.money(v) }), relabel(box, labels);
+      return lineChart(box, { labels: longLabels, series: [{ name: 'Capital', color: C.accent, values: m.weeks.map((w) => w.capitalEnd) }], fmtY: money, tipFmt: (v) => fmt.money(v) }), relabel(box, labels);
     case 'chart_weekly':
       return barChart(box, { labels: longLabels, values: m.weeks.map((w) => w.pnl), fmtY: money, tipFmt: (v) => fmt.money(v, true), subs: m.weeks.map((w) => `${w.trades} trades · WR ${fmt.pct(w.winRate)} · ${fmt.pct(w.ret, true)}`) }), relabel(box, labels);
     case 'chart_monthly': {
@@ -155,8 +171,8 @@ function drawChart(id, box, m) {
       return lineChart(box, { labels: longLabels, series: [{ name: 'Drawdown', color: C.bad, values: m.curve.map((c) => c.dd) }], fmtY: pct0, tipFmt: (v) => fmt.pct(v), area: true, yMax: 0 }), relabel(box, labels);
     case 'chart_rates':
       return lineChart(box, { labels: longLabels, series: [
-        { name: 'Win rate', color: C.blue, values: m.weeks.map((w) => w.winRate) },
-        { name: 'Discipline', color: C.orange, values: m.weeks.map((w) => w.discipline) }], fmtY: pct0, tipFmt: (v) => fmt.pct(v), yMin: 0, yMax: 1 }), relabel(box, labels);
+        { name: 'Win rate', color: C.accent, values: m.weeks.map((w) => w.winRate) },
+        { name: 'Discipline', color: C.blue, values: m.weeks.map((w) => w.discipline) }], fmtY: pct0, tipFmt: (v) => fmt.pct(v), yMin: 0, yMax: 1 }), relabel(box, labels);
     case 'chart_dist':
       return histogram(box, { values: m.weeks.map((w) => w.ret ?? 0), fmtX: (v) => fmt.pct(v) });
     case 'chart_scatter':
@@ -167,7 +183,7 @@ function drawChart(id, box, m) {
 }
 // Les infobulles utilisent les libellés longs, l'axe les libellés courts
 function relabel(box, short) {
-  const texts = $$('text', box).filter((t) => t.getAttribute('y') > 170);
+  const texts = $$('text', box).filter((t) => t.getAttribute('y') > 150);
   texts.forEach((t) => { const m = t.textContent.match(/(\d{2})\/(\d{2})\/\d{2}$/); if (m) t.textContent = `${m[1]}/${m[2]}`; });
 }
 
@@ -189,25 +205,27 @@ function tvWidget(box, type, config) {
 
 function insightsCard(m, weeks) {
   const s = store.settings, out = [];
-  if (m.n < 8) out.push(['neutral', `📏 ${m.n} semaine${m.n > 1 ? 's' : ''} de données : les ratios deviennent fiables vers 8 à 12 semaines.`]);
+  if (m.n < 8) out.push(['neutral', `${m.n} semaine${m.n > 1 ? 's' : ''} de données : les ratios deviennent fiables vers 8 à 12 semaines.`]);
   const lw = m.lastWeek, avg = m.totalPnl / m.n;
-  out.push([lw.pnl >= avg ? 'good' : 'bad', `📅 Dernière semaine : ${fmt.money(lw.pnl, true)}, ${lw.pnl >= avg ? 'au-dessus' : 'en dessous'} de ta moyenne (${fmt.money(avg, true)}).`]);
+  out.push([lw.pnl >= avg ? 'good' : 'bad', `Dernière semaine : ${fmt.money(lw.pnl, true)}, ${lw.pnl >= avg ? 'au-dessus' : 'en dessous'} de ta moyenne (${fmt.money(avg, true)}).`]);
   if (m.retDiscHigh !== null && m.retDiscLow !== null) {
     const ok = m.retDiscHigh >= m.retDiscLow;
-    out.push([ok ? 'good' : 'bad', `🎯 Discipline ≥ ${Math.round(s.disciplineThreshold * 100)} % : ${fmt.pct(m.retDiscHigh, true)}/sem. en moyenne, contre ${fmt.pct(m.retDiscLow, true)} sinon.`]);
+    out.push([ok ? 'good' : 'bad', `Discipline ≥ ${Math.round(s.disciplineThreshold * 100)} % : ${fmt.pct(m.retDiscHigh, true)}/sem. en moyenne, contre ${fmt.pct(m.retDiscLow, true)} sinon.`]);
   } else if (lw.discipline !== null) {
     const ok = lw.discipline >= s.disciplineThreshold;
-    out.push([ok ? 'good' : 'bad', `🎯 Discipline de la dernière semaine : ${fmt.pct(lw.discipline)} (objectif ${Math.round(s.disciplineThreshold * 100)} %).`]);
+    out.push([ok ? 'good' : 'bad', `Discipline de la dernière semaine : ${fmt.pct(lw.discipline)} (objectif ${Math.round(s.disciplineThreshold * 100)} %).`]);
   }
-  if (m.prevWeek && lw.trades > 1.5 * m.tradesPerWeek && m.n >= 3) out.push(['bad', `⚠️ ${lw.trades} trades la semaine dernière, bien plus que ta moyenne (${fmt.num(m.tradesPerWeek, 1)}). Attention au surtrading.`]);
-  if (m.currentDD < -0.0001) out.push(['bad', `📉 Tu es à ${fmt.pct(m.currentDD)} de ton plus haut.`]);
-  else if (m.n > 1) out.push(['good', '🏔️ Tu es sur ton plus haut historique.']);
-  if (Math.abs(m.streak) >= 2) out.push([m.streak > 0 ? 'good' : 'bad', m.streak > 0 ? `🔥 ${m.streak} semaines gagnantes d’affilée.` : `🧊 ${-m.streak} semaines perdantes d’affilée : réduis peut-être la taille de position.`]);
+  if (m.prevWeek && lw.trades > 1.5 * m.tradesPerWeek && m.n >= 3) out.push(['bad', `${lw.trades} trades la semaine dernière, bien plus que ta moyenne (${fmt.num(m.tradesPerWeek, 1)}). Attention au surtrading.`]);
+  if (m.currentDD < -0.0001) out.push(['bad', `Tu es à ${fmt.pct(m.currentDD)} de ton plus haut.`]);
+  else if (m.n > 1) out.push(['good', 'Tu es sur ton plus haut historique.']);
+  if (Math.abs(m.streak) >= 2) out.push([m.streak > 0 ? 'good' : 'bad', m.streak > 0 ? `${m.streak} semaines gagnantes d’affilée.` : `${-m.streak} semaines perdantes d’affilée : réduis peut-être la taille de position.`]);
   if (weeks.length >= 8) {
     const a = compute(weeks.slice(-4)), b = compute(weeks.slice(-8, -4));
-    if (a.winRate !== null && b.winRate !== null) out.push([a.winRate >= b.winRate ? 'good' : 'bad', `📈 Win rate des 4 dernières semaines : ${fmt.pct(a.winRate)} (contre ${fmt.pct(b.winRate)} les 4 précédentes).`]);
+    if (a.winRate !== null && b.winRate !== null) out.push([a.winRate >= b.winRate ? 'good' : 'bad', `Win rate des 4 dernières semaines : ${fmt.pct(a.winRate)} (contre ${fmt.pct(b.winRate)} les 4 précédentes).`]);
   }
-  return `<div class="card"><div class="card-t">Points clés</div>${out.map(([c, t]) => `<div style="padding:5px 0;color:${c === 'good' ? 'var(--good-text)' : c === 'bad' ? 'var(--bad-text)' : 'var(--text-2)'}">${t}</div>`).join('')}</div>`;
+  // Les 3 messages les plus utiles : alertes et constats d'abord, rappel « peu de données » en dernier
+  const top = [...out.filter(([c]) => c !== 'neutral'), ...out.filter(([c]) => c === 'neutral')].slice(0, 3);
+  return `<ul class="insights">${top.map(([c, t]) => `<li class="${c}">${t}</li>`).join('')}</ul>`;
 }
 
 // ================= SAISIE / MODIFICATION =================
@@ -230,21 +248,21 @@ function renderHistorique(view, id) {
   if (id) {
     const w = store.weeks.find((x) => x.id === id);
     if (!w) { location.hash = '#historique'; return; }
-    view.innerHTML = `<button class="back" onclick="location.hash='#historique'">‹ Retour à l’historique</button><div class="card">${weekForm(w, true)}</div>`;
+    view.innerHTML = `<button class="back" onclick="location.hash='#historique'"><svg class="i"><use href="#i-back"/></svg>Historique</button><div class="card">${weekForm(w, true)}</div>`;
     bindForm(view, w);
     return;
   }
   const filter = renderHistorique.filter || 'all';
   const weeks = byAccount(store.weeks, filter).map(weekRow).reverse();
-  let html = `<div class="chips" id="h-filter">${[['all', 'Tous'], ['demo', 'Démo'], ['real', 'Réel']].map(([v, l]) => `<button data-v="${v}" class="${v === filter ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  let html = `<div class="filters"><div class="tabsel" id="h-filter">${[['all', 'Tous'], ['demo', 'Démo'], ['real', 'Réel']].map(([v, l]) => `<button data-v="${v}" class="${v === filter ? 'on' : ''}">${l}</button>`).join('')}</div></div>`;
   if (!weeks.length) html += `<div class="empty">Aucune semaine.<br><a class="btn" href="#saisie">Ajouter une semaine</a></div>`;
   let month = '';
   for (const w of weeks) {
     const mk = w.date.slice(0, 7);
     if (mk !== month) {
-      month = mk;
       const mm = compute(weeks.filter((x) => x.date.startsWith(mk)));
-      html += `<h2 style="display:flex;justify-content:space-between"><span>${periodLabel(mk, 'month')}</span><span style="color:var(--${mm.totalPnl >= 0 ? 'good' : 'bad'}-text)">${fmt.money(mm.totalPnl, true)}</span></h2>`;
+      html += `${month ? '</div>' : ''}<h2><span>${periodLabel(mk, 'month')}</span><span class="${mm.totalPnl > 0 ? 'up' : mm.totalPnl < 0 ? 'down' : 'flat'}" style="letter-spacing:0">${fmt.money(mm.totalPnl, true)}</span></h2><div class="list">`;
+      month = mk;
     }
     const g = w.pnl > 0 ? 'good' : w.pnl < 0 ? 'bad' : '';
     html += `<div class="wk ${g}" data-id="${w.id}">
@@ -252,6 +270,7 @@ function renderHistorique(view, id) {
       <div class="w-s">${w.trades} trades · WR ${fmt.pct(w.winRate)} · Discipline ${fmt.pct(w.discipline)}</div></div>
       <div class="w-p">${fmt.money(w.pnl, true)}<div class="w-s">${fmt.pct(w.ret, true)}</div></div></div>`;
   }
+  if (month) html += '</div>';
   view.innerHTML = html;
   $('#h-filter', view).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { renderHistorique.filter = b.dataset.v; route(); } });
   $$('.wk', view).forEach((el) => el.addEventListener('click', () => (location.hash = '#historique/' + el.dataset.id)));
@@ -270,7 +289,7 @@ function weekForm(w, editing) {
     ${num('pnl', `P&L net (${store.settings.currency})`, 'required')}
     ${int('trades', 'Nb trades')}
     ${int('wins', 'Trades gagnants')}
-    ${int('planOk', 'Trades respectant le plan')}
+    ${int('planOk', 'Selon le plan')}
     <div class="preview" id="preview"></div>
     <details class="adv" ${hasAdv ? 'open' : ''}><summary>Détails avancés (facultatif, débloque plus d’indicateurs)</summary>
       <div class="form">
@@ -332,7 +351,7 @@ function bindForm(view, existing) {
     if (dup) errs.push(`Une semaine du ${weekLabel(w.date)} existe déjà sur ce compte : modifie-la depuis l’historique.`);
     if (errs.length) { $('#form-err', form).innerHTML = errs.map(esc).join('<br>'); return; }
     store.upsertWeek(w, { propagate: !!(existing && form.propagate?.checked) });
-    toast(existing ? 'Semaine mise à jour ✅' : 'Semaine enregistrée ✅');
+    toast(existing ? 'Semaine mise à jour' : 'Semaine enregistrée');
     location.hash = existing ? '#historique' : '#dashboard';
   });
   $('#btn-del', form)?.addEventListener('click', () => {
@@ -360,7 +379,7 @@ function periodOptions(weeks) {
 
 function renderAnalyse(view) {
   const all = byAccount(store.weeks, A.acc);
-  const accSeg = `<div class="seg" id="an-acc">${[['all', 'Tous comptes'], ['demo', 'Démo'], ['real', 'Réel']].map(([v, l]) => `<button data-v="${v}" class="${v === A.acc ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  const accSeg = `<div class="filters"><div class="tabsel" id="an-acc">${[['all', 'Tous'], ['demo', 'Démo'], ['real', 'Réel']].map(([v, l]) => `<button data-v="${v}" class="${v === A.acc ? 'on' : ''}">${l}</button>`).join('')}</div></div>`;
   if (!store.weeks.length) { view.innerHTML = `<div class="empty">Saisis des semaines pour voir l’analyse.</div>`; return; }
   const opts = periodOptions(all);
   const sel = (k) => `<select data-k="${k}">${opts.map(([v, l]) => `<option value="${v}" ${A[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select>
@@ -370,11 +389,11 @@ function renderAnalyse(view) {
 
   let html = accSeg + `<h2>Comparer deux périodes</h2><div class="card">
     <div class="cmp-sel"><div class="a">${sel('a')}<div class="hint">${ma.n} sem.</div></div><div class="b">${sel('b')}<div class="hint">${mb.n} sem.</div></div></div>
-    <div class="chart" id="an-cmp"></div><div class="legend"><span><i style="background:${C.blue}"></i>Période A</span><span><i style="background:${C.orange}"></i>Période B</span><span>P&L cumulé, semaine par semaine</span></div>
+    <div class="chart" id="an-cmp"></div><div class="legend"><span><i style="background:${C.accent}"></i>Période A</span><span><i style="background:${C.blue}"></i>Période B</span><span>P&L cumulé</span></div>
     <div class="table-wrap" style="margin-top:12px">${compareTable(ma, mb)}</div></div>`;
 
   html += `<h2>Évolution par période</h2><div class="card">
-    <div class="seg" id="an-unit" style="margin-bottom:10px">${[['week', 'Semaine'], ['month', 'Mois'], ['quarter', 'Trimestre'], ['year', 'Année']].map(([v, l]) => `<button data-v="${v}" class="${v === A.unit ? 'on' : ''}">${l}</button>`).join('')}</div>
+    <div class="tabsel" id="an-unit" style="margin:-4px 0 10px">${[['week', 'Semaine'], ['month', 'Mois'], ['quarter', 'Trimestre'], ['year', 'Année']].map(([v, l]) => `<button data-v="${v}" class="${v === A.unit ? 'on' : ''}">${l}</button>`).join('')}</div>
     <div class="table-wrap">${evolutionTable(all, A.unit)}</div></div>`;
 
   html += `<h2>Graphiques (tout l’historique)</h2>` + CHARTS.filter((c) => c.id !== 'chart_tv').map((c) => `<div class="card"><div class="card-t">${c.label}<small>${chartSub(c.id)}</small></div><div class="chart" id="an-${c.id}"></div>${c.id === 'chart_rates' ? legendRates() : ''}</div>`).join('');
@@ -390,8 +409,8 @@ function renderAnalyse(view) {
   wb.reduce((s, w) => (cumB.push(s + w.pnl), s + w.pnl), 0);
   const len = Math.max(cumA.length, cumB.length);
   lineChart($('#an-cmp', view), { labels: Array.from({ length: len }, (_, i) => `Semaine ${i + 1}`), series: [
-    { name: 'A', color: C.blue, values: Array.from({ length: len }, (_, i) => cumA[i] ?? null) },
-    { name: 'B', color: C.orange, values: Array.from({ length: len }, (_, i) => cumB[i] ?? null) }], fmtY: (v) => fmt.money(v).replace(/,00 /, ' '), tipFmt: (v) => fmt.money(v, true) });
+    { name: 'A', color: C.accent, values: Array.from({ length: len }, (_, i) => cumA[i] ?? null) },
+    { name: 'B', color: C.blue, values: Array.from({ length: len }, (_, i) => cumB[i] ?? null) }], fmtY: (v) => fmt.money(v).replace(/,00 /, ' '), tipFmt: (v) => fmt.money(v, true) });
   CHARTS.filter((c) => c.id !== 'chart_tv').forEach((c) => drawChart(c.id, $('#an-' + c.id, view), mAll));
 
   $('#an-acc', view).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { A.acc = b.dataset.v; route(); } });
@@ -416,7 +435,7 @@ function compareTable(ma, mb) {
     }
     rows += `<tr><td>${esc(ind.label)}</td><td class="${ma.n ? cls(ind.good(ma)) : ''}">${ma.n ? formatValue(ind, ma) : '—'}</td><td class="${mb.n ? cls(ind.good(mb)) : ''}">${mb.n ? formatValue(ind, mb) : '—'}</td><td><span class="delta ${dc}">${delta || '—'}</span></td></tr>`;
   }
-  return `<table><thead><tr><th>Indicateur</th><th style="color:${C.blue}">A</th><th style="color:${C.orange}">B</th><th>A − B</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return `<table><thead><tr><th>Indicateur</th><th style="color:${C.accent}">A</th><th style="color:${C.blue}">B</th><th>A − B</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 function evolutionTable(weeks, unit) {
@@ -462,20 +481,19 @@ async function renderNews(view) {
     const items = N.data.items;
     const bull = items.filter((i) => i.sentiment === 'bull').length, bear = items.filter((i) => i.sentiment === 'bear').length, neu = items.length - bull - bear;
     const net = bull - bear;
-    const overall = net > 1 ? ['good', 'Plutôt haussier'] : net < -1 ? ['bad', 'Plutôt baissier'] : ['neutral', 'Neutre / partagé'];
+    const overall = net > 1 ? ['up', 'Plutôt haussier'] : net < -1 ? ['down', 'Plutôt baissier'] : ['flat', 'Neutre'];
     const age = Math.round((Date.now() - new Date(N.data.generatedAt)) / 60000);
-    html += `<div class="card"><div class="card-t">Sentiment des news · ${esc(s.symbolLabel || 'S&P 500')}<span class="badge ${overall[0]}">${overall[1]}</span></div>
-      <div class="gauge"><div style="flex:${bull};background:var(--good)"></div><div style="flex:${neu};background:var(--axis)"></div><div style="flex:${bear};background:var(--bad)"></div></div>
-      <div class="legend"><span><i style="background:var(--good)"></i>${bull} haussières</span><span><i style="background:var(--axis)"></i>${neu} neutres</span><span><i style="background:var(--bad)"></i>${bear} baissières</span></div>
-      <p class="hint">Mis à jour il y a ${age < 60 ? age + ' min' : Math.round(age / 60) + ' h'} · Analyse automatique par mots-clés : indicatif, ce n’est pas une prédiction.</p>
-      <button class="btn secondary" id="news-refresh">Actualiser</button></div>`;
+    html += `<div class="hero" style="margin-bottom:22px"><div class="lbl" style="display:flex;justify-content:space-between">Sentiment · ${esc(s.symbolLabel || 'S&P 500')}<button id="news-refresh" class="tabsel" style="background:none;border:0;color:var(--accent);font:inherit;font-size:11px;letter-spacing:.08em;cursor:pointer;padding:0">ACTUALISER</button></div>
+      <div class="verdict ${overall[0]}">${overall[1]}</div>
+      <div class="gauge"><div style="flex:${bull};background:var(--good-text)"></div><div style="flex:${neu};background:var(--line-2)"></div><div style="flex:${bear};background:var(--bad-text)"></div></div>
+      <div class="legend"><span><i style="background:var(--good-text)"></i>${bull} haussières</span><span><i style="background:var(--line-2)"></i>${neu} neutres</span><span><i style="background:var(--bad-text)"></i>${bear} baissières</span></div>
+      <p class="hint" style="margin:10px 0 0">Il y a ${age < 60 ? age + ' min' : Math.round(age / 60) + ' h'} · analyse par mots-clés, indicative.</p></div>`;
     const cats = ['Toutes', ...new Set(items.map((i) => i.category))];
-    html += `<div class="chips" id="n-sent">${[['all', 'Toutes'], ['bull', '🟢 Haussières'], ['bear', '🔴 Baissières']].map(([v, l]) => `<button data-v="${v}" class="${N.sent === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+    html += `<div class="chips" id="n-sent">${[['all', 'Toutes'], ['bull', 'Haussières'], ['bear', 'Baissières']].map(([v, l]) => `<button data-v="${v}" class="${N.sent === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
     html += `<div class="chips" id="n-cat">${cats.map((c) => `<button data-v="${esc(c)}" class="${N.cat === c ? 'on' : ''}">${esc(c)}</button>`).join('')}</div>`;
     const list = items.filter((i) => (N.cat === 'Toutes' || i.category === N.cat) && (N.sent === 'all' || i.sentiment === N.sent));
-    html += list.map((i) => `<div class="news ${i.sentiment}"><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-      <div class="n-m"><span class="n-s">${i.sentiment === 'bull' ? '▲ Haussier' : i.sentiment === 'bear' ? '▼ Baissier' : '• Neutre'}</span><span>${esc(i.category)}</span><span>${esc(i.source || '')}</span><span>${timeAgo(i.date)}</span></div>
-      ${i.hits.length ? `<div class="hint" style="margin-top:4px">Mots-clés : ${i.hits.map(esc).join(', ')}</div>` : ''}</div>`).join('') || '<div class="empty">Aucune news pour ce filtre.</div>';
+    html += list.length ? `<div class="list">${list.map((i) => `<a class="news ${i.sentiment}" href="${esc(i.link)}" target="_blank" rel="noopener"><div class="n-t">${esc(i.title)}</div>
+      <div class="n-m"><span class="n-s">${i.sentiment === 'bull' ? 'Haussier' : i.sentiment === 'bear' ? 'Baissier' : 'Neutre'}</span><span>${esc(i.category)}</span><span>${esc(i.source || '')}</span><span>${timeAgo(i.date)}</span></div></a>`).join('')}</div>` : '<div class="empty">Aucune news pour ce filtre.</div>';
   }
   if (s.newsTv) html += `<h2>Calendrier économique (US)</h2><div class="tv-embed" id="tv-cal"></div><h2>Fil TradingView · ${esc(s.symbol)}</h2><div class="tv-embed" id="tv-tl"></div>`;
   view.innerHTML = html;
@@ -503,7 +521,7 @@ function renderSettings(view) {
   const s = store.settings;
   const toggle = (id, label, hint) => `<label class="toggle"><span>${esc(label)}${hint ? `<small>${esc(hint)}</small>` : ''}</span><input type="checkbox" data-ind="${id}" ${isVisible(id) ? 'checked' : ''}></label>`;
   const groups = [...new Set(INDICATORS.map((i) => i.group))];
-  let html = `<h2>Indicateurs visibles sur le dashboard</h2>
+  let html = `<h2>Indicateurs visibles sur l’accueil</h2>
     <div class="card"><div class="set-group">${toggle('insights', 'Points clés (résumé automatique)')}</div></div>
     ${groups.map((g) => `<div class="card"><div class="card-t">${g}</div>${INDICATORS.filter((i) => i.group === g && !HERO_IDS.has(i.id)).map((i) => toggle(i.id, i.label, i.hint)).join('')}</div>`).join('')}
     <div class="card"><div class="card-t">Graphiques</div>${CHARTS.map((c) => toggle(c.id, c.label)).join('')}</div>
@@ -526,17 +544,17 @@ function renderSettings(view) {
     <h2>Données</h2>
     <div class="card stack">
       <div class="hint">${store.weeks.length} semaine(s) enregistrée(s), stockées uniquement sur ce téléphone.</div>
-      <label class="btn secondary" style="text-align:center">📥 Importer (Excel .xlsx ou sauvegarde .json)<input type="file" id="imp" accept=".xlsx,.json,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label>
-      <button class="btn secondary" id="exp-json">💾 Sauvegarder (.json)</button>
-      <button class="btn secondary" id="exp-csv">📄 Exporter en CSV (Excel)</button>
+      <label class="btn secondary" style="text-align:center">Importer (Excel .xlsx ou sauvegarde .json)<input type="file" id="imp" accept=".xlsx,.json,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label>
+      <button class="btn secondary" id="exp-json">Sauvegarder (.json)</button>
+      <button class="btn secondary" id="exp-csv">Exporter en CSV (Excel)</button>
     </div>
 
     <h2>Application</h2>
     <div class="card stack">
-      <button class="btn secondary" id="install" ${installPrompt ? '' : 'hidden'}>📲 Installer l’appli sur l’écran d’accueil</button>
+      <button class="btn secondary" id="install" ${installPrompt ? '' : 'hidden'}>Installer l’appli sur l’écran d’accueil</button>
       <div class="hint">Raccourcis : appui long sur l’icône de l’appli → « ${esc(s.symbolLabel)} sur TradingView » ou « Nouvelle semaine ». Tu peux glisser ces raccourcis sur l’écran d’accueil.</div>
-      <button class="btn danger" id="uninstall">🗑️ Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.0 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
+      <div class="hint">Version 1.1 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -558,7 +576,7 @@ function renderSettings(view) {
       newsTv: g('newsTv').checked,
     });
     refreshHeader();
-    toast('Paramètres enregistrés ✅');
+    toast('Paramètres enregistrés');
     route();
   });
   $('#imp', view).addEventListener('change', async (e) => {
@@ -567,13 +585,13 @@ function renderSettings(view) {
       if (f.name.toLowerCase().endsWith('.json')) {
         if (!confirm('Remplacer toutes les données actuelles par cette sauvegarde ?')) return;
         store.importJson(await f.text());
-        toast('Sauvegarde restaurée ✅');
+        toast('Sauvegarde restaurée');
       } else {
         const weeks = await readXlsx(f);
         if (!weeks.length) throw new Error('Aucune semaine trouvée dans l’onglet « Saisie hebdo ».');
         const acc = confirm(`${weeks.length} semaine(s) trouvée(s).\n\nOK = compte DÉMO, Annuler = compte RÉEL`) ? 'demo' : 'real';
         store.mergeWeeks(weeks.map((w) => ({ ...w, account: acc })));
-        toast(`${weeks.length} semaine(s) importée(s) ✅`);
+        toast(`${weeks.length} semaine(s) importée(s)`);
       }
       route();
     } catch (err) { alert('Import impossible : ' + err.message); }
@@ -602,7 +620,7 @@ async function uninstall() {
   if (prompt('Pour confirmer, écris SUPPRIMER') !== 'SUPPRIMER') { toast('Désinstallation annulée'); return; }
   window.TJBridge?.clearWidget?.();
   await wipeEverything();
-  document.body.innerHTML = `<div class="empty" style="padding-top:80px"><div style="font-size:48px">🗑️</div>
+  document.body.innerHTML = `<div class="empty" style="padding-top:80px"><div class="mark"></div>
     <h3 style="color:var(--text)">Toutes les données ont été effacées</h3>
     <p>Données, paramètres, cache et fichiers hors ligne de l’appli ont été supprimés de ce téléphone.</p>
     <p><b style="color:var(--text)">Dernière étape :</b> Android n’autorise pas une appli web à retirer elle-même son icône. Fais un appui long sur l’icône « Trading Journal » puis <b style="color:var(--text)">Désinstaller</b> (ou « Supprimer »).</p></div>`;

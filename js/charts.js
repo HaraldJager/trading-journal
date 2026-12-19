@@ -1,10 +1,10 @@
 // Graphiques SVG légers, sans dépendance (fonctionnent hors ligne)
 export const C = {
-  good: '#0aac23', bad: '#eb6263', blue: '#338ced', orange: '#e76624',
-  grid: '#303030', axis: '#474747', text: '#9c9c9c', surface: '#191919',
+  good: '#0aac23', bad: '#eb6263', blue: '#338ced', accent: '#e0841a', orange: '#e0841a',
+  grid: '#1d1d21', axis: '#33333a', text: '#5c5c63', surface: '#111113',
 };
 const NS = 'http://www.w3.org/2000/svg';
-const H = 190, M = { l: 54, r: 12, t: 12, b: 26 };
+const H = 172, M = { l: 46, r: 6, t: 10, b: 24 };
 
 function el(tag, attrs = {}, parent) {
   const e = document.createElementNS(NS, tag);
@@ -13,7 +13,7 @@ function el(tag, attrs = {}, parent) {
   return e;
 }
 
-function niceTicks(min, max, count = 4) {
+function niceTicks(min, max, count = 3) {
   if (min === max) { min -= 1; max += 1; }
   const span = max - min;
   const step0 = span / count;
@@ -33,8 +33,8 @@ function frame(container, yMin, yMax, fmtY, labels) {
   const iw = W - M.l - M.r, ih = H - M.t - M.b;
   const y = (v) => M.t + ih - ((v - lo) / (hi - lo)) * ih;
   for (const t of ticks) {
-    el('line', { x1: M.l, x2: W - M.r, y1: y(t), y2: y(t), stroke: t === 0 ? C.axis : C.grid, 'stroke-width': 1 }, svg);
-    el('text', { x: M.l - 6, y: y(t) + 4, 'text-anchor': 'end', fill: C.text, 'font-size': 10 }, svg).textContent = fmtY(t);
+    el('line', { x1: M.l, x2: W - M.r, y1: y(t), y2: y(t), stroke: t === 0 ? C.axis : C.grid, 'stroke-width': 1, 'shape-rendering': 'crispEdges' }, svg);
+    el('text', { x: 0, y: y(t) + 3.5, 'text-anchor': 'start', fill: C.text, 'font-size': 10 }, svg).textContent = fmtY(t);
   }
   // Étiquettes de l'axe X : 4 maximum pour éviter les chevauchements
   const n = labels.length;
@@ -88,10 +88,11 @@ export function lineChart(container, { labels, series, fmtY, area = false, yMin,
     const valid = pts.filter(Boolean);
     if (area && valid.length) {
       const base = f.y(Math.max(f.lo, Math.min(0, f.hi)));
-      el('path', { d: `M${valid[0][0]},${base} ` + valid.map((p) => `L${p[0]},${p[1]}`).join(' ') + ` L${valid[valid.length - 1][0]},${base} Z`, fill: s.color, 'fill-opacity': 0.18 }, f.svg);
+      el('path', { class: 'anim-fade', d: `M${valid[0][0]},${base} ` + valid.map((p) => `L${p[0]},${p[1]}`).join(' ') + ` L${valid[valid.length - 1][0]},${base} Z`, fill: s.color, 'fill-opacity': 0.14 }, f.svg);
     }
-    el('path', { d: valid.map((p, i) => `${i ? 'L' : 'M'}${p[0]},${p[1]}`).join(' '), fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, f.svg);
-    if (valid.length <= 12) valid.forEach((p) => el('circle', { cx: p[0], cy: p[1], r: 4, fill: s.color, stroke: C.surface, 'stroke-width': 2 }, f.svg));
+    const len = Math.round(valid.reduce((a, p, i) => (i ? a + Math.hypot(p[0] - valid[i - 1][0], p[1] - valid[i - 1][1]) : 0), 0)) + 1;
+    el('path', { class: 'anim-line', style: `--len:${len}`, d: valid.map((p, i) => `${i ? 'L' : 'M'}${p[0]},${p[1]}`).join(' '), fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'miter', 'stroke-linecap': 'square' }, f.svg);
+    if (valid.length <= 12) valid.forEach((p) => el('rect', { class: 'anim-fade', x: p[0] - 4, y: p[1] - 4, width: 8, height: 8, fill: s.color, stroke: C.surface, 'stroke-width': 2 }, f.svg));
   }
   xLabels(f, labels, f.xAt);
   const cross = el('line', { y1: M.t, y2: M.t + f.ih, stroke: C.axis, 'stroke-width': 1, visibility: 'hidden' }, f.svg);
@@ -109,19 +110,19 @@ export function barChart(container, { labels, values, fmtY, tipFmt, subs }) {
   const n = labels.length;
   const f = frame(container, Math.min(0, ...values), Math.max(0, ...values), fmtY, labels);
   const slot = f.iw / n;
-  const bw = Math.max(2, Math.min(28, slot - 2));
+  const bw = Math.max(2, Math.min(22, slot - 2));
   f.xAt = (i) => M.l + slot * (i + 0.5);
   const zero = f.y(0);
   values.forEach((v, i) => {
     const top = f.y(Math.max(v, 0)), bot = f.y(Math.min(v, 0));
     const h = Math.max(bot - top, v === 0 ? 0 : 1.5);
     const x = f.xAt(i) - bw / 2;
-    const r = Math.min(4, bw / 2, h);
+    const r = Math.min(2, bw / 2, h);
     // Coin arrondi côté valeur, ancré à la ligne zéro
     const d = v >= 0
       ? `M${x},${zero} V${top + r} Q${x},${top} ${x + r},${top} H${x + bw - r} Q${x + bw},${top} ${x + bw},${top + r} V${zero} Z`
       : `M${x},${zero} V${bot - r} Q${x},${bot} ${x + r},${bot} H${x + bw - r} Q${x + bw},${bot} ${x + bw},${bot - r} V${zero} Z`;
-    el('path', { d, fill: v >= 0 ? C.good : C.bad }, f.svg);
+    el('path', { d, fill: v >= 0 ? C.good : C.bad, class: 'anim-bar', style: `transform-origin: center ${v >= 0 ? 'bottom' : 'top'}; animation-delay: ${Math.min(i * 30, 400)}ms` }, f.svg);
   });
   xLabels(f, labels, f.xAt);
   hoverLayer(f, (i, evt) => {
@@ -145,7 +146,7 @@ export function histogram(container, { values, fmtX }) {
   counts.forEach((c, i) => {
     const mid = (c.from + c.to) / 2;
     const top = f.y(c.n), h = f.y(0) - top;
-    if (h > 0) el('rect', { x: f.xAt(i) - (slot - 2) / 2, y: top, width: slot - 2, height: h, rx: 3, fill: mid >= 0 ? C.good : C.bad }, f.svg);
+    if (h > 0) el('rect', { x: f.xAt(i) - (slot - 2) / 2, y: top, width: slot - 2, height: h, rx: 2, fill: mid >= 0 ? C.good : C.bad, class: 'anim-bar', style: 'transform-origin: center bottom' }, f.svg);
   });
   xLabels(f, labels, f.xAt);
   hoverLayer(f, (i, evt) => showTip(`<div class="tip-t">${fmtX(counts[i].from)} à ${fmtX(counts[i].to)}</div><div><b>${counts[i].n}</b> semaine(s)</div>`, evt));
@@ -158,7 +159,7 @@ export function scatter(container, { points, fmtX, fmtY, xMin = 0, xMax = 1 }) {
   const ys = points.map((p) => p.y);
   const f = frame(container, Math.min(0, ...ys), Math.max(0, ...ys), fmtY, [fmtX(xMin), fmtX((xMin + xMax) / 2), fmtX(xMax)]);
   const sx = (v) => M.l + ((v - xMin) / (xMax - xMin)) * f.iw;
-  points.forEach((p) => el('circle', { cx: sx(p.x), cy: f.y(p.y), r: 5, fill: p.y >= 0 ? C.good : C.bad, stroke: C.surface, 'stroke-width': 2 }, f.svg));
+  points.forEach((p) => el('rect', { class: 'anim-fade', x: sx(p.x) - 4.5, y: f.y(p.y) - 4.5, width: 9, height: 9, fill: p.y >= 0 ? C.good : C.bad, stroke: C.surface, 'stroke-width': 2, transform: `rotate(45 ${sx(p.x)} ${f.y(p.y)})` }, f.svg));
   xLabels(f, [fmtX(xMin), fmtX((xMin + xMax) / 2), fmtX(xMax)], (i) => M.l + (i / 2) * f.iw);
   const r = el('rect', { x: M.l, y: M.t, width: f.iw, height: f.ih, fill: 'transparent' }, f.svg);
   r.addEventListener('pointermove', (evt) => near(evt));
