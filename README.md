@@ -3,7 +3,7 @@
 Web-app installable (PWA) pour suivre et analyser son trading semaine par semaine. Elle est gratuite, fonctionne hors ligne, et toutes les données restent sur le téléphone.
 
 ## Onglets
-- **Dashboard** : capital, P&L, rendement cumulé, points clés automatiques, indicateurs colorés (vert / rouge) et graphiques. Chaque élément peut être masqué dans ⚙️.
+- **Accueil** : capital, P&L, rendement cumulé, points clés automatiques, indicateurs colorés (vert / rouge) et graphiques. Chaque élément peut être masqué dans ⚙️.
 - **Saisie** : les 7 champs de l'Excel (date, capital, apports nets, P&L net, nb trades, gagnants, trades respectant le plan) + des détails facultatifs (gains et pertes bruts, meilleur et pire trade, état mental, notes) qui débloquent plus d'indicateurs. Chaque semaine est rattachée au compte **démo** ou **réel**.
 - **Historique** : liste des semaines par mois. Un appui sur une semaine permet de la modifier ou de la supprimer, avec recalcul optionnel du capital des semaines suivantes.
 - **Analyse** : comparaison de deux périodes (semaines, mois, trimestres, années, démo vs réel, dates personnalisées), tableau d'évolution, tous les graphiques et la quarantaine d'indicateurs.
@@ -23,6 +23,8 @@ Web-app installable (PWA) pour suivre et analyser son trading semaine par semain
 | `tools/fetch-news.mjs` | Récupère les news (flux RSS gratuits) → `news.json` |
 | `.github/workflows/news.yml` | Relance la récupération toutes les heures (GitHub Actions) |
 | `go.html` | Raccourci d'écran d'accueil vers TradingView |
+| `android/` | Appli Android : affiche la web-app et fournit le widget natif |
+| `.github/workflows/android.yml` | Compile l'APK et le publie dans *Releases* |
 
 ## Tester sur le PC
 ```
@@ -37,5 +39,14 @@ Puis ouvrir http://localhost:8765
 4. Sur le téléphone Android, ouvrir l'adresse dans Chrome → menu ⋮ → *Installer l'application*.
 5. Dans l'appli : ⚙️ → Données → Importer → choisir le fichier Excel.
 
-## Widget Android (étape 2)
-L'appli publie déjà un résumé (capital, dernière semaine, win rate, discipline, lien TradingView) via `window.TJBridge.updateWidget(...)`. Le petit conteneur Android avec son widget d'écran d'accueil viendra se brancher dessus. Il sera compilé gratuitement par GitHub Actions.
+## Appli Android et widget
+Le dossier `android/` contient une petite appli native (Java, sans bibliothèque) :
+- elle affiche la web-app en ligne et garde les données sur le téléphone ;
+- elle alimente un **widget d'écran d'accueil** (capital, P&L total, dernière semaine, win rate, discipline) ;
+- un appui sur le widget ouvre l'instrument sur TradingView (ou le lien du broker), les boutons ouvrent le journal ou la saisie ;
+- les sauvegardes vont dans *Téléchargements*, et « Désinstaller » ouvre la vraie désinstallation d'Android.
+
+Chaque modification de `android/` relance la compilation sur GitHub. L'APK se télécharge ici :
+https://github.com/HaraldJager/trading-journal/releases/download/apk/trading-journal.apk
+
+La clé de signature (`android/keystore.p12`) est créée au premier build et gardée dans le dépôt, pour que les mises à jour s'installent par-dessus.
