@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/page</item>
+        <item name="android:statusBarColor">@color/page</item>
+        <item name="android:navigationBarColor">@color/page</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+    <color name="page">#0A0A0B</color>
+    <color name="surface">#111113</color>
+    <color name="accent">#F0A23A</color>
+    <color name="text">#F2F2F0</color>
+    <color name="text2">#8D8D93</color>
+    <color name="text3">#5C5C63</color>
+    <string name="widget_desc">Capital, P&amp;L et accès direct à TradingView</string>
+</resources>

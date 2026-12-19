@@ -553,8 +553,9 @@ function renderSettings(view) {
     <div class="card stack">
       <button class="btn secondary" id="install" ${installPrompt ? '' : 'hidden'}>Installer l’appli sur l’écran d’accueil</button>
       <div class="hint">Raccourcis : appui long sur l’icône de l’appli → « ${esc(s.symbolLabel)} sur TradingView » ou « Nouvelle semaine ». Tu peux glisser ces raccourcis sur l’écran d’accueil.</div>
+      ${window.TJBridge ? '' : `<a class="btn secondary" href="https://github.com/HaraldJager/trading-journal/releases/download/apk/trading-journal.apk">Télécharger l’appli Android (avec widget)</a>`}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.1 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.2 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -608,6 +609,8 @@ function renderSettings(view) {
 }
 
 function download(name, content, type) {
+  // Dans l'appli Android, le fichier est écrit dans Téléchargements par le pont natif
+  if (window.TJBridge?.saveFile) { toast(window.TJBridge.saveFile(name, content, type) ? `${name} enregistré dans Téléchargements` : 'Enregistrement impossible'); return; }
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([content], { type }));
   a.download = name;
@@ -620,6 +623,8 @@ async function uninstall() {
   if (prompt('Pour confirmer, écris SUPPRIMER') !== 'SUPPRIMER') { toast('Désinstallation annulée'); return; }
   window.TJBridge?.clearWidget?.();
   await wipeEverything();
+  // Appli Android : ouvre directement la fenêtre de désinstallation du système
+  if (window.TJBridge?.uninstallApp) { window.TJBridge.uninstallApp(); document.body.innerHTML = '<div class="empty" style="padding-top:80px"><div class="mark"></div><p>Données effacées. Confirme la désinstallation dans la fenêtre d’Android.</p></div>'; return; }
   document.body.innerHTML = `<div class="empty" style="padding-top:80px"><div class="mark"></div>
     <h3 style="color:var(--text)">Toutes les données ont été effacées</h3>
     <p>Données, paramètres, cache et fichiers hors ligne de l’appli ont été supprimés de ce téléphone.</p>

@@ -1,0 +1,33 @@
+plugins { id 'com.android.application' }
+
+def run = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int
+
+android {
+    namespace 'app.tradingjournal'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'app.tradingjournal'
+        minSdk 29          // Android 10 et plus
+        targetSdk 34
+        versionCode run
+        versionName "1.${run}"
+    }
+    // Clé de signature générée une fois par GitHub Actions (permet d'installer les mises à jour par-dessus)
+    signingConfigs {
+        release {
+            storeFile file('../keystore.p12')
+            storePassword 'tradingjournal'
+            keyAlias 'tj'
+            keyPassword 'tradingjournal'
+            storeType 'pkcs12'
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.release }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { checkReleaseBuilds false; abortOnError false }
+}
