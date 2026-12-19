@@ -1,5 +1,5 @@
 import { store, sanitizeWeek, round2, wipeEverything } from './store.js';
-import { compute, weekRow, groupBy, INDICATORS, CHARTS, isVisible, formatValue, fmt, weekLabel, periodLabel, DEFAULT_VISIBLE, weekOfMs, fmtDuration, DAYS } from './metrics.js';
+import { compute, weekRow, groupBy, INDICATORS, CHARTS, isVisible, formatValue, fmt, weekLabel, periodLabel, DEFAULT_VISIBLE, weekOfMs, fmtDuration, DAYS, frDate } from './metrics.js';
 import * as ct from './ctrader.js';
 import { lineChart, barChart, histogram, scatter, C, hideTip } from './charts.js';
 import { readXlsx } from './xlsx.js';
@@ -12,7 +12,7 @@ const cls = (good) => (good === true ? 'good' : good === false ? 'bad' : 'neutra
 const todayIso = () => new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 const addDays = (iso, d) => { const t = new Date(iso + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + d); return t.toISOString().slice(0, 10); };
 const mondayOf = (iso) => { const t = new Date(iso + 'T00:00:00Z'); return addDays(iso, -((t.getUTCDay() + 6) % 7)); };
-const shortLabel = (iso) => { const [, m, d] = iso.split('-'); return `${d}/${m}`; };
+const shortLabel = (iso) => { const [y, m, d] = iso.split('-'); return `${d}/${m}/${y.slice(2)}`; };
 
 function toast(msg) {
   const t = $('#toast');
@@ -100,7 +100,7 @@ function renderDashboard(view) {
       <div class="lbl">Capital</div>
       <div class="big">${capMain}${capTxt.endsWith(cur) ? `<span>${esc(cur)}</span>` : ''}</div>
       <div class="row"><span class="${dir(m.totalPnl)}">${fmt.money(m.totalPnl, true)}</span><span class="${dir(m.twr)}">${fmt.pct(m.twr, true)}</span>
-        <span class="meta">${m.n} sem. · depuis le ${shortLabel(m.weeks[0].date)}</span></div>
+        <span class="meta">${m.n} sem. · depuis le ${frDate(m.weeks[0].date)}</span></div>
       ${sparkline([m.weeks[0].capital, ...m.weeks.map((w) => w.capitalEnd)])}
     </div>`;
 
@@ -195,7 +195,7 @@ function drawChart(id, box, m) {
 // Les infobulles utilisent les libellés longs, l'axe les libellés courts
 function relabel(box, short) {
   const texts = $$('text', box).filter((t) => t.getAttribute('y') > 150);
-  texts.forEach((t) => { const m = t.textContent.match(/(\d{2})\/(\d{2})\/\d{2}$/); if (m) t.textContent = `${m[1]}/${m[2]}`; });
+  texts.forEach((t) => { const m = t.textContent.match(/(\d{2})\/(\d{2})\/\d{2}(\d{2})$/); if (m) t.textContent = `${m[1]}/${m[2]}/${m[3]}`; });
 }
 
 function tvWidget(box, type, config) {
@@ -290,7 +290,7 @@ function renderHistorique(view, id) {
 }
 
 // Trades d'une semaine (récupérés de cTrader)
-const dayTime = (ms) => new Date(ms).toLocaleString('fr-FR', { weekday: 'short', hour: '2-digit', minute: '2-digit' });
+const dayTime = (ms) => { const d = new Date(ms), p = (n) => String(n).padStart(2, '0'); return `${DAYS[d.getDay()].slice(0, 3)}. ${p(d.getDate())}/${p(d.getMonth() + 1)}/${d.getFullYear()} ${p(d.getHours())}:${p(d.getMinutes())}`; };
 function weekTrades(w) {
   const tl = store.trades.filter((t) => t.account === w.account && weekOfMs(t.close) === w.date).sort((a, b) => a.close - b.close);
   if (!tl.length) return '';
@@ -649,7 +649,7 @@ function renderSettings(view) {
   $('#exp-csv', view).addEventListener('click', () => {
     const head = ['Début de semaine', 'Compte', 'Capital début', 'Apports nets', 'P&L net', 'Nb trades', 'Trades gagnants', 'Trades respectant le plan', 'Rendement (%)', 'Win rate (%)', 'P&L moyen / trade', 'Discipline (%)', 'Gains bruts', 'Pertes brutes', 'Meilleur trade', 'Pire trade', 'État mental', 'Notes'];
     const n = (v) => (v === null || v === undefined ? '' : String(v).replace('.', ','));
-    const rows = store.weeks.map(weekRow).map((w) => [w.date, w.account === 'real' ? 'Réel' : 'Démo', w.capital, w.deposits, w.pnl, w.trades, w.wins, w.planOk, w.ret === null ? '' : round2(w.ret * 100), w.winRate === null ? '' : round2(w.winRate * 100), w.avgTrade === null ? '' : round2(w.avgTrade), w.discipline === null ? '' : round2(w.discipline * 100), w.grossWin, w.grossLoss, w.bestTrade, w.worstTrade, w.mood, `"${(w.note || '').replace(/"/g, '""')}"`].map((v, i) => (i < 2 || i === 17 ? v : n(v))).join(';'));
+    const rows = store.weeks.map(weekRow).map((w) => [frDate(w.date), w.account === 'real' ? 'Réel' : 'Démo', w.capital, w.deposits, w.pnl, w.trades, w.wins, w.planOk, w.ret === null ? '' : round2(w.ret * 100), w.winRate === null ? '' : round2(w.winRate * 100), w.avgTrade === null ? '' : round2(w.avgTrade), w.discipline === null ? '' : round2(w.discipline * 100), w.grossWin, w.grossLoss, w.bestTrade, w.worstTrade, w.mood, `"${(w.note || '').replace(/"/g, '""')}"`].map((v, i) => (i < 2 || i === 17 ? v : n(v))).join(';'));
     download(`trading-journal-${todayIso()}.csv`, '\ufeff' + [head.join(';'), ...rows].join('\n'), 'text/csv');
   });
   $('#install', view).addEventListener('click', async () => { if (installPrompt) { installPrompt.prompt(); installPrompt = null; route(); } });

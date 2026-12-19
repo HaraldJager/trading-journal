@@ -238,9 +238,13 @@ export function isoWeek(dateStr) {
   const firstThu = new Date(Date.UTC(d.getUTCFullYear(), 0, 4));
   return 1 + Math.round(((d - firstThu) / 86400000 - 3 + ((firstThu.getUTCDay() + 6) % 7)) / 7);
 }
+// Dates toujours au format jour/mois/année
+export function frDate(iso) {
+  const [y, mo, da] = String(iso).slice(0, 10).split('-');
+  return `${da}/${mo}/${y}`;
+}
 export function weekLabel(dateStr) {
-  const [y, mo, da] = dateStr.split('-');
-  return `S${isoWeek(dateStr)} · ${da}/${mo}/${y.slice(2)}`;
+  return `S${isoWeek(dateStr)} · ${frDate(dateStr)}`;
 }
 
 // ---------- Formatage ----------
