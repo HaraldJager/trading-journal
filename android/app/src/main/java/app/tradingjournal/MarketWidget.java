@@ -240,9 +240,7 @@ public class MarketWidget extends AppWidgetProvider {
         }
 
         int flags = PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT;
-        String tv = s.optString("tvUrl", "https://www.tradingview.com/chart/?symbol=ICMARKETS%3AUS500");
-        v.setOnClickPendingIntent(R.id.m_root, PendingIntent.getActivity(ctx, 10,
-                new Intent(Intent.ACTION_VIEW, Uri.parse(tv)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK), flags));
+        // Appui sur la courbe : sans effet (seuls l'unité de temps et le bouton d'actualisation réagissent)
         v.setOnClickPendingIntent(R.id.m_refresh, PendingIntent.getBroadcast(ctx, 11,
                 new Intent(ctx, MarketWidget.class).setAction(ACTION_REFRESH), flags));
         v.setOnClickPendingIntent(R.id.m_tf, PendingIntent.getBroadcast(ctx, 12,

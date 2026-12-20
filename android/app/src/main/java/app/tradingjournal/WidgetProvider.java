@@ -14,7 +14,7 @@ import org.json.JSONObject;
 import java.text.NumberFormat;
 import java.util.Locale;
 
-/** Widget d'écran d'accueil : chiffres clés, tap = instrument sur TradingView. */
+/** Widget d'écran d'accueil : chiffres clés, appui = accueil de l'appli. */
 public class WidgetProvider extends AppWidgetProvider {
     static final String PREFS = "widget";
     private static final String DEFAULT_URL = "https://www.tradingview.com/chart/?symbol=ICMARKETS%3AUS500";
@@ -58,8 +58,7 @@ public class WidgetProvider extends AppWidgetProvider {
             v.setTextViewText(R.id.wow, "—");
         }
         int flags = PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT;
-        Intent tv = new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-        v.setOnClickPendingIntent(R.id.root, PendingIntent.getActivity(ctx, 1, tv, flags));
+        v.setOnClickPendingIntent(R.id.root, PendingIntent.getActivity(ctx, 1, app(ctx, "#dashboard"), flags)); // appui = accueil de l'appli
         v.setOnClickPendingIntent(R.id.btn_open, PendingIntent.getActivity(ctx, 2, app(ctx, "#dashboard"), flags));
         v.setOnClickPendingIntent(R.id.btn_add, PendingIntent.getActivity(ctx, 3, app(ctx, "#saisie"), flags));
         return v;
