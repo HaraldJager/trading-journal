@@ -28,12 +28,12 @@
             <TextView android:id="@+id/week" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
         </LinearLayout>
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WIN RATE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WR SEMAINE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
             <TextView android:id="@+id/winrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
         </LinearLayout>
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DISCIPLINE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
-            <TextView android:id="@+id/discipline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VS SEM. PRÉC." android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
+            <TextView android:id="@+id/wow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

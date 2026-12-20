@@ -75,6 +75,12 @@ public class MainActivity extends Activity {
 
         if (saved != null) web.restoreState(saved);
         else web.loadUrl(BASE + hashOf(getIntent()));
+
+        // Rappel du vendredi 20 h : autorisation des notifications (Android 13+), puis programmation
+        if (android.os.Build.VERSION.SDK_INT >= 33
+                && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED)
+            requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 77);
+        Reminder.schedule(this);
     }
 
     private static String hashOf(Intent i) {

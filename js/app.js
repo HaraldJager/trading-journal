@@ -768,7 +768,7 @@ function publishWidget() {
   const m = compute(byAccount(store.weeks, s.defaultAccount));
   window.TJBridge.updateWidget(JSON.stringify({
     symbol: s.symbol, label: s.symbolLabel, url: brokerUrl(), currency: s.currency,
-    capital: m.capitalNow ?? null, lastPnl: m.lastWeek?.pnl ?? null, lastDate: m.lastWeek?.date ?? null,
+    capital: m.capitalNow ?? null, lastPnl: m.lastWeek?.pnl ?? null, lastDate: m.lastWeek?.date ?? null, weekWinRate: m.lastWeek?.winRate ?? null, wowPnl: m.wowPnl ?? null,
     totalPnl: m.totalPnl ?? null, winRate: m.winRate ?? null, discipline: m.discipline ?? null, account: s.defaultAccount,
     tvUrl: tvUrl(), feedSymbol: s.feedSymbol, feedOffset: +s.feedOffset || 0, chartTf: s.chartTf, autoRefresh: +s.autoRefresh || 0,
   }));

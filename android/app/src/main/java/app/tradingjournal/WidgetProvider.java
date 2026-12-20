@@ -46,8 +46,8 @@ public class WidgetProvider extends AppWidgetProvider {
             v.setTextViewText(R.id.capital, j.isNull("capital") ? "—" : money(j.getDouble("capital"), cur, false));
             setSigned(v, R.id.total, j, "totalPnl", cur, "P&L total ");
             setSigned(v, R.id.week, j, "lastPnl", cur, "");
-            v.setTextViewText(R.id.winrate, pct(j, "winRate"));
-            v.setTextViewText(R.id.discipline, pct(j, "discipline"));
+            v.setTextViewText(R.id.winrate, pct(j, "weekWinRate"));
+            setSigned(v, R.id.wow, j, "wowPnl", cur, "");
         } catch (Exception e) {
             v.setTextViewText(R.id.label, label);
             v.setTextViewText(R.id.capital, "—");
@@ -55,7 +55,7 @@ public class WidgetProvider extends AppWidgetProvider {
             v.setTextColor(R.id.total, TEXT2);
             v.setTextViewText(R.id.week, "—");
             v.setTextViewText(R.id.winrate, "—");
-            v.setTextViewText(R.id.discipline, "—");
+            v.setTextViewText(R.id.wow, "—");
         }
         int flags = PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT;
         Intent tv = new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);

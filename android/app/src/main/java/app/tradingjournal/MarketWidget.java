@@ -260,8 +260,8 @@ public class MarketWidget extends AppWidgetProvider {
         int w = (int) ((wDp - 24) * scale), h = (int) (Math.max(24, hDp - 112) * scale);
         Bitmap bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
         Canvas c = new Canvas(bmp);
-        // Seulement les dernières bougies : environ 1 pour 4 dp de largeur (≈ 36 en 2x2), pour une courbe lisible
-        int keep = Math.max(24, Math.min(90, (wDp - 24) / 4));
+        // Seulement les dernières bougies : environ 1 pour 2,5 dp de largeur (≈ 58 en 2x2), le trait fin reste lisible
+        int keep = Math.max(40, Math.min(140, (int) ((wDp - 24) / 2.5f)));
         int total = pts.length(), first = Math.max(0, total - keep);
         JSONArray tail = new JSONArray();
         for (int i = first; i < total; i++) tail.put(pts.getDouble(i));
@@ -273,7 +273,7 @@ public class MarketWidget extends AppWidgetProvider {
         float pad = 4 * scale;
         float[] xs = new float[n], ys = new float[n];
         for (int i = 0; i < n; i++) {
-            xs[i] = n == 1 ? w / 2f : pad + (w - 2 * pad - 6 * scale) * i / (float) (n - 1);
+            xs[i] = n == 1 ? w / 2f : pad + (w - 2 * pad - 2 * scale) * i / (float) (n - 1);
             ys[i] = (float) (pad + (h - 2 * pad) * (1 - (pts.getDouble(i) + offset - lo) / span));
         }
         Paint dash = new Paint(Paint.ANTI_ALIAS_FLAG);
@@ -296,14 +296,14 @@ public class MarketWidget extends AppWidgetProvider {
         c.drawPath(area, fill);
         Paint stroke = new Paint(Paint.ANTI_ALIAS_FLAG);
         stroke.setStyle(Paint.Style.STROKE);
-        stroke.setStrokeWidth(2 * scale);
+        stroke.setStrokeWidth(1.2f * scale);
+        stroke.setStrokeCap(Paint.Cap.ROUND);
         stroke.setStrokeJoin(Paint.Join.ROUND);
         stroke.setColor(ACCENT);
         c.drawPath(line, stroke);
         Paint dot = new Paint(Paint.ANTI_ALIAS_FLAG);
         dot.setColor(ACCENT);
-        float r = 3.5f * scale;
-        c.drawRect(xs[n - 1] - r, ys[n - 1] - r, xs[n - 1] + r, ys[n - 1] + r, dot);
+        c.drawCircle(xs[n - 1], ys[n - 1], 1.6f * scale, dot); // point rond, à peine plus épais que la courbe
         return bmp;
     }
 

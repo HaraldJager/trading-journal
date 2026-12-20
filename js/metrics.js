@@ -126,8 +126,10 @@ export function compute(weeksIn, threshold = store.settings.disciplineThreshold)
   const worsts = weeks.map((w) => w.worstTrade).filter((v) => v !== null);
   m.bestTrade = bests.length ? Math.max(...bests) : null;
   m.worstTrade = worsts.length ? Math.min(...worsts) : null;
-  const moods = weeks.map((w) => w.mood).filter((v) => v !== null);
-  m.mood = mean(moods);
+  // État mental : moyenne pondérée des 3 dernières semaines renseignées (poids 3, 2, 1, la plus récente compte le plus)
+  const moods = weeks.map((w) => w.mood).filter((v) => v !== null).slice(-3).reverse();
+  const mw = [3, 2, 1].slice(0, moods.length);
+  m.mood = moods.length ? sum(moods.map((v, i) => v * mw[i])) / sum(mw) : null;
 
   // Impact de la discipline
   const disc = weeks.filter((w) => w.discipline !== null);
@@ -294,7 +296,7 @@ export const INDICATORS = [
   { id: 'discImpact', group: 'Discipline', label: 'Rendement semaines disciplinées', get: (m) => m.retDiscHigh, f: 'pctS', good: (m) => pos(m.retDiscHigh), better: 1, hint: 'Rendement moyen quand la discipline dépasse ton seuil' },
   { id: 'discImpactLow', group: 'Discipline', label: 'Rendement semaines indisciplinées', get: (m) => m.retDiscLow, f: 'pctS', good: (m) => pos(m.retDiscLow), better: 1 },
   { id: 'discCorr', group: 'Discipline', label: 'Corrélation discipline ↔ rendement', get: (m) => m.discCorr, f: 'num', good: (m) => pos(m.discCorr), better: 1, hint: 'De -1 à +1. Positif = plus tu respectes ton plan, plus tu gagnes.' },
-  { id: 'mood', group: 'Discipline', label: 'État mental moyen (1-5)', get: (m) => m.mood, f: 'num1', good: (m) => (m.mood == null ? null : m.mood >= 3), better: 1 },
+  { id: 'mood', group: 'Discipline', label: 'État mental (3 dernières sem., 1-5)', get: (m) => m.mood, f: 'num1', good: (m) => (m.mood == null ? null : m.mood >= 3), better: 1 },
   // Régularité
   { id: 'greenWeeksRate', group: 'Régularité', label: 'Semaines gagnantes', get: (m) => m.greenWeeksRate, f: 'pct', good: (m) => above(0.5)(m.greenWeeksRate), better: 1, sub: (m) => `${m.greenWeeks} vertes / ${m.redWeeks} rouges` },
   { id: 'streak', group: 'Régularité', label: 'Série en cours', get: (m) => m.streak, f: 'streak', good: (m) => pos(m.streak), better: 1 },
