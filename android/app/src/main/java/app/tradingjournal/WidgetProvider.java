@@ -9,6 +9,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.widget.RemoteViews;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.text.NumberFormat;
@@ -45,9 +46,27 @@ public class WidgetProvider extends AppWidgetProvider {
             v.setTextViewText(R.id.label, label.toUpperCase(Locale.FRANCE) + "  ·  " + (real ? "RÉEL" : "DÉMO"));
             v.setTextViewText(R.id.capital, j.isNull("capital") ? "—" : money(j.getDouble("capital"), cur, false));
             setSigned(v, R.id.total, j, "totalPnl", cur, "P&L total ");
-            setSigned(v, R.id.week, j, "lastPnl", cur, "");
-            v.setTextViewText(R.id.winrate, pct(j, "weekWinRate"));
-            setSigned(v, R.id.wow, j, "wowPnl", cur, "");
+            // Couleur secondaire choisie dans l'appli
+            int acc = accent(j);
+            v.setTextColor(R.id.label, acc);
+            v.setInt(R.id.diamond, "setColorFilter", acc);
+            v.setInt(R.id.btn_add, "setColorFilter", acc);
+            // Les 3 cases du bas, choisies dans les paramètres de l'appli
+            JSONArray cells = j.optJSONArray("cells");
+            if (cells != null && cells.length() == 3) {
+                int[] lbl = {R.id.lbl1, R.id.lbl2, R.id.lbl3}, val = {R.id.week, R.id.winrate, R.id.wow};
+                for (int i = 0; i < 3; i++) {
+                    JSONObject c = cells.getJSONObject(i);
+                    String tone = c.optString("tone");
+                    v.setTextViewText(lbl[i], c.optString("l"));
+                    v.setTextViewText(val[i], c.optString("v", "—"));
+                    v.setTextColor(val[i], "good".equals(tone) ? GOOD : "bad".equals(tone) ? BAD : TEXT);
+                }
+            } else {
+                setSigned(v, R.id.week, j, "lastPnl", cur, "");
+                v.setTextViewText(R.id.winrate, pct(j, "weekWinRate"));
+                setSigned(v, R.id.wow, j, "wowPnl", cur, "");
+            }
         } catch (Exception e) {
             v.setTextViewText(R.id.label, label);
             v.setTextViewText(R.id.capital, "—");
@@ -62,6 +81,15 @@ public class WidgetProvider extends AppWidgetProvider {
         v.setOnClickPendingIntent(R.id.btn_open, PendingIntent.getActivity(ctx, 2, app(ctx, "#dashboard"), flags));
         v.setOnClickPendingIntent(R.id.btn_add, PendingIntent.getActivity(ctx, 3, app(ctx, "#saisie"), flags));
         return v;
+    }
+
+    /** Couleur secondaire choisie dans l'appli (ambre par défaut). */
+    static int accent(JSONObject j) {
+        try { return android.graphics.Color.parseColor(j.optString("accent", "#F0A23A")); } catch (Exception e) { return 0xFFF0A23A; }
+    }
+
+    static int accentDeep(JSONObject j) {
+        try { return android.graphics.Color.parseColor(j.optString("accentDeep", "#E0841A")); } catch (Exception e) { return 0xFFE0841A; }
     }
 
     private static Intent app(Context ctx, String hash) {

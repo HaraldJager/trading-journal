@@ -54,7 +54,7 @@ public class Reminder extends BroadcastReceiver {
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         Notification n = new Notification.Builder(ctx, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notif)
-                .setColor(0xFFF0A23A)
+                .setColor(WidgetProvider.accent(MarketWidget.settings(ctx)))
                 .setContentTitle("Bilan de la semaine")
                 .setContentText("Quelques réponses pour clore ta semaine.")
                 .setContentIntent(pi)

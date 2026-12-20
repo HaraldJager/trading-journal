@@ -18,6 +18,8 @@ export const DEFAULT_SETTINGS = {
   feedOffset: 0,            // écart en points entre ce cours et celui du broker (ajouté au cours affiché)
   chartTf: '5m',            // unité de temps de la courbe
   autoRefresh: 15,          // minutes entre deux actualisations automatiques (0 = désactivée)
+  accent: '#f0a23a',        // couleur secondaire de l'appli et des widgets
+  widgetCells: ['weekPnl', 'weekWinRate', 'weekWins'], // les 3 cases du bas du widget Résultats
 };
 
 function load() {

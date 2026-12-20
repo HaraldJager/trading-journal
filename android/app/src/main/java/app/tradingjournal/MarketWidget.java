@@ -211,6 +211,10 @@ public class MarketWidget extends AppWidgetProvider {
         double offset = s.optDouble("feedOffset", 0);
         String tf = tf(ctx);
         v.setTextViewText(R.id.m_label, s.optString("label", "US500").toUpperCase(Locale.FRANCE));
+        int acc = WidgetProvider.accent(s);
+        v.setTextColor(R.id.m_label, acc);
+        v.setInt(R.id.m_diamond, "setColorFilter", acc);
+        v.setInt(R.id.m_refresh, "setColorFilter", acc);
         v.setTextViewText(R.id.m_tf, tfLabel(tf));
 
         JSONObject d = null;
@@ -235,7 +239,7 @@ public class MarketWidget extends AppWidgetProvider {
             v.setTextViewText(R.id.m_time, (err != null ? "hors ligne · " : "") + time);
             try {
                 JSONArray pts = d.getJSONArray("points");
-                v.setImageViewBitmap(R.id.m_chart, chart(ctx, id, pts, offset, prev));
+                v.setImageViewBitmap(R.id.m_chart, chart(ctx, id, pts, offset, prev, WidgetProvider.accentDeep(s)));
             } catch (Exception ignored) { }
         }
 
@@ -252,7 +256,7 @@ public class MarketWidget extends AppWidgetProvider {
     }
 
     /** Dessine la courbe (ligne ambre + dégradé, clôture précédente en pointillés). */
-    static Bitmap chart(Context ctx, int id, JSONArray pts, double offset, double prev) throws Exception {
+    static Bitmap chart(Context ctx, int id, JSONArray pts, double offset, double prev, int color) throws Exception {
         DisplayMetrics dm = ctx.getResources().getDisplayMetrics();
         Bundle o = AppWidgetManager.getInstance(ctx).getAppWidgetOptions(id);
         int wDp = Math.max(110, o.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_WIDTH, 170));
@@ -293,17 +297,18 @@ public class MarketWidget extends AppWidgetProvider {
         area.lineTo(xs[0], h);
         area.close();
         Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG);
-        fill.setShader(new LinearGradient(0, 0, 0, h, 0x40E0841A, 0x00E0841A, Shader.TileMode.CLAMP));
+        int rgb = color & 0x00FFFFFF;
+        fill.setShader(new LinearGradient(0, 0, 0, h, 0x40000000 | rgb, rgb, Shader.TileMode.CLAMP));
         c.drawPath(area, fill);
         Paint stroke = new Paint(Paint.ANTI_ALIAS_FLAG);
         stroke.setStyle(Paint.Style.STROKE);
         stroke.setStrokeWidth(1.2f * scale);
         stroke.setStrokeCap(Paint.Cap.ROUND);
         stroke.setStrokeJoin(Paint.Join.ROUND);
-        stroke.setColor(ACCENT);
+        stroke.setColor(color);
         c.drawPath(line, stroke);
         Paint dot = new Paint(Paint.ANTI_ALIAS_FLAG);
-        dot.setColor(ACCENT);
+        dot.setColor(color);
         c.drawCircle(xs[n - 1], ys[n - 1], 1.6f * scale, dot); // point rond, à peine plus épais que la courbe
         return bmp;
     }

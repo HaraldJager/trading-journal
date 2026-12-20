@@ -8,7 +8,7 @@
     android:padding="16dp">
 
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
-        <ImageView android:layout_width="8dp" android:layout_height="8dp" android:src="@drawable/ic_diamond" />
+        <ImageView android:id="@+id/diamond" android:layout_width="8dp" android:layout_height="8dp" android:src="@drawable/ic_diamond" />
         <TextView android:id="@+id/label" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp"
             android:text="US500" android:textColor="#F0A23A" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" android:ellipsize="end" />
         <ImageView android:id="@+id/btn_open" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/btn_bg" android:padding="7dp" android:src="@drawable/ic_grid" android:contentDescription="Ouvrir le journal" />
@@ -24,15 +24,15 @@
 
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SEMAINE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
+            <TextView android:id="@+id/lbl1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SEMAINE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
             <TextView android:id="@+id/week" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
         </LinearLayout>
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WR SEMAINE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
+            <TextView android:id="@+id/lbl2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WR SEMAINE" android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
             <TextView android:id="@+id/winrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
         </LinearLayout>
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VS SEM. PRÉC." android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
+            <TextView android:id="@+id/lbl3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GAGNANTS SEM." android:textColor="#5C5C63" android:textSize="9sp" android:textStyle="bold" android:letterSpacing="0.1" android:maxLines="1" />
             <TextView android:id="@+id/wow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="—" android:textColor="#F2F2F0" android:textSize="14sp" android:maxLines="1" android:fontFeatureSettings="tnum" />
         </LinearLayout>
     </LinearLayout>

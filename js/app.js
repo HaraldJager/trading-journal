@@ -3,6 +3,7 @@ import { compute, weekRow, groupBy, INDICATORS, CHARTS, isVisible, formatValue, 
 import * as ct from './ctrader.js';
 import { lineChart, barChart, histogram, scatter, C, hideTip } from './charts.js';
 import { readXlsx } from './xlsx.js';
+import { ACCENTS, applyAccent, deep, valid as validHex } from './theme.js';
 import { analyze } from './sentiment.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -551,6 +552,18 @@ function renderSettings(view) {
     <div class="card"><div class="card-t">Graphiques</div>${CHARTS.map((c) => toggle(c.id, c.label)).join('')}</div>
     <div class="btn-row" style="margin-bottom:12px"><button class="btn secondary" id="ind-all">Tout afficher</button><button class="btn secondary" id="ind-def">Par défaut</button></div>
 
+    <h2>Couleur secondaire</h2>
+    <div class="card">
+      <div class="swatches">${ACCENTS.map(([hex, name]) => `<button type="button" class="sw ${s.accent === hex ? 'on' : ''}" data-accent="${hex}" style="background:${hex}" aria-label="${esc(name)}" title="${esc(name)}"></button>`).join('')}</div>
+      <div class="hint" style="margin-top:12px">${esc((ACCENTS.find(([h]) => h === s.accent) || ['', 'Personnalisée'])[1])} · appliquée à l’appli et aux widgets.</div>
+    </div>
+
+    <h2>Widget Résultats <small>appli Android</small></h2>
+    <div class="card form">
+      ${[0, 1, 2].map((i) => `<label class="f full">Case ${i + 1} (en bas, ${['à gauche', 'au milieu', 'à droite'][i]})<select data-cell="${i}">${WIDGET_CELLS.map((c) => `<option value="${c.id}" ${(s.widgetCells || [])[i] === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select></label>`).join('')}
+      <div class="hint full">Le widget se met à jour chaque fois que l’appli enregistre des données.</div>
+    </div>
+
     <h2>Marché, TradingView et broker</h2>
     <div class="card form">
       <label class="f full">Symbole TradingView<input name="symbol" value="${esc(s.symbol)}" placeholder="ICMARKETS:US500"></label>
@@ -594,7 +607,7 @@ function renderSettings(view) {
       ${window.TJBridge?.appVersion ? `<button class="btn ${UPD.available ? '' : 'secondary'}" id="upd-btn">${UPD.available ? `Mettre à jour (build ${UPD.build})` : 'Rechercher une mise à jour'}</button>
       <div class="hint">Appli Android · build ${window.TJBridge.appVersion()}${UPD.available === false ? ' · à jour' : ''}</div>` : ''}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.6 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.7 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -603,6 +616,17 @@ function renderSettings(view) {
   }));
   $('#ind-all', view).addEventListener('click', () => { const h = {}; [...INDICATORS.map((i) => i.id), ...CHARTS.map((c) => c.id), 'insights'].forEach((id) => (h[id] = false)); store.setSettings({ hidden: h }); route(); });
   $('#ind-def', view).addEventListener('click', () => { store.setSettings({ hidden: {} }); route(); });
+  $$('[data-accent]', view).forEach((b) => b.addEventListener('click', () => {
+    applyAccent(b.dataset.accent);
+    store.setSettings({ accent: b.dataset.accent });
+    route();
+  }));
+  $$('[data-cell]', view).forEach((sel) => sel.addEventListener('change', () => {
+    const cells = [...(store.settings.widgetCells || ['weekPnl', 'weekWinRate', 'weekWins'])];
+    cells[+sel.dataset.cell] = sel.value;
+    store.setSettings({ widgetCells: cells });
+    toast('Widget Résultats mis à jour');
+  }));
   $('[data-set="defaultAccount"]', view).addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { store.setSettings({ defaultAccount: b.dataset.v }); route(); } });
   $('#save-set', view).addEventListener('click', () => {
     const g = (n) => $(`[name="${n}"]`, view);
@@ -762,20 +786,53 @@ function installUpdate() {
 }
 
 // ---------- Widget Android (étape 2) : publie un résumé si l'appli tourne dans le conteneur Android ----------
+// Cases du bas du widget Résultats : libellé court (majuscules), valeur, teinte
+const WIDGET_CELLS = [
+  { id: 'weekPnl', name: 'P&L de la dernière semaine', l: 'SEMAINE', get: (m) => [fmt.money(m.lastWeek?.pnl ?? null, true), m.lastWeek?.pnl] },
+  { id: 'weekWinRate', name: 'Win rate de la dernière semaine', l: 'WR SEMAINE', get: (m) => [fmt.pct(m.lastWeek?.winRate ?? null)] },
+  { id: 'wowPnl', name: 'Évolution vs semaine précédente', l: 'VS SEM. PRÉC.', get: (m) => [fmt.money(m.wowPnl ?? null, true), m.wowPnl] },
+  { id: 'weekWins', name: 'Trades gagnants depuis lundi', l: 'GAGNANTS SEM.', get: (m, c) => [String(c.wins)] },
+  { id: 'weekTrades', name: 'Trades depuis lundi', l: 'TRADES SEM.', get: (m, c) => [String(c.trades)] },
+  { id: 'weekRet', name: 'Rendement de la dernière semaine', l: 'REND. SEM.', get: (m) => [fmt.pct(m.lastWeek?.ret ?? null, true), m.lastWeek?.ret] },
+  { id: 'winRate', name: 'Win rate global', l: 'WIN RATE', get: (m) => [fmt.pct(m.winRate ?? null)] },
+  { id: 'avgTrade', name: 'P&L moyen par trade', l: 'P&L / TRADE', get: (m) => [fmt.money(m.avgTrade ?? null, true), m.avgTrade] },
+  { id: 'discipline', name: 'Discipline', l: 'DISCIPLINE', get: (m) => [fmt.pct(m.discipline ?? null)] },
+  { id: 'mood', name: 'État mental (3 dernières semaines)', l: 'ÉTAT MENTAL', get: (m) => [m.mood == null ? '—' : m.mood.toFixed(1).replace('.', ',') + ' / 5'] },
+  { id: 'totalPnl', name: 'P&L total', l: 'P&L TOTAL', get: (m) => [fmt.money(m.totalPnl ?? null, true), m.totalPnl] },
+];
+
+/** Semaine en cours (depuis lundi) : la semaine saisie si elle existe, sinon les trades récupérés automatiquement. */
+function currentWeek(m, acc) {
+  const monday = weekOfMs(Date.now());
+  const w = m.weeks.find((x) => x.date === monday);
+  if (w) return { wins: w.wins || 0, trades: w.trades || 0 };
+  const t = store.trades.filter((x) => (acc === 'all' || x.account === acc) && weekOfMs(x.close) === monday);
+  return { wins: t.filter((x) => x.net > 0).length, trades: t.length };
+}
+
 function publishWidget() {
   if (!window.TJBridge?.updateWidget) return;
   const s = store.settings;
   const m = compute(byAccount(store.weeks, s.defaultAccount));
+  const cw = currentWeek(m, s.defaultAccount);
+  const cells = (s.widgetCells || []).slice(0, 3).map((id) => {
+    const c = WIDGET_CELLS.find((x) => x.id === id) || WIDGET_CELLS[0];
+    const [v, n] = c.get(m, cw);
+    return { l: c.l, v, tone: n > 0 ? 'good' : n < 0 ? 'bad' : '' };
+  });
+  const accent = validHex(s.accent) ? s.accent : '#f0a23a';
   window.TJBridge.updateWidget(JSON.stringify({
     symbol: s.symbol, label: s.symbolLabel, url: brokerUrl(), currency: s.currency,
     capital: m.capitalNow ?? null, lastPnl: m.lastWeek?.pnl ?? null, lastDate: m.lastWeek?.date ?? null, weekWinRate: m.lastWeek?.winRate ?? null, wowPnl: m.wowPnl ?? null,
     totalPnl: m.totalPnl ?? null, winRate: m.winRate ?? null, discipline: m.discipline ?? null, account: s.defaultAccount,
+    cells, accent, accentDeep: deep(accent),
     tvUrl: tvUrl(), feedSymbol: s.feedSymbol, feedOffset: +s.feedOffset || 0, chartTf: s.chartTf, autoRefresh: +s.autoRefresh || 0,
   }));
 }
 store.onChange(publishWidget);
 
 // ---------- Démarrage ----------
+applyAccent(store.settings.accent);
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
 refreshHeader();
 publishWidget();

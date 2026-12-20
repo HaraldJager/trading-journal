@@ -222,3 +222,9 @@ td.good { color: var(--good-text); } td.bad { color: var(--bad-text); }
 .steps a { color: var(--accent); }
 .steps .redir { display: block; margin: 6px 0; padding: 8px 10px; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-sm); color: var(--text); font-size: 12px; word-break: break-all; }
 .auto-note { border-left: 2px solid var(--accent); padding-left: 10px; }
+
+/* Choix de la couleur secondaire */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 12px; }
+.sw { aspect-ratio: 1; width: 100%; border-radius: 50%; border: 0; padding: 0; cursor: pointer; transition: transform .15s var(--ease); }
+.sw:active { transform: scale(.92); }
+.sw.on { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--text); }
