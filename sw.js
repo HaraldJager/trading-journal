@@ -1,5 +1,5 @@
 // Service worker : l'appli fonctionne hors ligne. Les news sont toujours rechargées en priorité depuis le réseau.
-const VERSION = 'tj-v1.9.0';
+const VERSION = 'tj-v1.9.2';
 const SHELL = [
   './', 'index.html', 'go.html', 'styles.css', 'manifest.webmanifest',
   'js/app.js', 'js/ui.js', 'js/store.js', 'js/metrics.js', 'js/charts.js', 'js/theme.js', 'js/market.js',

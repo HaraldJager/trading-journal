@@ -27,6 +27,7 @@ export const DEFAULT_SETTINGS = {
   refreshOnUnlock: true,    // actualiser le widget Marché au déverrouillage du téléphone
   accent: '#f0a23a',        // couleur secondaire de l'appli et des widgets
   widgetCells: ['weekPnl', 'weekWinRate', 'weekWins'], // les 3 cases du bas du widget Résultats
+  weekGoal: 0,              // objectif de P&L de la semaine (0 = non fixé)
 };
 
 function load() {

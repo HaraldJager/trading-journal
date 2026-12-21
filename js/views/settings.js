@@ -39,6 +39,7 @@ export function renderSettings(view) {
     <h2>Widget Résultats <small>appli Android</small></h2>
     <div class="card form">
       ${[0, 1, 2].map((i) => `<label class="f full">Case ${i + 1} (en bas, ${['à gauche', 'au milieu', 'à droite'][i]})<select data-cell="${i}">${options(WIDGET_CELLS.map((c) => [c.id, esc(c.name)]), (s.widgetCells || [])[i])}</select></label>`).join('')}
+      <label class="f full">Objectif de la semaine (${esc(s.currency)}, pour les cases « Objectif » et « Restant »)<input name="weekGoal" type="number" inputmode="decimal" min="0" step="any" value="${+s.weekGoal || ''}" placeholder="ex : 100"></label>
       <div class="hint full">Le widget se met à jour chaque fois que l’appli enregistre des données.</div>
     </div>
 
@@ -120,6 +121,11 @@ function bindSettings(view) {
     store.setSettings({ widgetCells: cells });
     toast('Widget Résultats mis à jour');
   }));
+
+  field('weekGoal').addEventListener('change', (e) => {
+    store.setSettings({ weekGoal: Math.max(0, +e.target.value || 0) });
+    toast('Objectif enregistré');
+  });
 
   // Marché, broker, widget Marché
   on('[data-set="defaultAccount"]', (e) => { const b = e.target.closest('button'); if (b) { store.setSettings({ defaultAccount: b.dataset.v }); route(); } });

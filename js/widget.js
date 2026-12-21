@@ -11,6 +11,9 @@ export const WIDGET_CELLS = [
   { id: 'weekWinRate', name: 'Win rate de la dernière semaine', l: 'WR SEMAINE', get: (m) => [fmt.pct(m.lastWeek?.winRate ?? null)] },
   { id: 'wowPnl', name: 'Évolution vs semaine précédente', l: 'VS SEM. PRÉC.', get: (m) => [fmt.money(m.wowPnl ?? null, true), m.wowPnl] },
   { id: 'weekWins', name: 'Trades gagnants depuis lundi', l: 'GAGNANTS SEM.', get: (m, c) => [String(c.wins)] },
+  { id: 'weekPnlNow', name: 'P&L en cours depuis lundi', l: 'P&L EN COURS', get: (m, c) => [fmt.money(c.pnl, true), c.pnl] },
+  { id: 'weekGoal', name: 'Objectif de la semaine', l: 'OBJECTIF SEM.', get: () => [goal() ? fmt.money(goal()) : '—'] },
+  { id: 'goalLeft', name: 'Objectif restant (objectif − P&L depuis lundi)', l: 'RESTANT', get: (m, c) => goalLeft(c.pnl) },
   { id: 'weekTrades', name: 'Trades depuis lundi', l: 'TRADES SEM.', get: (m, c) => [String(c.trades)] },
   { id: 'weekRet', name: 'Rendement de la dernière semaine', l: 'REND. SEM.', get: (m) => [fmt.pct(m.lastWeek?.ret ?? null, true), m.lastWeek?.ret] },
   { id: 'winRate', name: 'Win rate global', l: 'WIN RATE', get: (m) => [fmt.pct(m.winRate ?? null)] },
@@ -21,13 +24,21 @@ export const WIDGET_CELLS = [
 ];
 export const DEFAULT_CELLS = ['weekPnl', 'weekWinRate', 'weekWins'];
 
+// Objectif de P&L de la semaine (0 = non fixé) et ce qu'il reste à faire depuis lundi
+const goal = () => Math.max(0, +store.settings.weekGoal || 0);
+function goalLeft(pnl) {
+  if (!goal()) return ['—'];
+  const left = goal() - pnl;
+  return left <= 0 ? ['Atteint', 1] : [fmt.money(left), pnl < 0 ? -1 : 0]; // rouge si la semaine est en perte
+}
+
 /** Semaine en cours (depuis lundi) : la semaine saisie si elle existe, sinon les trades récupérés automatiquement. */
 function currentWeek(m, acc) {
   const monday = weekOfMs(Date.now());
   const w = m.weeks.find((x) => x.date === monday);
-  if (w) return { wins: w.wins || 0, trades: w.trades || 0 };
+  if (w) return { wins: w.wins || 0, trades: w.trades || 0, pnl: w.pnl || 0 };
   const t = store.trades.filter((x) => (acc === 'all' || x.account === acc) && tradeWeek(x) === monday);
-  return { wins: t.filter((x) => x.net > 0).length, trades: t.length };
+  return { wins: t.filter((x) => x.net > 0).length, trades: t.length, pnl: t.reduce((s, x) => s + x.net, 0) };
 }
 
 export function publishWidget() {
