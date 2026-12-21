@@ -8,7 +8,7 @@ public class MarketJob extends JobService {
     @Override
     public boolean onStartJob(JobParameters params) {
         new Thread(() -> {
-            try { MarketWidget.fetch(getApplicationContext()); } catch (Exception ignored) { }
+            try { MarketData.fetch(getApplicationContext()); } catch (Exception e) { MarketData.setError(getApplicationContext()); }
             MarketWidget.renderAll(getApplicationContext());
             jobFinished(params, false);
         }).start();

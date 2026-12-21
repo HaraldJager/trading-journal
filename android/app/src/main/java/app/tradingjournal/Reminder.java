@@ -48,13 +48,11 @@ public class Reminder extends BroadcastReceiver {
             ch.setShowBadge(false);
             nm.createNotificationChannel(ch);
         }
-        Intent open = new Intent(ctx, MainActivity.class).putExtra("hash", "#saisie")
-                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-        PendingIntent pi = PendingIntent.getActivity(ctx, NOTIF_ID, open,
+        PendingIntent pi = PendingIntent.getActivity(ctx, NOTIF_ID, MainActivity.open(ctx, "#saisie"),
                 PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         Notification n = new Notification.Builder(ctx, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notif)
-                .setColor(WidgetProvider.accent(MarketWidget.settings(ctx)))
+                .setColor(Theme.accent(Store.journal(ctx)))
                 .setContentTitle("Bilan de la semaine")
                 .setContentText("Quelques réponses pour clore ta semaine.")
                 .setContentIntent(pi)

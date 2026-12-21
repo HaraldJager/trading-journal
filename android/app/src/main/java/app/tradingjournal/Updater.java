@@ -14,7 +14,6 @@ import android.widget.Toast;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
-import java.net.URL;
 
 /**
  * Mise à jour intégrée : télécharge le nouvel APK depuis GitHub et l'installe par-dessus
@@ -42,10 +41,7 @@ public class Updater extends BroadcastReceiver {
         toast(act, "Téléchargement de la mise à jour…");
         new Thread(() -> {
             try {
-                HttpURLConnection c = (HttpURLConnection) new URL(apkUrl).openConnection();
-                c.setInstanceFollowRedirects(true);
-                c.setConnectTimeout(15000);
-                c.setReadTimeout(30000);
+                HttpURLConnection c = Net.open(apkUrl, 15000, 30000);
                 if (c.getResponseCode() != 200) throw new Exception("HTTP " + c.getResponseCode());
 
                 PackageInstaller pi = act.getPackageManager().getPackageInstaller();

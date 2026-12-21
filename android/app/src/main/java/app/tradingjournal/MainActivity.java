@@ -2,8 +2,11 @@ package app.tradingjournal;
 
 import android.app.Activity;
 import android.content.ContentValues;
+import android.content.Context;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.Environment;
 import android.provider.MediaStore;
@@ -16,19 +19,23 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
 
-import java.io.ByteArrayOutputStream;
-import java.io.InputStream;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
-import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
-/** Appli Android : affiche la web-app Trading Journal et alimente le widget. */
+/** Appli Android : affiche la web-app Trading Journal (GitHub Pages) et lui donne accès au téléphone (pont TJBridge). */
 public class MainActivity extends Activity {
     static final String BASE = "https://haraldjager.github.io/trading-journal/";
+    private static final String NOTIF = "android.permission.POST_NOTIFICATIONS";
     private static final int FILE_REQUEST = 42;
     private WebView web;
     private ValueCallback<Uri[]> fileCallback;
+
+    /** Intention qui ouvre l'appli sur un onglet (#dashboard, #saisie…). */
+    static Intent open(Context ctx, String hash) {
+        return new Intent(ctx, MainActivity.class).putExtra("hash", hash)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+    }
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -49,12 +56,13 @@ public class MainActivity extends Activity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
                 if (!req.isForMainFrame()) return false;
-                String url = req.getUrl().toString();
-                if (url.startsWith(BASE)) return false;
-                String host = req.getUrl().getHost();
+                Uri uri = req.getUrl();
+                if (uri.toString().startsWith(BASE)) return false;
+                String host = uri.getHost();
                 // Connexion cTrader : reste dans l'appli pour revenir ensuite sur le journal avec le code
                 if ("id.ctrader.com".equals(host) || "accounts.google.com".equals(host)) return false;
-                openExternal(req.getUrl()); // TradingView, broker, articles : appli ou navigateur
+                if (host != null && host.endsWith("tradingview.com")) MarketWidget.refreshIfStale(getApplicationContext(), 30_000);
+                openExternal(uri); // TradingView, broker, articles : appli ou navigateur
                 return true;
             }
         });
@@ -77,9 +85,8 @@ public class MainActivity extends Activity {
         else web.loadUrl(BASE + hashOf(getIntent()));
 
         // Rappel du vendredi 20 h : autorisation des notifications (Android 13+), puis programmation
-        if (android.os.Build.VERSION.SDK_INT >= 33
-                && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED)
-            requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 77);
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(NOTIF) != PackageManager.PERMISSION_GRANTED)
+            requestPermissions(new String[]{NOTIF}, 77);
         Reminder.schedule(this);
     }
 
@@ -125,20 +132,22 @@ public class MainActivity extends Activity {
         }
     }
 
-    /** Pont appelé par la web-app (window.TJBridge). */
+    /** Pont appelé par la web-app (window.TJBridge, voir js/bridge.js). */
     class Bridge {
+        /** Résumé et réglages pour les widgets ; retélécharge le cours seulement si la source a changé. */
         @JavascriptInterface
         public void updateWidget(String json) {
-            String old = getSharedPreferences(WidgetProvider.PREFS, MODE_PRIVATE).getString("data", "");
-            getSharedPreferences(WidgetProvider.PREFS, MODE_PRIVATE).edit().putString("data", json).apply();
-            WidgetProvider.refresh(getApplicationContext());
-            if (!MarketWidget.marketKey(json).equals(MarketWidget.marketKey(old))) MarketWidget.onSettingsChanged(getApplicationContext());
-            else MarketWidget.renderAll(getApplicationContext());
+            Context app = getApplicationContext();
+            boolean marketChanged = !MarketData.key(json).equals(MarketData.key(Store.journalRaw(app)));
+            Store.saveJournal(app, json);
+            WidgetProvider.refresh(app);
+            if (marketChanged) MarketWidget.onSettingsChanged(app);
+            else MarketWidget.renderAll(app);
         }
 
         @JavascriptInterface
         public void clearWidget() {
-            getSharedPreferences(WidgetProvider.PREFS, MODE_PRIVATE).edit().clear().apply();
+            Store.clearJournal(getApplicationContext());
             WidgetProvider.refresh(getApplicationContext());
         }
 
@@ -165,19 +174,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public String ctraderToken(String query) {
             try {
-                HttpURLConnection c = (HttpURLConnection) new URL("https://openapi.ctrader.com/apps/token?" + query).openConnection();
+                HttpURLConnection c = Net.open("https://openapi.ctrader.com/apps/token?" + query, 15000, 20000);
                 c.setRequestProperty("Accept", "application/json");
-                c.setConnectTimeout(15000);
-                c.setReadTimeout(20000);
-                int code = c.getResponseCode();
-                InputStream in = code >= 400 ? c.getErrorStream() : c.getInputStream();
-                if (in == null) return "{\"errorCode\":\"HTTP " + code + "\"}";
-                ByteArrayOutputStream buf = new ByteArrayOutputStream();
-                byte[] b = new byte[8192];
-                int n;
-                while ((n = in.read(b)) > 0) buf.write(b, 0, n);
-                in.close();
-                return buf.toString("UTF-8");
+                String body = Net.body(c);
+                return body != null ? body : "{\"errorCode\":\"HTTP " + c.getResponseCode() + "\"}";
             } catch (Exception e) {
                 return "{\"errorCode\":\"NETWORK\",\"description\":\"Connexion à cTrader impossible\"}";
             }

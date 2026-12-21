@@ -23,7 +23,9 @@ function toast(msg) {
 
 // ---------- Liens TradingView / broker ----------
 const TF = [['1m', '1 min', '1'], ['5m', '5 min', '5'], ['15m', '15 min', '15'], ['30m', '30 min', '30'], ['1h', '1 h', '60'], ['1d', '1 jour', 'D'], ['1wk', '1 sem.', 'W']];
-export const tvUrl = () => `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(store.settings.symbol)}&interval=${(TF.find((t) => t[0] === store.settings.chartTf) || TF[1])[2]}`;
+const TV_INTERVALS = [['auto', 'Comme la courbe du widget'], ['1', '1 min'], ['5', '5 min'], ['15', '15 min'], ['30', '30 min'], ['60', '1 h'], ['240', '4 h'], ['D', '1 jour'], ['W', '1 semaine']];
+const tvInterval = (s) => (s.tvInterval && s.tvInterval !== 'auto' ? s.tvInterval : (TF.find((t) => t[0] === s.chartTf) || TF[1])[2]);
+export const tvUrl = () => `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(store.settings.symbol)}&interval=${tvInterval(store.settings)}`;
 const brokerUrl = () => store.settings.brokerUrl || tvUrl();
 function refreshHeader() {
   $('#tv-link').href = brokerUrl();
@@ -584,6 +586,14 @@ function renderSettings(view) {
         ${[['ES=F', 'S&P 500 futures (ES=F) · presque 24 h/24, jusqu’à 10 min de retard'], ['^GSPC', 'Indice S&P 500 (^GSPC) · séance US seulement'], ['NQ=F', 'Nasdaq 100 futures (NQ=F)'], ['YM=F', 'Dow Jones futures (YM=F)']].map(([v, l]) => `<option value="${v}" ${s.feedSymbol === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       <label class="f">Unité de temps<select name="chartTf">${TF.map(([v, l]) => `<option value="${v}" ${s.chartTf === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       <label class="f">Actualisation auto<select name="autoRefresh">${[[0, 'Désactivée'], [15, '15 min'], [30, '30 min'], [60, '1 h']].map(([v, l]) => `<option value="${v}" ${+s.autoRefresh === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="f">Échelle du temps<select name="chartTime">${[['tight', 'Serrée · plus de bougies'], ['normal', 'Normale'], ['wide', 'Aérée · moins de bougies']].map(([v, l]) => `<option value="${v}" ${s.chartTime === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="f">Échelle des prix<select name="chartValue">${[['zoom', 'Zoomée'], ['normal', 'Normale'], ['wide', 'Large'], ['auto', 'Ajustée à la hauteur']].map(([v, l]) => `<option value="${v}" ${s.chartValue === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="f full">TradingView s’ouvre en<select name="tvInterval">${TV_INTERVALS.map(([v, l]) => `<option value="${v}" ${s.tvInterval === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="check full"><input type="checkbox" name="chartGrid" ${s.chartGrid ? 'checked' : ''}> Grille légère derrière la courbe</label>
+      <label class="check full"><input type="checkbox" name="chartPrev" ${s.chartPrev ? 'checked' : ''}> Ligne de la clôture précédente</label>
+      <label class="check full"><input type="checkbox" name="chartFill" ${s.chartFill ? 'checked' : ''}> Dégradé sous la courbe</label>
+      <label class="check full"><input type="checkbox" name="refreshOnUnlock" ${s.refreshOnUnlock ? 'checked' : ''}> Actualiser au déverrouillage du téléphone</label>
+      <div class="hint full">La courbe garde toujours les mêmes proportions : un widget plus grand montre plus de bougies, et si le marché bouge trop pour la hauteur, les plus anciennes sont masquées plutôt que d’aplatir la courbe. « Ajustée à la hauteur » fait tenir toutes les bougies, quitte à l’aplatir.</div>
       <label class="f full">Écart avec ton broker (points)<input name="feedOffset" type="number" inputmode="decimal" step="any" value="${esc(s.feedOffset)}"></label>
       <div class="hint full">Cours affiché = source + écart. Compare une fois avec ${esc(s.symbolLabel)} sur TradingView et note la différence (ex. -70) pour que le prix colle à ton broker. Android limite l’actualisation automatique à 15 min minimum ; le bouton du widget actualise tout de suite.</div>
       <div class="btn-row"><button class="btn" id="save-mkt" type="button">Enregistrer</button></div>
@@ -607,7 +617,7 @@ function renderSettings(view) {
       ${window.TJBridge?.appVersion ? `<button class="btn ${UPD.available ? '' : 'secondary'}" id="upd-btn">${UPD.available ? `Mettre à jour (build ${UPD.build})` : 'Rechercher une mise à jour'}</button>
       <div class="hint">Appli Android · build ${window.TJBridge.appVersion()}${UPD.available === false ? ' · à jour' : ''}</div>` : ''}
       <button class="btn danger" id="uninstall">Désinstaller et effacer toutes les données</button>
-      <div class="hint">Version 1.7 · Données 100 % locales, aucun compte, aucun serveur.</div>
+      <div class="hint">Version 1.8 · Données 100 % locales, aucun compte, aucun serveur.</div>
     </div>`;
   view.innerHTML = html;
 
@@ -645,7 +655,11 @@ function renderSettings(view) {
   });
   $('#save-mkt', view).addEventListener('click', () => {
     const g = (n) => $(`[name="${n}"]`, view);
-    store.setSettings({ feedSymbol: g('feedSymbol').value, chartTf: g('chartTf').value, autoRefresh: +g('autoRefresh').value, feedOffset: +g('feedOffset').value || 0 });
+    store.setSettings({
+      feedSymbol: g('feedSymbol').value, chartTf: g('chartTf').value, autoRefresh: +g('autoRefresh').value, feedOffset: +g('feedOffset').value || 0,
+      chartTime: g('chartTime').value, chartValue: g('chartValue').value, tvInterval: g('tvInterval').value,
+      chartGrid: g('chartGrid').checked, chartPrev: g('chartPrev').checked, chartFill: g('chartFill').checked, refreshOnUnlock: g('refreshOnUnlock').checked,
+    });
     refreshHeader();
     toast('Widget Marché mis à jour');
   });
@@ -826,6 +840,8 @@ function publishWidget() {
     capital: m.capitalNow ?? null, lastPnl: m.lastWeek?.pnl ?? null, lastDate: m.lastWeek?.date ?? null, weekWinRate: m.lastWeek?.winRate ?? null, wowPnl: m.wowPnl ?? null,
     totalPnl: m.totalPnl ?? null, winRate: m.winRate ?? null, discipline: m.discipline ?? null, account: s.defaultAccount,
     cells, accent, accentDeep: deep(accent),
+    chartTime: s.chartTime, chartValue: s.chartValue, chartGrid: !!s.chartGrid, chartPrev: !!s.chartPrev, chartFill: !!s.chartFill,
+    tvInterval: s.tvInterval || 'auto', refreshOnUnlock: !!s.refreshOnUnlock,
     tvUrl: tvUrl(), feedSymbol: s.feedSymbol, feedOffset: +s.feedOffset || 0, chartTf: s.chartTf, autoRefresh: +s.autoRefresh || 0,
   }));
 }

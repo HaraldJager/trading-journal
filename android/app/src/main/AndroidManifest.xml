@@ -7,6 +7,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
+        android:name=".App"
         android:label="Trading Journal"
         android:icon="@mipmap/ic_launcher"
         android:theme="@style/AppTheme"
@@ -24,6 +25,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Écran invisible : appui sur la courbe du widget Marché → actualisation + TradingView -->
+        <activity
+            android:name=".OpenTv"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay" />
 
         <receiver android:name=".WidgetProvider" android:exported="true" android:label="Trading Journal · Résultats">
             <intent-filter>

@@ -18,6 +18,13 @@ export const DEFAULT_SETTINGS = {
   feedOffset: 0,            // écart en points entre ce cours et celui du broker (ajouté au cours affiché)
   chartTf: '5m',            // unité de temps de la courbe
   autoRefresh: 15,          // minutes entre deux actualisations automatiques (0 = désactivée)
+  chartTime: 'normal',      // courbe du widget : écart entre bougies (tight | normal | wide)
+  chartValue: 'normal',     // courbe du widget : échelle des prix (zoom | normal | wide | auto)
+  chartGrid: true,          // grille légère derrière la courbe
+  chartPrev: true,          // ligne de la clôture précédente
+  chartFill: true,          // dégradé sous la courbe
+  tvInterval: 'auto',       // unité de temps à l'ouverture de TradingView (auto = celle de la courbe)
+  refreshOnUnlock: true,    // actualiser le widget Marché au déverrouillage du téléphone
   accent: '#f0a23a',        // couleur secondaire de l'appli et des widgets
   widgetCells: ['weekPnl', 'weekWinRate', 'weekWins'], // les 3 cases du bas du widget Résultats
 };
