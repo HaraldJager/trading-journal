@@ -1,4 +1,4 @@
-// Calculs : reprend les formules de l'Excel + indicateurs avancés
+// Calculs : formules de l'Excel, indicateurs avancés, filtres de période, catalogue des indicateurs et mise en forme
 import { store } from './store.js';
 
 const sum = (a) => a.reduce((s, v) => s + v, 0);
@@ -146,7 +146,7 @@ export function compute(weeksIn, threshold = store.settings.disciplineThreshold)
 
   // Détail par trade (trades récupérés automatiquement depuis cTrader) sur les mêmes semaines
   const keys = new Set(weeks.map((w) => w.date + '|' + w.account));
-  const tl = store.trades.filter((t) => keys.has(weekOfMs(t.close) + '|' + t.account)).sort((a, b) => a.close - b.close);
+  const tl = store.trades.filter((t) => keys.has(tradeWeek(t) + '|' + t.account)).sort((a, b) => a.close - b.close);
   m.tradeList = tl;
   if (tl.length) tradeStats(m, tl);
   return m;
@@ -158,6 +158,27 @@ export function weekOfMs(ms) {
   const t = new Date(d + 'T00:00:00Z');
   t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7));
   return t.toISOString().slice(0, 10);
+}
+// Semaine d'un trade, mémorisée : compute() est appelé souvent (par mois, par période…)
+const weekCache = new Map();
+export const tradeWeek = (t) => { let w = weekCache.get(t.close); if (!w) weekCache.set(t.close, (w = weekOfMs(t.close))); return w; };
+
+// ---------- Filtres ----------
+export const byAccount = (weeks, acc) => (acc === 'all' ? weeks : weeks.filter((w) => w.account === acc));
+/** Semaines d'une période : all, 4w, 12w, 26w, 52w, prev4w, prev12w, year, custom, y:2026, q:2026-T1, m:2026-03, acc:demo. */
+export function byPeriod(weeks, key, custom) {
+  if (!key || key === 'all') return weeks;
+  const n = { '4w': 4, '12w': 12, '26w': 26, '52w': 52 }[key];
+  if (n) return weeks.slice(-n);
+  const p = { 'prev4w': [8, 4], 'prev12w': [24, 12] }[key];
+  if (p) return weeks.slice(-p[0], -p[1] || undefined).slice(0, p[0] - p[1]);
+  if (key === 'year') return weeks.filter((w) => w.date.startsWith(String(new Date().getFullYear())));
+  if (key === 'custom') return weeks.filter((w) => (!custom?.from || w.date >= custom.from) && (!custom?.to || w.date <= custom.to));
+  const [type, val] = key.split(':');
+  if (type === 'y' || type === 'm') return weeks.filter((w) => w.date.startsWith(val));
+  if (type === 'q') { const [y, q] = val.split('-T'); return weeks.filter((w) => w.date.startsWith(y) && Math.ceil(+w.date.slice(5, 7) / 3) === +q); }
+  if (type === 'acc') return weeks.filter((w) => w.account === val);
+  return weeks;
 }
 
 export const DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];

@@ -41,14 +41,18 @@ function load() {
 
 const state = load();
 const listeners = new Set();
+let sorted = null; // semaines triées par date, recalculées seulement après une modification
+const newId = () => 'w' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
 function persist() {
+  sorted = null;
   localStorage.setItem(KEY, JSON.stringify(state));
   listeners.forEach((fn) => fn(state));
 }
 
 export const store = {
-  get weeks() { return [...state.weeks].sort((a, b) => a.date.localeCompare(b.date)); },
+  /** Semaines triées par date (copie : la modifier ne change pas les données). */
+  get weeks() { return [...(sorted ||= [...state.weeks].sort((a, b) => a.date.localeCompare(b.date)))]; },
   get settings() { return state.settings; },
   get trades() { return state.trades; },
 
@@ -72,22 +76,17 @@ export const store = {
       if (i >= 0 && state.weeks[i].source !== 'ctrader') { skipped++; continue; }
       if (i >= 0) { state.weeks[i] = { ...state.weeks[i], ...r }; updated++; }
       else {
-        state.weeks.push({ id: 'w' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), account, source: 'ctrader', planOk: null, mood: null, note: '', ...r });
+        state.weeks.push({ id: newId(), account, source: 'ctrader', planOk: null, mood: null, note: '', ...r });
         created++;
       }
     }
     persist();
     return { created, updated, skipped };
   },
-  deleteSynced() {
-    state.trades = [];
-    state.weeks = state.weeks.filter((w) => w.source !== 'ctrader');
-    persist();
-  },
   onChange(fn) { listeners.add(fn); },
 
   upsertWeek(week, { propagate = false } = {}) {
-    if (!week.id) week.id = 'w' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    if (!week.id) week.id = newId();
     const i = state.weeks.findIndex((w) => w.id === week.id);
     if (i >= 0) state.weeks[i] = week; else state.weeks.push(week);
     if (propagate) propagateCapital(week.id);
@@ -98,16 +97,12 @@ export const store = {
     state.weeks = state.weeks.filter((w) => w.id !== id);
     persist();
   },
-  replaceAll(weeks) {
-    state.weeks = weeks;
-    persist();
-  },
   mergeWeeks(weeks) {
     // Fusion par date : une semaine importée remplace celle de la même date
     for (const w of weeks) {
       const i = state.weeks.findIndex((x) => x.date === w.date);
       if (i >= 0) state.weeks[i] = { ...w, id: state.weeks[i].id };
-      else state.weeks.push({ ...w, id: w.id || 'w' + Math.random().toString(36).slice(2, 10) });
+      else state.weeks.push({ ...w, id: w.id || newId() });
     }
     persist();
   },

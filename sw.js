@@ -1,8 +1,10 @@
 // Service worker : l'appli fonctionne hors ligne. Les news sont toujours rechargées en priorité depuis le réseau.
-const VERSION = 'tj-v1.8.0';
+const VERSION = 'tj-v1.9.0';
 const SHELL = [
   './', 'index.html', 'go.html', 'styles.css', 'manifest.webmanifest',
-  'js/app.js', 'js/store.js', 'js/metrics.js', 'js/ctrader.js', 'js/theme.js', 'js/charts.js', 'js/sentiment.js', 'js/xlsx.js',
+  'js/app.js', 'js/ui.js', 'js/store.js', 'js/metrics.js', 'js/charts.js', 'js/theme.js', 'js/market.js',
+  'js/bridge.js', 'js/widget.js', 'js/sync.js', 'js/ctrader.js', 'js/sentiment.js', 'js/xlsx.js',
+  'js/views/dashboard.js', 'js/views/entry.js', 'js/views/history.js', 'js/views/analysis.js', 'js/views/news.js', 'js/views/settings.js',
   'icons/icon-192.png', 'icons/icon-512.png',
 ];
 
