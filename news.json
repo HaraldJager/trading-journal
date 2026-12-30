@@ -1,181 +1,131 @@
 {
- "generatedAt": "2026-12-30T17:50:46.386Z",
+ "generatedAt": "2026-12-30T23:50:35.513Z",
  "count": 80,
  "items": [
   {
-   "title": "US unemployment falls, but job gains remain concentrated",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTjh4cUxPV0xGMlR4NU9WWjI4NTRQRkpXWk5vRm5uOUt4bXNZT0NPdFlmZnJYSjNLSGRXNFl1dWdBclI5alhuLVBwcy11X21zazBvR19Bci1SdnJqNGo2dkxIUHViU05EelpqNW1wMzA?oc=5",
-   "date": "2026-12-30T17:37:44.000Z",
-   "source": "CEO Magazyn",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTjh4cUxPV0xGMlR4NU9WWjI4NTRQRkpXWk5vRm5uOUt4bXNZT0NPdFlmZnJYSjNLSGRXNFl1dWdBclI5alhuLVBwcy11X21zazBvR19Bci1SdnJqNGo2dkxIUHViU05EelpqNW1wMzA?oc=5\" target=\"_blank\">US unemployment falls, but job gains remain concentrated</a> <font color=\"#6",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Emploi",
-   "hits": [
-    "gains",
-    "falls"
-   ],
-   "strength": 0
-  },
-  {
-   "title": "Will a Weak Chicago PMI of 53.9 Sway the S&P 500 (NYSEARCA:SPY) Before the Fed Minutes?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0Zocmp0ZFlyeERkcjdLNHZ1UWJ3eDVPZ09hNE1KZVNETGZqaW12R0Q1dEN6ZHcwSjlRWkVkYXIxVWFoUFpkdGFHcDFnQlNHOGFEY2VOaXB0bGJ0UVJDTTI0Z0UzUzlfVE94V0I1c1ZNcVBIdnhzY0tQcE9uVUlZaWM3NEtxNERjUEFReUZFYXZIdzFtb2hJNUtqRlhUYkl5cTd0SGhGUzJJLVdwX3lyV0x1UE02U2thUUJTSElDejg?oc=5",
-   "date": "2026-12-30T17:31:16.000Z",
-   "source": "Kalkine",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0Zocmp0ZFlyeERkcjdLNHZ1UWJ3eDVPZ09hNE1KZVNETGZqaW12R0Q1dEN6ZHcwSjlRWkVkYXIxVWFoUFpkdGFHcDFnQlNHOGFEY2VOaXB0bGJ0UVJDTTI0Z0UzUzlfVE94V0I1c1ZNcVBIdnhzY0tQcE9uVUlZaWM3NEtxNERjUEFReUZFYXZIdzFtb2hJNUtqRlhUYkl5cTd0SGhGUzJJLVdwX3lyV0x1UE02U2thUU",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2hUd1hPUnNTaEpLaXlsdlM1NTY1V2JfNExULW4wckt0ZTF6R09meFZtVWtQMU1LeGJRRndUSlVMOTRQZTZaZ3hTV2E1XzJfRGtyaGRxZEp2MlZabHVJNWZuOUxRSU9FVUNvNVhocDhBTm5hZHpqVnl6NmozeXlCV2VzUXJrcGtZTTJ3SHFObUNOTlNBQUU2N1dYdWxWLVRuMnFQc2V0Vm1RT2Fac3FDLUpfMFY4Uy1XeXhUQk8wYVlLUk1RandsODRIdUVlSUVy?oc=5",
-   "date": "2026-12-30T17:30:01.000Z",
+   "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXBRcVdjUzhlLVFWeUxLbHFiQWs3bUhIeDdWVkx4ejFuaEo0WnpwenFGSWNRcXcycG9zRDdKUHBsVlNQdHlTRkFGQXJwd1dMenNPWTFIeXBxVVZraWlnNjhhY1ZSYkdybUI4WHZ4dExYYUVQRUJQdTZDUmVTMmplUzhXZTRDdWRTaHpkZ1dna3djRjhWXzdqVjl3VTUwYlpPU1g2QVlDSHZ4cHRsZ2UweUZod0FKd1ZEa1owTC1n?oc=5",
+   "date": "2026-12-30T23:45:01.000Z",
    "source": "The Motley Fool",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2hUd1hPUnNTaEpLaXlsdlM1NTY1V2JfNExULW4wckt0ZTF6R09meFZtVWtQMU1LeGJRRndUSlVMOTRQZTZaZ3hTV2E1XzJfRGtyaGRxZEp2MlZabHVJNWZuOUxRSU9FVUNvNVhocDhBTm5hZHpqVnl6NmozeXlCV2VzUXJrcGtZTTJ3SHFObUNOTlNBQUU2N1dYdWxWLVRuMnFQc2V0Vm1RT2Fac3FDLUpfMFY4Uy1XeX",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street vacille alors que le rebond de l’intelligence artificielle (IA) s’essouffle avant la publication du compte rendu de la Réserve fédérale (Fed)",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR3BwWlJqX1YyOEcxR3U5SHNwNWM5MHYxck9Ya0ZCb1ZoLS1ZemJCWjl2MkxpM2RaUzlmZjhRWjFrOXZCc1FfbjZXakF6WFJ2UWNRRG9qb2MzOXYwLTYyVHlnU1N0SkQ0UF96SVZlekMydDcza3duUkJHY0Fvb2tSZG1taS02R3puTnNJX3RVZ2ZfT2xIWUtJRVVqM0toMTJubUppSnpudEd1SVdmUFdZWGlsRHRHVDIxVTZiRXpfc25FQk1kbTQ4RjQ4TDBHNHE0MUxQdk9LQ1VVNEZBa25OQ0k1aGlhYkVPWmVWLQ?oc=5",
-   "date": "2026-12-30T17:23:30.000Z",
-   "source": "Zonebourse Suisse",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR3BwWlJqX1YyOEcxR3U5SHNwNWM5MHYxck9Ya0ZCb1ZoLS1ZemJCWjl2MkxpM2RaUzlmZjhRWjFrOXZCc1FfbjZXakF6WFJ2UWNRRG9qb2MzOXYwLTYyVHlnU1N0SkQ0UF96SVZlekMydDcza3duUkJHY0Fvb2tSZG1taS02R3puTnNJX3RVZ2ZfT2xIWUtJRVVqM0toMTJubUppSnpudEd1SVdmUFdZWGlsRHRHVDIxVT",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXBRcVdjUzhlLVFWeUxLbHFiQWs3bUhIeDdWVkx4ejFuaEo0WnpwenFGSWNRcXcycG9zRDdKUHBsVlNQdHlTRkFGQXJwd1dMenNPWTFIeXBxVVZraWlnNjhhY1ZSYkdybUI4WHZ4dExYYUVQRUJQdTZDUmVTMmplUzhXZTRDdWRTaHpkZ1dna3djRjhWXzdqVjl3VTUwYlpPU1g2QVlDSHZ4cHRsZ2UweUZod0FKd1ZEa1",
    "score": 1,
    "sentiment": "bull",
    "category": "Fed / taux",
    "hits": [
-    "rebond"
+    "rose"
    ],
    "strength": 0.2
   },
   {
-   "title": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLThqbGl6cHBwVmtobHQ2bm1UQzdDWDRiT3hvODBqRnZpSzdHSWwtMWExR1JYVlJmcFotbjJtZTdCZGhBcmxtR2hPVENxM1h4aGRuVkRIV2kzQTJqUFl2b1ZvZHl2cU04VmVXaVh6QzUzMUt3ZW9rSWh6MFI4S1hMOUJVWTRRd0NjbHNHMnhKc2NfTlBzZU9tVUFqbTlDMlFmbk95WkprVjRoSng3S0tySVhISi1YSzBjelpHYVFWRWRZcnRyT2lWQXJLd2hpTVlaTTJqVjRQdXNQYmFpcXpDalBVQnFEZFJzZGhIazFSbEt3QUwtLXB0SVl3?oc=5",
-   "date": "2026-12-30T17:22:32.000Z",
-   "source": "Idaho State Journal",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLThqbGl6cHBwVmtobHQ2bm1UQzdDWDRiT3hvODBqRnZpSzdHSWwtMWExR1JYVlJmcFotbjJtZTdCZGhBcmxtR2hPVENxM1h4aGRuVkRIV2kzQTJqUFl2b1ZvZHl2cU04VmVXaVh6QzUzMUt3ZW9rSWh6MFI4S1hMOUJVWTRRd0NjbHNHMnhKc2NfTlBzZU9tVUFqbTlDMlFmbk95WkprVjRoSng3S0tySVhISi1YSzBjel",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Tech",
-   "hits": [
-    "slide"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "What Did SentinelOne Tell You Before Its Stock Ran?",
-   "link": "https://www.trefis.com/stock/s/articles/640248/what-did-sentinelone-tell-you-before-its-stock-ran/2026-12-30?.tsrc=rss",
-   "date": "2026-12-30T17:22:25.000Z",
+   "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+   "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
+   "date": "2026-12-30T23:20:02.000Z",
    "source": "finance.yahoo.com",
    "lang": "en",
-   "summary": "If you missed SentinelOne, you missed a total return of about 144% between December 26, 2025 and December 29, 2026, while the S&P 500 returned about 8%. Over that year the security software company kept growing sales at much the same pace, and its losses shrank fast. The first evidence of that turn ",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Marché",
+   "summary": "Microsoft still has a strong outlook despite a weak 2026.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5",
+   "date": "2026-12-30T23:15:00.000Z",
+   "source": "RealMoney Pro",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVU",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
    "hits": [
-    "losses"
+    "climb",
+    "slides"
    ],
-   "strength": 0.2
+   "strength": 0
   },
   {
-   "title": "Wall Street vacille alors que la reprise liée à l'IA s'essouffle avant la publication du compte-rendu de la Fe",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNHdFWmJjTGJjekdSTGdXbHRkb0xwYV9vVkVrOUlTa3NCbklhU2lYalp5Q1hNVkxNWEd4VDRHcXZKMkl0MWJ0OFN4OHVQYUhnSGRMTS1iX3ZEQ2RyMzlXRUw4VWFpVEhoeno2Z2hONTRNOGtNOFlQN1lTN1JJdkFCVjZHR05zLUp1SXNnQVJyREhXODkxdjFyNGpLWGNUZE04ME1VSDAzbXFJU2JqUlhtdFdLZk15XzNsNC1NaWRvTFV4bGd1bURseTBSTDRvc19xMkZqUlcyaVNUWFN3d3Y3LWIxYlpFUlNGaVduRkcxazhOTDhET1hCcDl3am5LcWV4MzNpNGFDbHJka3FxLU92UTg5elpaaDFS0gGeAkFVX3lxTE5UbHN5b2VMd0RwTWZ2Tkt5ZnNsRm0xUm1FWWdMMFFwakg1OVNQeFlKRjRNekNMM2xmZVhCeTVlbXpUR25NLWd3aTRqczl0MkR5R2labzMza0gtSXpqRG5rS2VEblpvWDA4RUlwSzVZR1RSV2tkUUl5T0dVSjh6UWl0VmY5VmFBU1QzX0NiLW5JSGtPYk0tQWpEa1NrMmVVUTNNbTVweEs4V1lrUU14clducHJQcGlUTGt4TlZTX1RUUEpId09NWFFzaGprcHhMeUN3MUlIblFhMXpLUlVTWEd0eXY3ak9LQ1FLOXpxTFJlbEJCOFNNQlBHdjVBNG5scUhCbUVPS3BVZFZJM19GYXh5ZUdDX2xCa29KM1lNSVE?oc=5",
-   "date": "2026-12-30T17:22:07.000Z",
-   "source": "Boursorama",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQNHdFWmJjTGJjekdSTGdXbHRkb0xwYV9vVkVrOUlTa3NCbklhU2lYalp5Q1hNVkxNWEd4VDRHcXZKMkl0MWJ0OFN4OHVQYUhnSGRMTS1iX3ZEQ2RyMzlXRUw4VWFpVEhoeno2Z2hONTRNOGtNOFlQN1lTN1JJdkFCVjZHR05zLUp1SXNnQVJyREhXODkxdjFyNGpLWGNUZE04ME1VSDAzbXFJU2JqUlhtdFdLZk15XzNsNC",
+   "title": "S. Korean inflation up from 2.8% to 2.9% in December",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0I0UHl0NTJ3TmFhUmpOdU9oNTk4Y3pmcW9FWjU0TDI4dFEtNFFvdmIwdG52TERHbFZCeDMtWWRnRzRQbVp1cHBmbTExQmFPSk9BMk11ekNPR0lfZlFsMHByTlUyT21COG1nQW5sdTd4YjNURG5wQVdpb1lRcTVsTHJjNnF1NDFJYnNyVXo2WWFYRHJ6RmVWTE9mRQ?oc=5",
+   "date": "2026-12-30T23:02:00.000Z",
+   "source": "Breakingthenews.net",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0I0UHl0NTJ3TmFhUmpOdU9oNTk4Y3pmcW9FWjU0TDI4dFEtNFFvdmIwdG52TERHbFZCeDMtWWRnRzRQbVp1cHBmbTExQmFPSk9BMk11ekNPR0lfZlFsMHByTlUyT21COG1nQW5sdTd4YjNURG5wQVdpb1lRcTVsTHJjNnF1NDFJYnNyVXo2WWFYRHJ6RmVWTE9mRQ?oc=5\" target=\"_blank\">S. Korean inflati",
    "score": 0,
    "sentiment": "neutral",
-   "category": "Tech",
+   "category": "Inflation",
    "hits": [],
    "strength": 0
   },
   {
-   "title": "Charles River Laboratories International (CRL), What Is Driving The Attention Now?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/charles-river-laboratories-international-crl-170918917.html?.tsrc=rss",
-   "date": "2026-12-30T17:09:18.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Charles River Laboratories International (CRL) has been back in focus after a strong run that saw the stock outperform both its industry group and the S&P 500 over the past year. Momentum has been building through 2026, with Charles River Laboratories International posting a 7.2% 30 day share price ",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Marché",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "MS: Morgan Stanley sets 6-year S&P 500 linked notes with 74.53% cap",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1I3d1pLOEJ6N2Z2NWFjU0xIWlhqQk10TkxnanRYZmhpb0h6MTlqdmJOUUstbUJROGdXdkhDVDhES29rVm5DUWxiSU9UUkxOVVdKX09uVXBtZE9Yc3Y5MkU0MHpyc0xWdlNDVG9KX2VjZWhMU2FhRnZuTWNDN1o0NA?oc=5",
-   "date": "2026-12-30T17:05:13.000Z",
-   "source": "Quantisnow",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1I3d1pLOEJ6N2Z2NWFjU0xIWlhqQk10TkxnanRYZmhpb0h6MTlqdmJOUUstbUJROGdXdkhDVDhES29rVm5DUWxiSU9UUkxOVVdKX09uVXBtZE9Yc3Y5MkU0MHpyc0xWdlNDVG9KX2VjZWhMU2FhRnZuTWNDN1o0NA?oc=5\" target=\"_blank\">MS: Morgan Stanley sets 6-year S&P 500 linked notes w",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Markets in 2026: Bombs, bonds and bots",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-   "date": "2026-12-30T17:03:44.000Z",
-   "source": "Reuters",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5\" target=\"_blank\">Markets in 2026: Bombs, bonds and bots</a> <font color=\"#6f6f",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "S&P 500 Analyst Moves: PFE",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WbThPXzRMWkV5NjJlMVRrUFhJemdzQjBKRnd4bF9DU1ZsM1Z2WEtteTVZTGF6RHFNdlFZQzNXLS0yb0dHaW9lQ3pEWERMNm1kdjJWWTBYbjBmc2IxSVRBWlNaRkNjZjQ?oc=5",
-   "date": "2026-12-30T17:03:00.000Z",
-   "source": "Nasdaq",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WbThPXzRMWkV5NjJlMVRrUFhJemdzQjBKRnd4bF9DU1ZsM1Z2WEtteTVZTGF6RHFNdlFZQzNXLS0yb0dHaW9lQ3pEWERMNm1kdjJWWTBYbjBmc2IxSVRBWlNaRkNjZjQ?oc=5\" target=\"_blank\">S&P 500 Analyst Moves: PFE</a> <font color=\"#6f6f6f\">Nasdaq</font>",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "The S&P 500 and Dow just logged ’death crosses.’ Can Santa still deliver a rally?",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU25Ta2QxcmJ6cjJVdFFLSFBaSy1LUDczR19HdWFUWllpQ1MtdTd2ZElHemhxWWlHakpjcTR4dk9YSWxvRVVfQnZvTG1uR3laU2tRcWhsRW5sVkpzYXNROFo4OTlBTnU5dXVDWlVORVdDa3R2YlFyU3dTU1dhSkg1RVpLbTlXMHZkWEs3WnVOaWplV2JrTkFZQTJUTnE1RTYzRlU5QVRpaGJ3UWpkb29ia25kLTV1NVVJMnNUTE5LZmtXNFR1SGEtRTJBT003QQ?oc=5",
-   "date": "2026-12-30T17:02:21.000Z",
-   "source": "Investing.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOU25Ta2QxcmJ6cjJVdFFLSFBaSy1LUDczR19HdWFUWllpQ1MtdTd2ZElHemhxWWlHakpjcTR4dk9YSWxvRVVfQnZvTG1uR3laU2tRcWhsRW5sVkpzYXNROFo4OTlBTnU5dXVDWlVORVdDa3R2YlFyU3dTU1dhSkg1RVpLbTlXMHZkWEs3WnVOaWplV2JrTkFZQTJUTnE1RTYzRlU5QVRpaGJ3UWpkb29ia25kLTV1NVVJMn",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "rally"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Point marchés-L'Europe finit en légère hausse, Wall Street attend la Fed",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHJzRlAtdFFna3I2Qkc5Qkd3alNZNWNIb1p5S05JNDZUTFZySWxhUmRRY0ZUUm1oMjN5WWc4YlhfSjdhdjgtVk5sVVdaNzlVVDRKSU9xRGxHdUxfUUNsTTFTOGNVQUxLZmo4MDVfMDFzNkhoZ01FUlJybVRfdXVtdkJ6UVpYbzU2U2kwVDJYY3QxeGRUdXVrM1JuaW5LOGZyQXM5aThLakRwWDR6VTNmTkE5SUMwZnJhSmN5V1BlV1Y5SFlKem9MV1o4UQ?oc=5",
-   "date": "2026-12-30T17:01:16.000Z",
+   "title": "Les actions recommandées par les analystes n'ont guère brillé à Wall Street en 2026 - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdmQyaEhLY1hKTHFxR3JWMWZWMGMwX3VYaUIwdlJ5WmhFeW5yNktBdVVFdmtoRHhJYVFpU3N4RjdlcmpZNzVSYUVOcEtNTS0tTkRXZE41ZVpkLUg4akNfNnhQbjlMam8wZXJwdEptUDBNazJVZ28xenhuQ3dOLW5oU3VpSzcyYWs4WERkQ05IdmJFdUFNME1Gd1lacVZKMlFOT1ZlbEhmT2Qzb0ZmNU9WUXc5QUY5c3hMZVVySGhZbnhHZlFBa2JSeFhfbDNzVWphbnluMDdLazRNcXlrUHY0YQ?oc=5",
+   "date": "2026-12-30T23:01:17.000Z",
    "source": "Zonebourse Suisse",
    "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHJzRlAtdFFna3I2Qkc5Qkd3alNZNWNIb1p5S05JNDZUTFZySWxhUmRRY0ZUUm1oMjN5WWc4YlhfSjdhdjgtVk5sVVdaNzlVVDRKSU9xRGxHdUxfUUNsTTFTOGNVQUxLZmo4MDVfMDFzNkhoZ01FUlJybVRfdXVtdkJ6UVpYbzU2U2kwVDJYY3QxeGRUdXVrM1JuaW5LOGZyQXM5aThLakRwWDR6VTNmTkE5SUMwZnJhSm",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdmQyaEhLY1hKTHFxR3JWMWZWMGMwX3VYaUIwdlJ5WmhFeW5yNktBdVVFdmtoRHhJYVFpU3N4RjdlcmpZNzVSYUVOcEtNTS0tTkRXZE41ZVpkLUg4akNfNnhQbjlMam8wZXJwdEptUDBNazJVZ28xenhuQ3dOLW5oU3VpSzcyYWs4WERkQ05IdmJFdUFNME1Gd1lacVZKMlFOT1ZlbEhmT2Qzb0ZmNU9WUXc5QUY5c3hMZV",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-opendoor-slides-as-rate-concerns-cloud-housing-outlook/?.tsrc=rss",
+   "date": "2026-12-30T22:59:35.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "On Dec. 30, 2026, Opendoor shares fell amid heavier-than-usual trading as investors weighed its upcoming earnings update.",
+   "score": -2,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "slides",
+    "concerns"
+   ],
+   "strength": 0.4
+  },
+  {
+   "title": "A Broad Selloff Wipes Out the S&P 500’s December Gain With One Day to Go",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVXVWdJZ3haQnRtR0o0WjREY0ZmbjcyczljLXpjZzlBTGJYcFludkxiV2c1Q3hEYmJIYm5BbzJKOEplSVVzNExRaktaaktTbUk5bzI3X0dLQUdQOFMwM3IzVFNGVHdtWmd5YjRlcnhHbkVHeWFpcnFPWW1oMWhNTVRfT3Ztb25ZVXBtQjFNbVl3cjFLbjZYU1ZXbnhhbHdJb2FaUzJuc1BEeG1WUHdQTkFpdlg?oc=5",
+   "date": "2026-12-30T22:56:00.000Z",
+   "source": "RealMoney Pro",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVXVWdJZ3haQnRtR0o0WjREY0ZmbjcyczljLXpjZzlBTGJYcFludkxiV2c1Q3hEYmJIYm5BbzJKOEplSVVzNExRaktaaktTbUk5bzI3X0dLQUdQOFMwM3IzVFNGVHdtWmd5YjRlcnhHbkVHeWFpcnFPWW1oMWhNTVRfT3Ztb25ZVXBtQjFNbVl3cjFLbjZYU1ZXbnhhbHdJb2FaUzJuc1BEeG1WUHdQTkFpdlg?oc=5\" ",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [
+    "gain",
+    "selloff"
+   ],
+   "strength": 0
+  },
+  {
+   "title": "Federal Reserve meeting minutes point to more rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
+   "date": "2026-12-30T22:53:00.000Z",
+   "source": "The Hill",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eX",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5",
+   "date": "2026-12-30T22:49:25.000Z",
+   "source": "FXEmpire",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5\" t",
    "score": 0,
    "sentiment": "neutral",
    "category": "Fed / taux",
@@ -183,255 +133,231 @@
    "strength": 0
   },
   {
-   "title": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal",
-   "link": "https://beincrypto.com/trump-ukraine-peace-oil-airline-stocks-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "date": "2026-12-30T17:01:08.000Z",
+   "title": "What Did Rubrik Show Before Its Stock Took Off?",
+   "link": "https://www.trefis.com/stock/rbrk/articles/640228/what-did-rubrik-show-before-its-stock-took-off/2026-12-30?.tsrc=rss",
+   "date": "2026-12-30T22:46:50.000Z",
    "source": "finance.yahoo.com",
    "lang": "en",
-   "summary": "Oil falls nearly 9%, airline stocks rally and Bitcoin crosses $49,000 as Trump hints at an end to the Ukraine war. What should investors expect next?",
+   "summary": "Rubrik stock returned about 90% between December 26, 2025 and December 29, 2026, nearly doubling an owner's money while the S&P 500 returned about 8%. Over that year the company, which sells software that keeps backup data out of attackers' reach and restores it after a cyberattack, kept growing fas",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
+   "date": "2026-12-30T22:45:02.000Z",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "What Moved SentinelOne Stock On Tuesday?",
+   "link": "https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30?.tsrc=rss",
+   "date": "2026-12-30T22:37:14.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "SentinelOne stock climbed 5% to close at a 52-week high of $36.58 on Tuesday, December 29, far outpacing the S&P 500’s 0.3% dip and a modest 0.6% median gain across software peers. With no company-specific earnings or SEC filings driving the move, the rally followed Google’s disclosure that a hacker",
+   "score": 1,
+   "sentiment": "bull",
+   "category": "Résultats",
+   "hits": [
+    "climbed"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3NKV1hFbTJQYUluVEpPTWkwbVZfMzBoYjFqT1ZJUnQ5STVFWlJxZ0U0cVJRSGtZc2lILTk0Y0JReTlpRUg0NHVIMzdka3RLX0psVWlwQzR3MGprX0h5UzZTZmxJc2tXS3RVN1dfZ3hqWWtQWVdKNERwV2EzT1Z4ZUtQTk04WWZBYVEtYVhfXzRZR0NLTWVFeDZTNVowUXNKUm42OURJeHJQd25BbHJOTktIWUEwbmw1SmRmU2dYaEh3aV8zb2tQc2N4WQ?oc=5",
+   "date": "2026-12-30T22:37:02.000Z",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3NKV1hFbTJQYUluVEpPTWkwbVZfMzBoYjFqT1ZJUnQ5STVFWlJxZ0U0cVJRSGtZc2lILTk0Y0JReTlpRUg0NHVIMzdka3RLX0psVWlwQzR3MGprX0h5UzZTZmxJc2tXS3RVN1dfZ3hqWWtQWVdKNERwV2EzT1Z4ZUtQTk04WWZBYVEtYVhfXzRZR0NLTWVFeDZTNVowUXNKUm42OURJeHJQd25BbHJOTktIWUEwbmw1Sm",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
+   "date": "2026-12-30T22:35:28.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "On Dec. 30, 2026, renewed fears of rate hikes pushed major indexes lower on thin holiday trading.",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes",
+    "gain",
+    "slide",
+    "fears"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Les bourses en direct | Wall Street clôture en rouge loin du rallye de Noël européen, la Fed s’inquiète de l’inflation",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObWZfb3RpQjVSVHRtMUZWZXdkX05HdTFfQzBOOXdlbEdrTzZQbU5NWjhUc0pQZ0lfa3Jndms3a0tnRDR6cmNtQVk3ZGZIM0hTYXpiNk9qcDRiWDk2bDh1ZGlDeVZuSGxDYkVtUi1MR2xFaC1ac0dyRkUzTjdGZFpZN1RCVHBJaklRdG1wTmEzRE4zc0ViX216Q1FmWDZLS3d6ZGtmLWJ4OWF3T2Y1Q1NLT3htSU5lVTFxcEpCOXhXSmJqMk5NeW81YVN6SmcxSS1QRTBZdDljaWJONEV0NW9QaUlxOVk0R1RSX01QUmVtNE0wS1FobkpTZ2lQc1dINENMOHc?oc=5",
+   "date": "2026-12-30T22:33:47.000Z",
+   "source": "L'Echo",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxObWZfb3RpQjVSVHRtMUZWZXdkX05HdTFfQzBOOXdlbEdrTzZQbU5NWjhUc0pQZ0lfa3Jndms3a0tnRDR6cmNtQVk3ZGZIM0hTYXpiNk9qcDRiWDk2bDh1ZGlDeVZuSGxDYkVtUi1MR2xFaC1ac0dyRkUzTjdGZFpZN1RCVHBJaklRdG1wTmEzRE4zc0ViX216Q1FmWDZLS3d6ZGtmLWJ4OWF3T2Y1Q1NLT3htSU5lVTFxcE",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Micron stock has a 2027 pricing problem",
+   "link": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss",
+   "date": "2026-12-30T22:33:00.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "One cooling trend tests its massive profit boom.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Résultats",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Fed minutes show almost all officials backed December rate hike, inflation risks remain high",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEY0TUw3dzNjOHlTOTV2NUphRVliaFd2SVZXZG5MTkRzS2hMazNVUzhtZk1NNnpTMGF6NXdEMF9MRlhoOENwLVIxb0hrY245U0xQSk9pa0lGd0p4OVZrck9HdlI1WTQ2d2ljQ0JDeHpiMWo3VnFIQ0VZQ2M2czUwakFmMVpmZ0FNaUpqR2NKd1ZULU5DMWEzWDFfVWNxN2c?oc=5",
+   "date": "2026-12-30T22:30:18.000Z",
+   "source": "China Labour Bulletin",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOMEY0TUw3dzNjOHlTOTV2NUphRVliaFd2SVZXZG5MTkRzS2hMazNVUzhtZk1NNnpTMGF6NXdEMF9MRlhoOENwLVIxb0hrY245U0xQSk9pa0lGd0p4OVZrck9HdlI1WTQ2d2ljQ0JDeHpiMWo3VnFIQ0VZQ2M2czUwakFmMVpmZ0FNaUpqR2NKd1ZULU5DMWEzWDFfVWNxN2c?oc=5\" target=\"_blank\">Fed minutes ",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hike"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Crypto Market Outlook 2027: Trump Hints at Russia-Ukraine War End",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhiNmhFeUdlbkx5U1lsWWpyeEFBclA5WXlwVzdYSEFMdTdNTldHUEw3M0hjcmdENjJMc3JwbkVHSi1wMEd6NnRoSnZlNDZDc1Q5Qm5jbXp4cUstWDhhdEQ4ZElLSWVUbFJBM0d1cEdhMU1pZ2xqUGlSVmFrRWQzNlBfR3VFbTh3c2NHcU95VTV3QmlhTGIydGZ6cU5YcEYzbEdNWTNYYUVnMndpbEVlMV9COWRId2NEZHc?oc=5",
+   "date": "2026-12-30T22:27:52.000Z",
+   "source": "The Market Periodical",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXhiNmhFeUdlbkx5U1lsWWpyeEFBclA5WXlwVzdYSEFMdTdNTldHUEw3M0hjcmdENjJMc3JwbkVHSi1wMEd6NnRoSnZlNDZDc1Q5Qm5jbXp4cUstWDhhdEQ4ZElLSWVUbFJBM0d1cEdhMU1pZ2xqUGlSVmFrRWQzNlBfR3VFbTh3c2NHcU95VTV3QmlhTGIydGZ6cU5YcEYzbEdNWTNYYUVnMndpbEVlMV9COWRId2NEZH",
    "score": -2,
    "sentiment": "bear",
    "category": "Géopolitique",
    "hits": [
-    "rally",
-    "falls",
     "war"
    ],
    "strength": 0.4
   },
   {
-   "title": "L'Europe finit en légère hausse, Wall Street attend la Fed",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVRFp0RU9VT1phM091djZlV2cxenV6Ujc0alh6MzZlWm1FNURwR3pDYXVIRk5nWHBmTjhYenhhaE5LRjNKZ2p5U1dlb2NNWWxjQ3ZHeUdCRTdiMXBlZDBWNlJLSm9fWFNOMXdvYjZLbTBzQjc4LTFR?oc=5",
-   "date": "2026-12-30T17:00:04.000Z",
-   "source": "TradingView",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBVRFp0RU9VT1phM091djZlV2cxenV6Ujc0alh6MzZlWm1FNURwR3pDYXVIRk5nWHBmTjhYenhhaE5LRjNKZ2p5U1dlb2NNWWxjQ3ZHeUdCRTdiMXBlZDBWNlJLSm9fWFNOMXdvYjZLbTBzQjc4LTFR?oc=5\" target=\"_blank\">L'Europe finit en légère hausse, Wall Street attend la Fed</a> <fon",
-   "score": 0,
-   "sentiment": "neutral",
+   "title": "Fed signals more rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rMnRMb3NYV0kxYUtZTjhIY3paNWIyNHR1M1pwWThYT2RsRW96dS11RGJSSllaU28yZjRVdmxpQjlScEJZY3NDOGtBcFNiQ05lQmt0eHIwWDladlgtdUFZRWs4YTlMNnFZZTZtV284N2pLNVRZZmdNUFp3?oc=5",
+   "date": "2026-12-30T22:26:00.000Z",
+   "source": "Semafor",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1rMnRMb3NYV0kxYUtZTjhIY3paNWIyNHR1M1pwWThYT2RsRW96dS11RGJSSllaU28yZjRVdmxpQjlScEJZY3NDOGtBcFNiQ05lQmt0eHIwWDladlgtdUFZRWs4YTlMNnFZZTZtV284N2pLNVRZZmdNUFp3?oc=5\" target=\"_blank\">Fed signals more rate hikes</a> <font color=\"#6f6f6f\">Semafor</",
+   "score": -3,
+   "sentiment": "bear",
    "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Le S&P 500 et le Dow affichent une \"croix de la mort\" : le Père Noël peut-il encore livrer ?",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTVIM3YxQ1lJQ1BNU2Ezc0NjOGdFU2JyVUdGNXlndUFvVWJJYUlOc0x0QmZmNUh6VDFYeEVQZEE5SWNsa1BLSFZqdk1Ha2J4aEdOU3pWTUJaSk5Ed2ZKc2E3ak80bUZSYTUwT3pEN09wdG8yaUhVcVBoMWNuRHVNUFRrTUdBbGl5VnFyUW9QcHR4eUVaVUNjWlByRU1sQ3kyYWU0VEYydTl2WU9mOHJCTl9uRW5GTlF6N1RTanYwS21tMU9uYk1LZ3RtQ1czdUZsYWNZWm9PelBoZw?oc=5",
-   "date": "2026-12-30T16:59:00.000Z",
-   "source": "Investing.com France",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTVIM3YxQ1lJQ1BNU2Ezc0NjOGdFU2JyVUdGNXlndUFvVWJJYUlOc0x0QmZmNUh6VDFYeEVQZEE5SWNsa1BLSFZqdk1Ha2J4aEdOU3pWTUJaSk5Ed2ZKc2E3ak80bUZSYTUwT3pEN09wdG8yaUhVcVBoMWNuRHVNUFRrTUdBbGl5VnFyUW9QcHR4eUVaVUNjWlByRU1sQ3kyYWU0VEYydTl2WU9mOHJCTl9uRW5GTlF6N1",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Remember the Cracker Barrel Logo Controversy? Stock Gained 18.9x as Much as S&P 500 in 2026",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdzlMOTdDX2NSYnV4b1V4d2JFbjR2Vl8xS2xxeVM1NDRENUw2d3hvaDVlM3VVWW1DTmpjT3VIcFFMTDUwb3RjZ2VzQ3liYWRCUXdjM1Bmb0JLR1daRjB2eDE1dmdQZm5iMHRwZnBKMXo5THZkYmNXSm5pY2lqNkdUZ0VZVWpyU2M0WG13UmRGdUJPdjJBY1RhVVNHZ2cyWVRweUIwMUNNZ040TTJmY0FQTkdncmRVQnk5ZjlGdExzdjF6aUEwVElrWFMybkNudDZCT2lIRExSeU0yY2xBZHdacGJDS2NNLVhidnc?oc=5",
-   "date": "2026-12-30T16:57:04.000Z",
-   "source": "Benzinga",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdzlMOTdDX2NSYnV4b1V4d2JFbjR2Vl8xS2xxeVM1NDRENUw2d3hvaDVlM3VVWW1DTmpjT3VIcFFMTDUwb3RjZ2VzQ3liYWRCUXdjM1Bmb0JLR1daRjB2eDE1dmdQZm5iMHRwZnBKMXo5THZkYmNXSm5pY2lqNkdUZ0VZVWpyU2M0WG13UmRGdUJPdjJBY1RhVVNHZ2cyWVRweUIwMUNNZ040TTJmY0FQTkdncmRVQnk5Zj",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYVFqQnFGZFo1X3ZxbUhkcHpCVmxtQldlQ3hSRUR5RG83OF9EeVNSX2gyOTk3Ni1MRDlmSUpSZVpoS0ZQUVRqbWp4REFaQzZIWEhEYVVjcE83LVp2NmZrMWJIVUd1djVrWmdvY05hdldmQWVQa3ZoWWpkRnl1N0FVVzVMa0IxUkpXZER6T1ZfbjJFamxMbmFhNzhFZ0JXR2JJa3BpN0VRdmg2NEYzNlJHMWFydTB0R3lzSzRULUR5Q05oUGgtSUdBVW1ILW4?oc=5",
-   "date": "2026-12-30T16:56:00.000Z",
-   "source": "24/7 Wall St.",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNYVFqQnFGZFo1X3ZxbUhkcHpCVmxtQldlQ3hSRUR5RG83OF9EeVNSX2gyOTk3Ni1MRDlmSUpSZVpoS0ZQUVRqbWp4REFaQzZIWEhEYVVjcE83LVp2NmZrMWJIVUd1djVrWmdvY05hdldmQWVQa3ZoWWpkRnl1N0FVVzVMa0IxUkpXZER6T1ZfbjJFamxMbmFhNzhFZ0JXR2JJa3BpN0VRdmg2NEYzNlJHMWFydTB0R3lzSz",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
    "hits": [
-    "rebound"
+    "rate hikes"
    ],
-   "strength": 0.2
+   "strength": 0.6
   },
   {
-   "title": "Ranked: The 21 European stock markets that beat Wall Street in 2026",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG1vRlZ0RXJ6OEVBNVVsWDV6ZzNmTjdubTlrajFHbWViNUJ3UG1EV1JfMHhHM0RVQ2pWei05NTJmdTdvZ0xkZm1lWnRiTzhfS3VnbEEyc2padVBKcWpzV0xIUHlzWk51QjRIdFV0TFhLZG5GV2ozQUpoM3RvMkRtb0JLQTVUZ0tud2pkVXhEbXpoZ3FTb3lEekRVdklVdlpGcF9OUlF3dVpBTjNkaXI5Z0hsZ3NWQQ?oc=5",
-   "date": "2026-12-30T16:55:25.000Z",
-   "source": "Euronews.com",
+   "title": "S&P 500 falls 0.84% to 7,331.44 as major indexes log third straight losing session",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43WXZ3WHNLdVpsZk5lS2RQTG5sZ0xuV1BhTmppRHltNzJSMXlNR1YzYXN2ZHRJVm1HZlZPcklCaGl4aUluZWs1VGs2OVRuRnpzRVZZdFBQeW42eHJsQzR2MkpOeXozYk1jR2pB?oc=5",
+   "date": "2026-12-30T22:25:58.000Z",
+   "source": "CEO Economy",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG1vRlZ0RXJ6OEVBNVVsWDV6ZzNmTjdubTlrajFHbWViNUJ3UG1EV1JfMHhHM0RVQ2pWei05NTJmdTdvZ0xkZm1lWnRiTzhfS3VnbEEyc2padVBKcWpzV0xIUHlzWk51QjRIdFV0TFhLZG5GV2ozQUpoM3RvMkRtb0JLQTVUZ0tud2pkVXhEbXpoZ3FTb3lEekRVdklVdlpGcF9OUlF3dVpBTjNkaXI5Z0hsZ3NWQQ?oc=",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?",
-   "link": "https://www.euronews.com/2026/12/30/bulgarias-stock-market-beat-wall-street-how-did-the-rest-of-europe-fare-in-2026?.tsrc=rss",
-   "date": "2026-12-30T16:55:25.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "One European stock market nearly doubled in 2026, while Wall Street gained just 8%. Euronews ranked 24 European markets, with two neighbours on the Danube taking the top spots.View on euronews",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Marché",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "If a Bear Market Is Coming in 2027, This Was Warren Buffett's Best Investing Advice",
-   "link": "https://www.fool.com/investing/2026/12/30/if-a-bear-market-is-coming-in-2027-this-was-warren-buffetts-best-investing-advice/?.tsrc=rss",
-   "date": "2026-12-30T16:50:02.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "The Oracle of Omaha never claimed to know when stocks would fall. But he did know how to get ready for it.",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE43WXZ3WHNLdVpsZk5lS2RQTG5sZ0xuV1BhTmppRHltNzJSMXlNR1YzYXN2ZHRJVm1HZlZPcklCaGl4aUluZWs1VGs2OVRuRnpzRVZZdFBQeW42eHJsQzR2MkpOeXozYk1jR2pB?oc=5\" target=\"_blank\">S&P 500 falls 0.84% to 7,331.44 as major indexes log third straight losing session<",
    "score": -1,
    "sentiment": "bear",
-   "category": "Marché",
+   "category": "Tech",
    "hits": [
-    "bear"
+    "falls"
    ],
    "strength": 0.2
   },
   {
-   "title": "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55WGlXTDI1LWVyRDRJM0J4alBVYjJfbVpLNjdaa1N4bS1WM0ZFdjQtOW0zQlYwaVZzZHppRnFJbmp1YUlsVnhIZmZ1SVpCX0Jzbm5NQ09zeS03U2Q4dzRQZlJweXdoMGtlUTAwVg?oc=5",
-   "date": "2026-12-30T16:47:07.000Z",
-   "source": "BeInCrypto",
+   "title": "Fed Minutes Show Nearly All Officials See Further Rate Hikes In 2027: 23 outlets compared",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb2h6aTZnb1RsZWlmQnVwNnBaNnlmdUxsOHUwNmhTMVBCR1h6V1kwelJrTVRHQm4yR3l0VDhOOHdUN2YzMVhZSWMtUy1jSDJvbHlMNkhpem93MUFINkpYRGUxSF94Ujlmc3VfUkFCbzNoNk9CZVRMNGRpSHZROTBjeXozVmo0ZzdRZFJUeFdXWndjZ1RESG41LWJYV1oyOTlPYjhmZmZ2bGFYVWw3dUdySVlyMWxSOWRucmxsN01fTXRXZFVWQWd4NDdnaFdKRGZORlZLYVFSa2xLdw?oc=5",
+   "date": "2026-12-30T22:22:01.000Z",
+   "source": "NewsCord",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE55WGlXTDI1LWVyRDRJM0J4alBVYjJfbVpLNjdaa1N4bS1WM0ZFdjQtOW0zQlYwaVZzZHppRnFJbmp1YUlsVnhIZmZ1SVpCX0Jzbm5NQ09zeS03U2Q4dzRQZlJweXdoMGtlUTAwVg?oc=5\" target=\"_blank\">Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against</a> <f",
-   "score": 4,
-   "sentiment": "bull",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb2h6aTZnb1RsZWlmQnVwNnBaNnlmdUxsOHUwNmhTMVBCR1h6V1kwelJrTVRHQm4yR3l0VDhOOHdUN2YzMVhZSWMtUy1jSDJvbHlMNkhpem93MUFINkpYRGUxSF94Ujlmc3VfUkFCbzNoNk9CZVRMNGRpSHZROTBjeXozVmo0ZzdRZFJUeFdXWndjZ1RESG41LWJYV1oyOTlPYjhmZmZ2bGFYVWw3dUdySVlyMWxSOWRucm",
+   "score": -3,
+   "sentiment": "bear",
    "category": "Fed / taux",
    "hits": [
-    "rate cut",
-    "rally"
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "date": "2026-12-30T22:16:28.000Z",
+   "source": "Bloomberg",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5\" target=\"_blank\">Asian Stock Set to Drop Aft",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "hawkish",
+    "drop"
    ],
    "strength": 0.8
   },
   {
-   "title": "Toronto Dominion Bank (TD): Structured notes tied to S&P 500 offer 150% upside, 10% buffer",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEo0S2tSWmdqRDR4VXNsVUNhaVJqMXFydHN1YThHV2dpdlBsbUR1RUlORHZGMjNtTDhkLVlWNFFydnFlTFBCQkpkR2ZualJPaFZ1X1lXaVItaDAyMmREcFBFM21xcDdiYlpyTU9USWRlZUdTSG4wVW56T2lVY2N1MFd3TklQVk5TODNVUDNUZw?oc=5",
-   "date": "2026-12-30T16:45:30.000Z",
-   "source": "Quantisnow",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEo0S2tSWmdqRDR4VXNsVUNhaVJqMXFydHN1YThHV2dpdlBsbUR1RUlORHZGMjNtTDhkLVlWNFFydnFlTFBCQkpkR2ZualJPaFZ1X1lXaVItaDAyMmREcFBFM21xcDdiYlpyTU9USWRlZUdTSG4wVW56T2lVY2N1MFd3TklQVk5TODNVUDNUZw?oc=5\" target=\"_blank\">Toronto Dominion Bank (TD): Struc",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Arista Stock Prices In Growth Management Expects To Slow",
-   "link": "https://www.trefis.com/stock/anet/articles/640149/arista-stock-prices-in-growth-management-expects-to-slow/2026-12-30?.tsrc=rss",
-   "date": "2026-12-30T16:40:08.000Z",
+   "title": "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:05.000Z",
    "source": "finance.yahoo.com",
    "lang": "en",
-   "summary": "The case for buying Arista Networks starts with its results. The company makes the switches that move data inside AI data centers, and its sales grew 58.5% from a year earlier in the quarter that ended in September. What gives a buyer pause is the price you pay for that growth, at a time when manage",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street muted as megacaps, chips seesaw ahead of Fed minutes",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXg1Yzk3X2p4dmxMVHp4amJRVEZpWFdzVGt6UWVncW9vN2JtZWRBY1Z2NFY2S0p3N08yVHAzeU1jRUNXcUVWVFl0RjVUbHE5MGpRZVhjWnltamFBNGFrT0xVemRjMWxkbkZsU2h6bGIxWlptb1ZzVHNQOGZ6Y0pPTkpCQkZ6QXdvUkRhUDlZWU5mWUc5VEs3ZUNTaENRS0NtMHRvRVZKQnMtVHZPMzhJTFg3TlRNQ2RLMUtPTXVOSldQYWhr?oc=5",
-   "date": "2026-12-30T16:40:00.000Z",
-   "source": "The Detroit News",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXg1Yzk3X2p4dmxMVHp4amJRVEZpWFdzVGt6UWVncW9vN2JtZWRBY1Z2NFY2S0p3N08yVHAzeU1jRUNXcUVWVFl0RjVUbHE5MGpRZVhjWnltamFBNGFrT0xVemRjMWxkbkZsU2h6bGIxWlptb1ZzVHNQOGZ6Y0pPTkpCQkZ6QXdvUkRhUDlZWU5mWUc5VEs3ZUNTaENRS0NtMHRvRVZKQnMtVHZPMzhJTFg3TlRNQ2RLMU",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Inflation Adjusted House Prices 4.6% Below 2022 Peak",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUNncW91cGZGZ3YxU3JCdFRTM2tLMG9Dcm5VanVIUndfc0NpNHFvZEhPek5zZTFqb2VrZHBNeGFNZ1Y1dUFaaVZSbEQ2aDJxd0szd0dqcWpOck8wcjFCNVBGM0xYWWswY1lZZlY5NkJtWG4teVU2WEpvNHd4QVktZ0F3?oc=5",
-   "date": "2026-12-30T16:35:46.000Z",
-   "source": "Substack",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQZUNncW91cGZGZ3YxU3JCdFRTM2tLMG9Dcm5VanVIUndfc0NpNHFvZEhPek5zZTFqb2VrZHBNeGFNZ1Y1dUFaaVZSbEQ2aDJxd0szd0dqcWpOck8wcjFCNVBGM0xYWWswY1lZZlY5NkJtWG4teVU2WEpvNHd4QVktZ0F3?oc=5\" target=\"_blank\">Inflation Adjusted House Prices 4.6% Below 2022 Pea",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
-   "date": "2026-12-30T16:35:36.000Z",
-   "source": "Bloomberg.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5\" t",
+   "summary": "In the most recent trading session, PPL (PPL) closed at $32.9, indicating a -1.32% shift from the previous trading day.",
    "score": -1,
    "sentiment": "bear",
-   "category": "Tech",
+   "category": "Marché",
    "hits": [
-    "losses"
+    "falls"
    ],
    "strength": 0.2
   },
   {
-   "title": "Accelerating Store Openings Underpin Ross Stores’ (ROST) Growth Trajectory",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/accelerating-store-openings-underpin-ross-163416755.html?.tsrc=rss",
-   "date": "2026-12-30T16:34:16.000Z",
+   "title": "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dominion-energy-d-suffers-larger-221505358.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:05.000Z",
    "source": "finance.yahoo.com",
    "lang": "en",
-   "summary": "Fenimore Asset Management, an investment management company, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets exhibited mixed performance in the quarter, with the S&P 500 Index rising 2.30%, while mid- and small-cap benchmarks declined. Strong earnings and",
-   "score": 3,
-   "sentiment": "bull",
-   "category": "Résultats",
+   "summary": "In the latest trading session, Dominion Energy (D) closed at $66.26, marking a -1.21% move from the previous day.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
    "hits": [
-    "strong earnings",
-    "rising"
+    "drop"
    ],
-   "strength": 0.6
+   "strength": 0.2
   },
   {
-   "title": "Vulcan Materials (VMC) Declined Despite EPS Beat as Shipment Growth Lags Expectations",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/vulcan-materials-vmc-declined-despite-163232924.html?.tsrc=rss",
-   "date": "2026-12-30T16:32:32.000Z",
+   "title": "Waste Management (WM) Declines More Than Market: Some Information for Investors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-declines-more-221505079.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:05.000Z",
    "source": "finance.yahoo.com",
    "lang": "en",
-   "summary": "Fenimore Asset Management, an investment management company, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets exhibited mixed performance in the quarter, with the S&P 500 Index rising 2.30%, while mid- and small-cap benchmarks declined. Strong earnings and",
-   "score": 3,
-   "sentiment": "bull",
-   "category": "Résultats",
-   "hits": [
-    "strong earnings",
-    "rising"
-   ],
-   "strength": 0.6
-  },
-  {
-   "title": "Interest Rate Pressures and Private Equity Dynamics Create Headwind for Brookfield Corporation (BN)",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/interest-rate-pressures-private-equity-163104017.html?.tsrc=rss",
-   "date": "2026-12-30T16:31:04.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Fenimore Asset Management, an investment management company, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets exhibited mixed performance in the quarter, with the S&P 500 Index rising 2.30%, while mid- and small-cap benchmarks declined. Strong earnings and",
-   "score": 3,
-   "sentiment": "bull",
-   "category": "Fed / taux",
-   "hits": [
-    "strong earnings",
-    "rising"
-   ],
-   "strength": 0.6
-  },
-  {
-   "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
-   "link": "https://247wallst.com/investing/2026/12/30/hormel-is-the-second-highest-yielding-dividend-aristocrat-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
-   "date": "2026-12-30T16:30:42.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Sixty-one straight years of dividend hikes sound bulletproof, yet a decade of patient ownership left Hormel investors in a hole. Why a payout streak can hide a painful total return, and what might finally turn the story around.",
+   "summary": "In the closing of the recent trading day, Waste Management (WM) stood at $240.8, denoting a -1.08% move from the preceding trading day.",
    "score": 0,
    "sentiment": "neutral",
    "category": "Marché",
@@ -439,131 +365,696 @@
    "strength": 0
   },
   {
-   "title": "Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA)",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/upgraded-full-guidance-signals-post-162908574.html?.tsrc=rss",
-   "date": "2026-12-30T16:29:08.000Z",
+   "title": "Why the Market Dipped But Tilray Brands, Inc. (TLRY) Gained Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-tilray-brands-221505138.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:05.000Z",
    "source": "finance.yahoo.com",
    "lang": "en",
-   "summary": "Fenimore Asset Management, an investment management company, released its Q3 2026 investor letter. The letter can be downloaded here. U.S. equity markets exhibited mixed performance in the quarter, with the S&P 500 Index rising 2.30%, while mid- and small-cap benchmarks declined. Strong earnings and",
-   "score": 3,
-   "sentiment": "bull",
-   "category": "Résultats",
+   "summary": "In the latest trading session, Tilray Brands, Inc. (TLRY) closed at $1.77, marking a +2.62% move from the previous day.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Why M/I Homes (MHO) Dipped More Than Broader Market Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-m-homes-mho-dipped-221504518.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:04.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "M/I Homes (MHO) closed at $111.16 in the latest trading session, marking a -3.32% move from the prior day.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Here's Why Paccar (PCAR) Fell More Than Broader Market",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-paccar-pcar-fell-221504768.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:04.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "Paccar (PCAR) reached $105.97 at the closing of the latest trading day, reflecting a -1.8% change compared to its last close.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
    "hits": [
-    "strong earnings",
-    "upgraded"
+    "fell"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "HP (HPQ) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:04.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "HP (HPQ) closed at $32.01 in the latest trading session, marking a -2.05% move from the prior day.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
+   "hits": [
+    "falls"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Kraft Heinz (KHC) Suffers a Larger Drop Than the General Market: Key Insights",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kraft-heinz-khc-suffers-larger-221504913.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:04.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "Kraft Heinz (KHC) closed the most recent trading day at $23.98, moving 2.68% from the previous trading session.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
+   "hits": [
+    "drop"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Hercules Capital (HTGC) Declines More Than Market: Some Information for Investors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hercules-capital-htgc-declines-more-221504098.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:04.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "In the closing of the recent trading day, Hercules Capital (HTGC) stood at $15.92, denoting a -1.3% move from the preceding trading day.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Hershey (HSY) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hershey-hsy-falls-more-steeply-221504555.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:04.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "In the most recent trading session, Hershey (HSY) closed at $175.74, indicating a -1.82% shift from the previous trading day.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
+   "hits": [
+    "falls"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "AppFolio (APPF) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/appfolio-appf-falls-more-steeply-221503392.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:03.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "In the most recent trading session, AppFolio (APPF) closed at $205.16, indicating a -1.05% shift from the previous trading day.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
+   "hits": [
+    "falls"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Cipher Digital Inc. (CIFR) Declines More Than Market: Some Information for Investors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-inc-cifr-declines-221503420.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:03.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "In the most recent trading session, Cipher Digital Inc. (CIFR) closed at $6.41, indicating a -6.42% shift from the previous trading day.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "CRH (CRH) Dips More Than Broader Market: What You Should Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/crh-crh-dips-more-broader-221503765.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:03.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "In the latest trading session, CRH (CRH) closed at $86.26, marking a -2.06% move from the previous day.",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Marché",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Here's Why Honeywell International Inc. (HON) Fell More Than Broader Market",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-honeywell-international-inc-221503673.html?.tsrc=rss",
+   "date": "2026-12-30T22:15:03.000Z",
+   "source": "finance.yahoo.com",
+   "lang": "en",
+   "summary": "In the most recent trading session, Honeywell International Inc. (HON) closed at $233.21, indicating a -1.26% shift from the previous trading day.",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Marché",
+   "hits": [
+    "fell"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "How major US stock indexes fared Wednesday 12/30/2026",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWo3d1BLRzJTWFQyNC1nUnFJdGZpaGJaUnd5bjJZYVFranlLWW54TGhzR1o2RXZIS0dEUEh3UVN1UnItb25aQzhxTm5ac3FCMUJYVUVuZXp6RW94WmtKTVppZjFNVzN4V2ZfQ2EyWVZ4aXJpZmNkRWJmRWo2cUNEUldOVnFpQzNxelVWWmh6WlY5STdCNVk1SURnSFY1MXNvbEROc0g2b1JEREhFZGtrUnFscjBIal9hZE1qa3lJanR3Nk1wOXZSZUl5QmdBX1dnVGJKUXJOZGxsQ08xakJaVU9sQQ?oc=5",
+   "date": "2026-12-30T22:13:00.000Z",
+   "source": "KVUE",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRWo3d1BLRzJTWFQyNC1nUnFJdGZpaGJaUnd5bjJZYVFranlLWW54TGhzR1o2RXZIS0dEUEh3UVN1UnItb25aQzhxTm5ac3FCMUJYVUVuZXp6RW94WmtKTVppZjFNVzN4V2ZfQ2EyWVZ4aXJpZmNkRWJmRWo2cUNEUldOVnFpQzNxelVWWmh6WlY5STdCNVk1SURnSFY1MXNvbEROc0g2b1JEREhFZGtrUnFscjBIal9hZE",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Stocks drop as AI uncertainty mounts",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "date": "2026-12-30T22:05:24.000Z",
+   "source": "Reuters",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5\" targe",
+   "score": -2,
+   "sentiment": "bear",
+   "category": "Tech",
+   "hits": [
+    "drop",
+    "uncertainty"
+   ],
+   "strength": 0.4
+  },
+  {
+   "title": "World shares stay down after hawkish Fed minutes, oil drops",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "date": "2026-12-30T22:04:56.000Z",
+   "source": "Reuters",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5\" target=\"_blank\">World shares stay down after hawkish Fed minutes,",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "hawkish",
+    "drops"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Could the Fed raise rates by half a point in January? What the minutes say about bigger hikes",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlRNNUlxVFhfQlI4WTdFWmdqM1lBcUU5bnA1Z1JhZmpneFI3STZHcUhqalBXOXhaalFDcEhydXV0UUhwZjgwRG0ydnptUXRJa1UwTmJjNV94UXIzekVFYm8yNGlpdk05c1VKWlVGYlZRdGdBZEdDaFQtbGxCWVRnaXM3Q1ltMXNLLXluTEtBVFdLekF3M1dZb05sR1RVSGlnOHc3Q1VIb2tYTFBQ?oc=5",
+   "date": "2026-12-30T22:01:53.000Z",
+   "source": "Nacionale",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlRNNUlxVFhfQlI4WTdFWmdqM1lBcUU5bnA1Z1JhZmpneFI3STZHcUhqalBXOXhaalFDcEhydXV0UUhwZjgwRG0ydnptUXRJa1UwTmJjNV94UXIzekVFYm8yNGlpdk05c1VKWlVGYlZRdGdBZEdDaFQtbGxCWVRnaXM3Q1ltMXNLLXluTEtBVFdLekF3M1dZb05sR1RVSGlnOHc3Q1VIb2tYTFBQ?oc=5\" target=\"_bl",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Fed Minutes Point to More Rate Hikes. What a $100,000 HELOC Could Cost Retirees",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTlmMmsteUpTSFliRDZuYkdmSzU2V0EyWmk0aUFHMzRISFV0ZElzcXBKaFdJWDdMR2lZU3g2cEdGS2VDOWJHU0dmUFVNQ3JBblZNWWkwSlNQN1dxaHdQLXpwRUNuMm9Ed25pa0ZqOTZEUWNCM1A3NGQ5dTAzdzhtWnRiQUtfVjZnX1hBLWVsZXpjdUdvLV83Z3U0UDRsZ25PQ0VnMHI5cmZsTF93eVJBcW1GSGYyN0JMYUlkUVRCeGVIcFNsM3c?oc=5",
+   "date": "2026-12-30T22:00:00.000Z",
+   "source": "24/7 Wall St.",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTlmMmsteUpTSFliRDZuYkdmSzU2V0EyWmk0aUFHMzRISFV0ZElzcXBKaFdJWDdMR2lZU3g2cEdGS2VDOWJHU0dmUFVNQ3JBblZNWWkwSlNQN1dxaHdQLXpwRUNuMm9Ed25pa0ZqOTZEUWNCM1A3NGQ5dTAzdzhtWnRiQUtfVjZnX1hBLWVsZXpjdUdvLV83Z3U0UDRsZ25PQ0VnMHI5cmZsTF93eVJBcW1GSGYyN0JMYU",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
    ],
    "strength": 0.6
   },
   {
-   "title": "How Much Should Cerebras Stock's Fall Change Your View?",
-   "link": "https://www.trefis.com/stock/cbrs/articles/640150/how-much-should-cerebras-stock-s-fall-change-your-view/2026-12-30?.tsrc=rss",
-   "date": "2026-12-30T16:28:51.000Z",
-   "source": "finance.yahoo.com",
+   "title": "US stocks fall sharply as Fed signals further rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUtSUUJ4eUdxcjJSelNTM1FRZmtSdklFT2VJRG4xenJCVkZidzJZNWx1OFB4QXE1S3otUXVidUJGNlZOUEYxbFFUaVBzOW1lcWJMN3JRU01UZEtBLTliZG1yazliWGxFcmJLQUtvdXJON01OY3BiS2lRRlptMG1nd0k3cFBWbUhOaWJ4SnpoMnM3SzMxUl9GdWlWREwxUQ?oc=5",
+   "date": "2026-12-30T21:59:37.000Z",
+   "source": "Anadolu Ajansı",
    "lang": "en",
-   "summary": "Cerebras Systems stock lost about 42% between July 2 and December 29, while the S&P 500 slipped about 1% over the same period. In that time the company reported two quarters of fast-growing sales with operating losses far larger than in the three quarters before them. If you own the shares or nearly",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPLUtSUUJ4eUdxcjJSelNTM1FRZmtSdklFT2VJRG4xenJCVkZidzJZNWx1OFB4QXE1S3otUXVidUJGNlZOUEYxbFFUaVBzOW1lcWJMN3JRU01UZEtBLTliZG1yazliWGxFcmJLQUtvdXJON01OY3BiS2lRRlptMG1nd0k3cFBWbUhOaWJ4SnpoMnM3SzMxUl9GdWlWREwxUQ?oc=5\" target=\"_blank\">US stocks fal",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes",
+    "fall"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Fed Officials Expect Gradual Rate Hikes In 2027, But Jumbo Increases Are Back On The Table",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkExWElIbFV3Y2NlTDNpalhEVS11RW5vRFhMaGNNQ01NTHNoWkJQeU9CZ3A4X1BHbU8xbE5xV19TMlFkdFU0Nzl0ZmlJLWJPY2t1dzlQUHpsNkRTVFdBZ3B3NG1WZnFSUHhIWWh3WFRhUEdkXzFIa0NfZzlvaV95WC1OLWZmbndHRjFzRTloZHIyT0VHS2pCSkJJb0R6RklldU04Rm5xZnJCRC05b2dlU0w0cWx5clk?oc=5",
+   "date": "2026-12-30T21:54:11.000Z",
+   "source": "www.thewealthadvisor.com",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkExWElIbFV3Y2NlTDNpalhEVS11RW5vRFhMaGNNQ01NTHNoWkJQeU9CZ3A4X1BHbU8xbE5xV19TMlFkdFU0Nzl0ZmlJLWJPY2t1dzlQUHpsNkRTVFdBZ3B3NG1WZnFSUHhIWWh3WFRhUEdkXzFIa0NfZzlvaV95WC1OLWZmbndHRjFzRTloZHIyT0VHS2pCSkJJb0R6RklldU04Rm5xZnJCRC05b2dlU0w0cWx5clk?oc",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Fed Signals More Hikes In 2027 Amid Sticky Inflation Pressure, Fed Minutes Show",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUS1vcU11NGY4bDFDbDFpZm1jN0pfX2VURnBsQ0xKaGE3aUx2MkMxbUprdUNkZWVQdDhMUllfNksxTmNSYjc5bTJsMTdJd0QzN2w4dmpBdDhGUktjZk1wN2FrTkhpQ2JqUHJNQXo4U2Zxa0lvT0ZVSFJGci1zQkNPanViMEpQbVNycXZVN2xRd2ZjTHg4c28w?oc=5",
+   "date": "2026-12-30T21:54:02.000Z",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPUS1vcU11NGY4bDFDbDFpZm1jN0pfX2VURnBsQ0xKaGE3aUx2MkMxbUprdUNkZWVQdDhMUllfNksxTmNSYjc5bTJsMTdJd0QzN2w4dmpBdDhGUktjZk1wN2FrTkhpQ2JqUHJNQXo4U2Zxa0lvT0ZVSFJGci1zQkNPanViMEpQbVNycXZVN2xRd2ZjTHg4c28w?oc=5\" target=\"_blank\">Fed Signals More Hikes ",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "S&P 500 - Les actions en vue mercredi: SpaceX, Nvidia, Oracle, Broadcom, NRG, SK Hynix, American Airlines",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOU42UTVZWExiREdlS1lfblNVbXFUUUhJTHZqdlN4U1RMYTRJRlFxbGZFN2o0ZHJMNGpVTzF6R2VsZG1yZ09nMHROd0V0b1p4ZWhKemxRSjVYN1BtMEhWaVg4eW9MWVFyUUZhallON2E1UFYxRmdpZ1luZTc4QWRCMWlMeHlnX0Q3TDNhVVZrVUFaM3dfbjR3MVExZmdXdzAyMVFuMldya3NneHpGbHo5cm5Hcw?oc=5",
+   "date": "2026-12-30T21:53:15.000Z",
+   "source": "ABC Bourse",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNOU42UTVZWExiREdlS1lfblNVbXFUUUhJTHZqdlN4U1RMYTRJRlFxbGZFN2o0ZHJMNGpVTzF6R2VsZG1yZ09nMHROd0V0b1p4ZWhKemxRSjVYN1BtMEhWaVg4eW9MWVFyUUZhallON2E1UFYxRmdpZ1luZTc4QWRCMWlMeHlnX0Q3TDNhVVZrVUFaM3dfbjR3MVExZmdXdzAyMVFuMldya3NneHpGbHo5cm5Hcw?oc=5\" t",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "The Stock Market Is Flashing a Warning Sign. Here's What History Says Investors Should Do Now.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWpweHRhU1VXdmdocVd1dTg0Wkx6TkdJanRoN0piU1JjZHVwRXlhZG8wbURObDNKRjFYalhRN2VKcW1tSnRXM1FvZ0VESFhhdEZIRzBRZlhCT3dEOTdRWktzcDNtcTJmZ0lnTF9kUXRhOFlSOXdwNWNNT2hTY2VnbUNRTGw3c2pHN2hvaFdzS2FnMnotWEtEMmg0ZFNWNGpla0VtcG43QWFfSVBnVUhQV2ptZ3I?oc=5",
+   "date": "2026-12-30T21:50:00.000Z",
+   "source": "Nasdaq",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWpweHRhU1VXdmdocVd1dTg0Wkx6TkdJanRoN0piU1JjZHVwRXlhZG8wbURObDNKRjFYalhRN2VKcW1tSnRXM1FvZ0VESFhhdEZIRzBRZlhCT3dEOTdRWktzcDNtcTJmZ0lnTF9kUXRhOFlSOXdwNWNNT2hTY2VnbUNRTGw3c2pHN2hvaFdzS2FnMnotWEtEMmg0ZFNWNGpla0VtcG43QWFfSVBnVUhQV2ptZ3I?oc=5\" ",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkllcXJmMDcwbWpyeU9HenlnYUxaNms1SlNKNnZsM1pxTjUzUmhPWjZIbGRyTVNnNGFlUTZZeGY5dURCal9neC1PcTVZUVhPS21USlpIY0MyVVVPLU1QLWQ5c0dNYkxvZVR2M1V4QTNHbXhWUzZid01ILUxaczBvdjRhTXhSZXpEVkhDdjJ3OXF5VzlzRVZXdXV5SzgwZ0FRTEstSWZnYw?oc=5",
+   "date": "2026-12-30T21:49:10.000Z",
+   "source": "FXStreet",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkllcXJmMDcwbWpyeU9HenlnYUxaNms1SlNKNnZsM1pxTjUzUmhPWjZIbGRyTVNnNGFlUTZZeGY5dURCal9neC1PcTVZUVhPS21USlpIY0MyVVVPLU1QLWQ5c0dNYkxvZVR2M1V4QTNHbXhWUzZid01ILUxaczBvdjRhTXhSZXpEVkhDdjJ3OXF5VzlzRVZXdXV5SzgwZ0FRTEstSWZnYw?oc=5\" target=\"_blank\">F",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "US Bonds down: 10-year Treasury note, 2-year yield fall, 30-year rises after Fed minutes",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ckJsM3FpNEhoUmp2STVsU0pvMlc1SnhQSnJKUlBlWUJaVjduVlZTaGdfQ1BYZ18zY2c?oc=5",
+   "date": "2026-12-30T21:48:53.000Z",
+   "source": "The Economic Times",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ck",
+   "score": 2,
+   "sentiment": "bull",
+   "category": "Fed / taux",
+   "hits": [
+    "rises",
+    "fall",
+    "yield fall"
+   ],
+   "strength": 0.4
+  },
+  {
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUdDd3pnNU5wUGVfbUFGaGd4WmZnZzk2cE9RM09WOFk1Z1liVVBfcmxJa3QzMmVMbmQzRHRENkVBbkkwbXVFb2Q5dVpmckN2aHk5S3F4ZWJBZlVQOFNtMmNLaGtvTi1fQU53Y2Vhc1E2bk9Hdkl4M1lBYW1nMFFSUzNGTE4zQTA2NDdWOHlnVmQ1RVNpOFVXMjJ2Rld5ZHFVZ3RJZVpYanlDc2pIYUZvc0NKY1RSMm9wTDBVUXRHWUJneG9uYUlkdjF3?oc=5",
+   "date": "2026-12-30T21:46:13.000Z",
+   "source": "TradingView",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUdDd3pnNU5wUGVfbUFGaGd4WmZnZzk2cE9RM09WOFk1Z1liVVBfcmxJa3QzMmVMbmQzRHRENkVBbkkwbXVFb2Q5dVpmckN2aHk5S3F4ZWJBZlVQOFNtMmNLaGtvTi1fQU53Y2Vhc1E2bk9Hdkl4M1lBYW1nMFFSUzNGTE4zQTA2NDdWOHlnVmQ1RVNpOFVXMjJ2Rld5ZHFVZ3RJZVpYanlDc2pIYUZvc0NKY1RSMm9wTD",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes",
+    "stalls"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGlkS1J6YWJjU2FNSFk3d2VOZnNMaGhTTkxMS0pUa1RBMGRiVHFCbDZnZkRKT2JtQU1HcTRaaXVVOXVwUUkxQk1OVzdkUXBnUmVwSWx4ZWo3YmRwdWdrVGIxNWRKUjQ5SDU1RGRQdVJRWVVpSXZGTGlrdGxSZDBKYjhTclNfMDh1Yjhqa01EakM1MTlqdjROUWJxLXBVYUd0QU0zY3pnaEZzcV85ZERqQjR0bUZCMUxX?oc=5",
+   "date": "2026-12-30T21:45:00.000Z",
+   "source": "KOKI FOX 23",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGlkS1J6YWJjU2FNSFk3d2VOZnNMaGhTTkxMS0pUa1RBMGRiVHFCbDZnZkRKT2JtQU1HcTRaaXVVOXVwUUkxQk1OVzdkUXBnUmVwSWx4ZWo3YmRwdWdrVGIxNWRKUjQ5SDU1RGRQdVJRWVVpSXZGTGlrdGxSZDBKYjhTclNfMDh1Yjhqa01EakM1MTlqdjROUWJxLXBVYUd0QU0zY3pnaEZzcV85ZERqQjR0bUZCMUxX?o",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Fed / taux",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Fed Expects More Rate Hikes as Inflation Concerns Persist",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcldmdDlKdUFBT3dQWG1xcmpUMEhmalpLUVphSnhncDFNTE5la3pMRFhoZURYRkFMcFBBNXcwdnRnay1JUWRhVVNOMDJwOGZNa05RYUtsaDF4N1F6SzZXRk0zY3JxcDFxYWVzOEJiRUdOZGJjbVlSR2J6YlYzbVBYYWZSY2dwbXBWNnhLSDVWR2xxVnp4?oc=5",
+   "date": "2026-12-30T21:44:40.000Z",
+   "source": "NTD News",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQcldmdDlKdUFBT3dQWG1xcmpUMEhmalpLUVphSnhncDFNTE5la3pMRFhoZURYRkFMcFBBNXcwdnRnay1JUWRhVVNOMDJwOGZNa05RYUtsaDF4N1F6SzZXRk0zY3JxcDFxYWVzOEJiRUdOZGJjbVlSR2J6YlYzbVBYYWZSY2dwbXBWNnhLSDVWR2xxVnp4?oc=5\" target=\"_blank\">Fed Expects More Rate Hikes",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes",
+    "concerns"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Wall Street finit dans le rouge face au risque de hausse des taux",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFdrZHFyUjJXLWJHRzZsQmg1WkZRbUY4SF9uVHdINHQtNFRJLUo4VjJLVlV3Mi1JS2s1cG03Q3g0b2xXZUN1emREenBWeWlSNzBnQ0FyZ2lULW8zMzQ2Q3FiVVMyd2FoNWNFVWlvOTVKTFRaaEdIMnJPOEcxWVk1OUQzQmdROVZydGxHb2VmNEVKcmlidFJBSzZNeDRKLWdhd1VMdEhmdS1Pb0JHOHhocVFMV1lvQk4zMW1JQnhwZnROcUk?oc=5",
+   "date": "2026-12-30T21:41:12.000Z",
+   "source": "Zonebourse Suisse",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFdrZHFyUjJXLWJHRzZsQmg1WkZRbUY4SF9uVHdINHQtNFRJLUo4VjJLVlV3Mi1JS2s1cG03Q3g0b2xXZUN1emREenBWeWlSNzBnQ0FyZ2lULW8zMzQ2Q3FiVVMyd2FoNWNFVWlvOTVKTFRaaEdIMnJPOEcxWVk1OUQzQmdROVZydGxHb2VmNEVKcmlidFJBSzZNeDRKLWdhd1VMdEhmdS1Pb0JHOHhocVFMV1lvQk4zMW",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "hausse des taux"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "USA: Wall Street finit dans le rouge face au risque de hausse des taux",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkpXNnNnX0FqOGtBYkw1aGt1VU56S05kSXNEeERJcXk5ZHRjN3FqYjBjb1VzUUVLdGdZTFdFZ2tDTTViTmpzZXhvTHQtQXdOSXhha0c0SjBYSHZnTktuM0p6UVlTaERwVzdKSnk2SE5ISk1TQVQyWDF1U0hyVFRhM1hDS3QyaHJSenhPaU1OSDhOSFV4cmw1RU51bWo3NW0tLW1FamF6WkE1NXBQOEZB?oc=5",
+   "date": "2026-12-30T21:40:30.000Z",
+   "source": "ABC Bourse",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkpXNnNnX0FqOGtBYkw1aGt1VU56S05kSXNEeERJcXk5ZHRjN3FqYjBjb1VzUUVLdGdZTFdFZ2tDTTViTmpzZXhvTHQtQXdOSXhha0c0SjBYSHZnTktuM0p6UVlTaERwVzdKSnk2SE5ISk1TQVQyWDF1U0hyVFRhM1hDS3QyaHJSenhPaU1OSDhOSFV4cmw1RU51bWo3NW0tLW1FamF6WkE1NXBQOEZB?oc=5\" target=",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "hausse des taux"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Fed signals possible rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sNC1jY3lnUkd0QkUtVTVoUHREZmItcTBZOWNPNEhuN2FGWDQwRXV2NGUybWg4OS15NXdQcHdlTU4ycGExNHZzT0VCZUxfZEl4eDN6WW5OXzdrQmJUN1dFTzhJWlg?oc=5",
+   "date": "2026-12-30T21:37:13.000Z",
+   "source": "MedyaPress",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sNC1jY3lnUkd0QkUtVTVoUHREZmItcTBZOWNPNEhuN2FGWDQwRXV2NGUybWg4OS15NXdQcHdlTU4ycGExNHZzT0VCZUxfZEl4eDN6WW5OXzdrQmJUN1dFTzhJWlg?oc=5\" target=\"_blank\">Fed signals possible rate hikes in 2027</a> <font color=\"#6f6f6f\">MedyaPress</font>",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Wall Street prolonge son repli après le compte rendu de la Réserve fédérale (Fed)",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcFd1QUZoeTFIU0xGQ1lKb3dBVFgzLVp3akRqVHBfWWg2ZDNtcWVFeTRNRXVVTmRGcHhORE5MZEJCcmxiM1pYZ01zbkNqRXNnZ29NM0JPd2hRUnVSZmoyWFpXVHNUMEM2ZXVUcTR3bnh5M1hON1loeDR3a2pja3lKVjZhQUtuX2FReFlod1p0V0JIcmNaYnhmV1dHbnFXdVdPejFkdjhRUUowY285dWM4eG8xTkdTZFdtTGU1c2M1aGhJUHRGWFlVX18xMGhOSi1EUU5KZ3hB?oc=5",
+   "date": "2026-12-30T21:36:16.000Z",
+   "source": "Zonebourse Suisse",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcFd1QUZoeTFIU0xGQ1lKb3dBVFgzLVp3akRqVHBfWWg2ZDNtcWVFeTRNRXVVTmRGcHhORE5MZEJCcmxiM1pYZ01zbkNqRXNnZ29NM0JPd2hRUnVSZmoyWFpXVHNUMEM2ZXVUcTR3bnh5M1hON1loeDR3a2pja3lKVjZhQUtuX2FReFlod1p0V0JIcmNaYnhmV1dHbnFXdVdPejFkdjhRUUowY285dWM4eG8xTkdTZFdtTG",
    "score": -1,
    "sentiment": "bear",
-   "category": "Marché",
+   "category": "Fed / taux",
+   "hits": [
+    "repli"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Grifols et Acerinox envisageraient d'introduire leurs filiales américaines à Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxONl9EVzhRdmhZTVA5RWhIazVlTE5sMWwtT1hNclNnUkRrV1hya1Q0NFFoMmpjMUtnaEdNTnh0eXRUNHg0RENFQnk2SU43cndyd0o2c1JwelRmb2l0bk5KdWFfT2I4R0w0SmlqS3M4eV9XN0dQMFFhVFFqblBUekVwN3BUd0pNNmU1Vkl1QjR2bFBicmJZaENkRmFrTlk4RGlRM0d0czNBbWY5TEpYMTZqSXh2MXBLUXljSEdnZmd0cmIwcUlSc2dIc3Y2ZzQzNkRJa1JTTUFSRjIxNkZ5TXh3OG5pOHdmaFhpNUtCclkyTXRsNll2OHV0aEVBY2tmS0w5OWYySHVBT0VObUlSYlItbUF6aVBiSHJwOEswcGNQdXN4em01RjZsNlBGLXc0UHlrT2hF?oc=5",
+   "date": "2026-12-30T21:36:00.000Z",
+   "source": "Bourse Direct",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxONl9EVzhRdmhZTVA5RWhIazVlTE5sMWwtT1hNclNnUkRrV1hya1Q0NFFoMmpjMUtnaEdNTnh0eXRUNHg0RENFQnk2SU43cndyd0o2c1JwelRmb2l0bk5KdWFfT2I4R0w0SmlqS3M4eV9XN0dQMFFhVFFqblBUekVwN3BUd0pNNmU1Vkl1QjR2bFBicmJZaENkRmFrTlk4RGlRM0d0czNBbWY5TEpYMTZqSXh2MXBLUXljSE",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Wall Street’s 2027 S&P 500 Targets Are the Most Bullish on Record",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbWhVWFJ2eTJ2QldNakZQQzZBQVBwM0NDMXFZVDY4SmxMSlA4dDVJQTE1aWFBT0IxLWJETU5WMkFMZVRRdUpyYjFKNmhvSHE0Z2RJSjNENzUxOXBlOEVRMzloV1NJLXMxTkwtN2J3cDA1VXdIX2tjYzFWU0dwc2FnSXNsb3J2TE5ZN1FFeHhkQ1VBZWpjdUxuQXZVeU9GdDJXQ3gxb1BjWVRib241bUxIaDllc3ZSTFFTU3Bzc1NrSDFFdw?oc=5",
+   "date": "2026-12-30T21:33:34.000Z",
+   "source": "TradingView",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbWhVWFJ2eTJ2QldNakZQQzZBQVBwM0NDMXFZVDY4SmxMSlA4dDVJQTE1aWFBT0IxLWJETU5WMkFMZVRRdUpyYjFKNmhvSHE0Z2RJSjNENzUxOXBlOEVRMzloV1NJLXMxTkwtN2J3cDA1VXdIX2tjYzFWU0dwc2FnSXNsb3J2TE5ZN1FFeHhkQ1VBZWpjdUxuQXZVeU9GdDJXQ3gxb1BjWVRib241bUxIaDllc3ZSTFFTU3",
+   "score": 2,
+   "sentiment": "bull",
+   "category": "Tech",
+   "hits": [
+    "bullish",
+    "record"
+   ],
+   "strength": 0.4
+  },
+  {
+   "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5",
+   "date": "2026-12-30T21:33:30.000Z",
+   "source": "Bloomberg",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5\" ",
+   "score": 1,
+   "sentiment": "bull",
+   "category": "Tech",
+   "hits": [
+    "gains"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "US Stocks Fall As Fed Minutes Signal More Rate Increases",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTU5CZHdWSUg3cS1jWGh6bWxaUmRjYmx0RWhfX29DdXhybVpHY2FSdFhUTlRzWnhac2FiVzEtSU5GZ1RFb2ZWMGRTNFUwdjZTa0N6QXdrTk03NW5iRGJrZ1pPS0lpR2ZaaXdkVEg0alRVYWRrQ2lyU2lXWGxPbEtlVVhTWWdOTGtLOFZJUVh3?oc=5",
+   "date": "2026-12-30T21:33:06.000Z",
+   "source": "Finimize",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNTU5CZHdWSUg3cS1jWGh6bWxaUmRjYmx0RWhfX29DdXhybVpHY2FSdFhUTlRzWnhac2FiVzEtSU5GZ1RFb2ZWMGRTNFUwdjZTa0N6QXdrTk03NW5iRGJrZ1pPS0lpR2ZaaXdkVEg0alRVYWRrQ2lyU2lXWGxPbEtlVVhTWWdOTGtLOFZJUVh3?oc=5\" target=\"_blank\">US Stocks Fall As Fed Minutes Signa",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Fed / taux",
    "hits": [
     "fall"
    ],
    "strength": 0.2
   },
   {
-   "title": "Intercontinental Exchange plans to offer futures on jobs, inflation data (ICE)",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUFzNE5ONC1ZX09LVHZCaFAwd3BhQ0w3dzMyOFdmNDc2TUVHOV85aDBUTWp6WTdTY1dTQTYwU3U2eU5MaWx3a09vZ2VVR21QQWlmOUY3OXhSTE1xV0ZVVG56OVFlOUpHSm5QN1U4eEhrbGhuaWViOTVWZWJIVVJCUWphNVlMeEQxYWFmY0J0LW1sUF8xV24zZkZqZXlPeWZ2UllkYkpZdnpIM2t2eFE?oc=5",
-   "date": "2026-12-30T16:27:38.000Z",
-   "source": "Seeking Alpha",
+   "title": "Fed minutes signal more rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkRkSFp4TkN2X0VoRzlfRXVGaERRampJdTlEWWFUWTlQYTN6eHVzbWRhOVplY2VCT2p3eFBWWUpZOUFxZElIUzZCS2V1b2I3V2NGVHZpSm1LLTZ5alljUTJaXzlOOHU3cUU0ODRaZmh6R25OcXlIdm1JTXdSUEpuc1JldXl2RDBSYUNMVk1tY1Iydw?oc=5",
+   "date": "2026-12-30T21:28:46.000Z",
+   "source": "New Orleans CityBusiness",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUFzNE5ONC1ZX09LVHZCaFAwd3BhQ0w3dzMyOFdmNDc2TUVHOV85aDBUTWp6WTdTY1dTQTYwU3U2eU5MaWx3a09vZ2VVR21QQWlmOUY3OXhSTE1xV0ZVVG56OVFlOUpHSm5QN1U4eEhrbGhuaWViOTVWZWJIVVJCUWphNVlMeEQxYWFmY0J0LW1sUF8xV24zZkZqZXlPeWZ2UllkYkpZdnpIM2t2eFE?oc=5\" target=\"",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Costco’s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000",
-   "link": "https://247wallst.com/investing/2026/12/30/costcos-hot-dog-combo-still-costs-1-50-but-1000-in-the-stock-a-decade-ago-has-grown-to-more-than-7000/?.tsrc=rss",
-   "date": "2026-12-30T16:27:34.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "A $1.50 hot dog combo hasn't budged since 1985, and that stubborn price tag reveals how Costco funds its low margins. The catch is what investors now pay for the privilege, and whether the next decade can match the last.",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Marché",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Your Arista Gain Now Depends On Beating Forecasts",
-   "link": "https://www.trefis.com/stock/anet/articles/640232/arista-networks-stock-now-needs-its-outlook-to-hold/2026-12-30?.tsrc=rss",
-   "date": "2026-12-30T16:25:02.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "The easy reading of Arista Networks right now is that everything lines up. On November 3, management said it was increasing its revenue outlook for the year, and the stock has climbed about 42% since then while the S&P 500 slipped about 2%. But you now pay more for each dollar of Arista's sales than",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Résultats",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkRkSFp4TkN2X0VoRzlfRXVGaERRampJdTlEWWFUWTlQYTN6eHVzbWRhOVplY2VCT2p3eFBWWUpZOUFxZElIUzZCS2V1b2I3V2NGVHZpSm1LLTZ5alljUTJaXzlOOHU3cUU0ODRaZmh6R25OcXlIdm1JTXdSUEpuc1JldXl2RDBSYUNMVk1tY1Iydw?oc=5\" target=\"_blank\">Fed minutes signal more rate ",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
    "hits": [
-    "gain"
+    "rate hikes"
    ],
-   "strength": 0.2
+   "strength": 0.6
   },
   {
-   "title": "Fed Rate Hikes Could Backfire in 2027: 5 ETFs to Watch as the Dollar Rally Faces a Test",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSm1jRUhjTHoxVVE5VU85QTRDcUt1cDhZbjdTdW1sQWs5U2J1ZDFRTXZONGVxbm1qdk1DN0VsM0NDc2loNC12OHk3cUc1RHkzOVR6WkFKR19MejJDaE5mc0t1ZTlGN3ZVbFp0THBRV0VUa2xXQUlneGZ3M3NOMElFTHZRanl0c21sREk2cnVBT3JXLW5EOGJld3NtOXZrNlZSLWd6RjNrOHJSSjRia3UyM1I0U3NKXzQwZkNfa2o3Q1Q2TFhhcXA4R19LMGFheUkzX0NUSm9mOS1fS0E?oc=5",
-   "date": "2026-12-30T16:20:41.000Z",
-   "source": "Benzinga",
+   "title": "Wall Street termine en baisse, mais la cybersécurité résiste",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXpxM21yWjlJd1FqbG1wblNXYlJSMjN3M1dEWGZHZjZ4SnRUUUZlbkJsdGxxRnllY1dVajR6blJHZFRnS3lLdHFkM3FPNVdUcUQ5bEJCNGxoQ1ZiUHcwUUtKcmxjMFgwRVl0UzJ2YXdKMVVPa2RGcWZaLU5VMlphNXB5dGRudDB1RVRDX3R2YmV1ZFhRd0R3SThJRWVROVJPT1FuUUxvNE9GNEpmZHNCclpYNkE4blJ3Y3JSeTZTODZ1aHVlSzNzbkhyZXg2TFJSQkhIQnJxY1YxUFR6UzRERGVxRXQ5RzR2QUJFVmtYaw?oc=5",
+   "date": "2026-12-30T21:27:00.000Z",
+   "source": "Bourse Direct",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXpxM21yWjlJd1FqbG1wblNXYlJSMjN3M1dEWGZHZjZ4SnRUUUZlbkJsdGxxRnllY1dVajR6blJHZFRnS3lLdHFkM3FPNVdUcUQ5bEJCNGxoQ1ZiUHcwUUtKcmxjMFgwRVl0UzJ2YXdKMVVPa2RGcWZaLU5VMlphNXB5dGRudDB1RVRDX3R2YmV1ZFhRd0R3SThJRWVROVJPT1FuUUxvNE9GNEpmZHNCclpYNkE4blJ3Y3",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Le compte rendu de la Fed montre que tous les responsables ont soutenu la hausse des taux en décembre",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc2N1Z0JGRi1WWXNjYkZfYzVPd0lNLVpVXzRldW1TUGlNSEhudmRsRDJwcmN4QTZzckRxbmtxWjN4eS1qYXpfVGotMnY5ZUNSSTFNVEN5cHpyWjRwV19XRXJRQi12dlUzbVpEanp1UU9zcVQwRmNKb1RDS3BtSjJteFROS3F1WEVSWmZJMW5mYlhqMF8ybzFERGtrRDBFZEYwS2ZpTXFEUzY0OFlrN2xfamhrN19IX1ZlVEU0dUt3ZU1za3lTclhFUFV3Vzg5QXB3M205ZERQQzFCeTB5YnBXcXNfNG1ucVVnLXNZajdyckg0QQ?oc=5",
+   "date": "2026-12-30T21:26:24.000Z",
+   "source": "Zonebourse Suisse",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc2N1Z0JGRi1WWXNjYkZfYzVPd0lNLVpVXzRldW1TUGlNSEhudmRsRDJwcmN4QTZzckRxbmtxWjN4eS1qYXpfVGotMnY5ZUNSSTFNVEN5cHpyWjRwV19XRXJRQi12dlUzbVpEanp1UU9zcVQwRmNKb1RDS3BtSjJteFROS3F1WEVSWmZJMW5mYlhqMF8ybzFERGtrRDBFZEYwS2ZpTXFEUzY0OFlrN2xfamhrN19IX1ZlVE",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "hausse des taux"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
+   "date": "2026-12-30T21:23:57.000Z",
+   "source": "Beinsure",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSm1jRUhjTHoxVVE5VU85QTRDcUt1cDhZbjdTdW1sQWs5U2J1ZDFRTXZONGVxbm1qdk1DN0VsM0NDc2loNC12OHk3cUc1RHkzOVR6WkFKR19MejJDaE5mc0t1ZTlGN3ZVbFp0THBRV0VUa2xXQUlneGZ3M3NOMElFTHZRanl0c21sREk2cnVBT3JXLW5EOGJld3NtOXZrNlZSLWd6RjNrOHJSSjRia3UyM1I0U3NKXzQwZk",
-   "score": -2,
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5\" target=\"_blank\">US stock mar",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Bank Of Montreal (BMO): Autocallable notes linked to S&P 500 futures index, 2032 maturity",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFVXZ2xHX3AtZVZxSnBLNHQ0YlBtdHlVeENvOUVmUlRQQUVpZkd0OVlmdF9ialRWbmx4MnA1Rncwd0tIR1JDZ3lvbXk1U2JqTlNvV2FNS2E4eXVrUnRVdHA4ck8wWnhYWVc4Qk93Y2lrUVRodHVDSXZoSl8zY1BwZFFYbw?oc=5",
+   "date": "2026-12-30T21:20:33.000Z",
+   "source": "Quantisnow",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxONFVXZ2xHX3AtZVZxSnBLNHQ0YlBtdHlVeENvOUVmUlRQQUVpZkd0OVlmdF9ialRWbmx4MnA1Rncwd0tIR1JDZ3lvbXk1U2JqTlNvV2FNS2E4eXVrUnRVdHA4ck8wWnhYWVc4Qk93Y2lrUVRodHVDSXZoSl8zY1BwZFFYbw?oc=5\" target=\"_blank\">Bank Of Montreal (BMO): Autocallable notes linked",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+   "date": "2026-12-30T21:20:00.000Z",
+   "source": "The Guardian",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5\" target=\"_blank\">Fed officials see furth",
+   "score": -4,
    "sentiment": "bear",
    "category": "Fed / taux",
    "hits": [
     "rate hikes",
-    "rally"
+    "concern"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmVGYzlNWWtqa3BuUXl5NlNBdjJpaUtUcE1CbE9ram5KUURQMVpnTWsyd3FBajllc3Jhd2xzazZ3NnNJZklDVjltekxmWVBOdlIzWkN6UGt0ZFBwZG92Vk10enNaUmg5ZVo2cDg5dmdkNjd2Unk3QnhleHQ1a0VwazNiRmRZd1ZrQVJBVGJfRENzYVBpRDFES2dFVGRvN1pRd1k2bVJnOE5NTXBsd2oydWxzMnVUSlY3bVVrT2hubE00RWNtbFRGWXJkcEh0OEtlcGp4QUZSQ2FBUTBBMzhqUDFwNFVrRXBCYUFSdUFlRQ?oc=5",
+   "date": "2026-12-30T21:19:20.000Z",
+   "source": "Idaho State Journal",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmVGYzlNWWtqa3BuUXl5NlNBdjJpaUtUcE1CbE9ram5KUURQMVpnTWsyd3FBajllc3Jhd2xzazZ3NnNJZklDVjltekxmWVBOdlIzWkN6UGt0ZFBwZG92Vk10enNaUmg5ZVo2cDg5dmdkNjd2Unk3QnhleHQ1a0VwazNiRmRZd1ZrQVJBVGJfRENzYVBpRDFES2dFVGRvN1pRd1k2bVJnOE5NTXBsd2oydWxzMnVUSlY3bV",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Tech",
+   "hits": [
+    "losses"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnFKX0lmRzBONTh3aTJNNW16d25HNElDdTFsQXNvd2ZNSlBMUk45b0U2QmpiWUEzcEJzZThaVGFqUGVvam1ST0VhM0hXamQtRU5xZ1B5eXRuYkpJdGtKdFVWeXlLOE54RzROMzhGQURLdHRhNEoxRGdMc3AzZERsSFFzLTlwb0tWdktXdFVpNGMzVk1kLVBpY3owZkFRZ2xWaVlCUWZSNHMwdC1nd3gw?oc=5",
+   "date": "2026-12-30T21:18:57.000Z",
+   "source": "Beinsure",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnFKX0lmRzBONTh3aTJNNW16d25HNElDdTFsQXNvd2ZNSlBMUk45b0U2QmpiWUEzcEJzZThaVGFqUGVvam1ST0VhM0hXamQtRU5xZ1B5eXRuYkpJdGtKdFVWeXlLOE54RzROMzhGQURLdHRhNEoxRGdMc3AzZERsSFFzLTlwb0tWdktXdFVpNGMzVk1kLVBpY3owZkFRZ2xWaVlCUWZSNHMwdC1nd3gw?oc=5\" target=",
+   "score": -4,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes",
+    "stalls"
+   ],
+   "strength": 0.8
+  },
+  {
+   "title": "Wall Street's S&P 500 2027 Targets Point to 8,700. What Could Derail Them?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHZPU01mTTN0bU9HQ1VDTE12OGl3S0QwZzE3LVFpQ2FFRk1Yc0xEOE12NTMzUTB2czg5WE9QS2ZxQjFUZGhOYXJCRC0yYVl1OWlVdHk5NzV3WDhtRzdHR0ZoTHBhNzBWUE1NZk5JSXNzbzdrbTZSRTVfRlBEbnpjV0V1WlRwVnRidU10ZzlZdVpLbUhlcGwtT2ZXM3k5NFVVVHB1TkExeHlGd2VUdWc?oc=5",
+   "date": "2026-12-30T21:18:14.000Z",
+   "source": "Benzinga",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHZPU01mTTN0bU9HQ1VDTE12OGl3S0QwZzE3LVFpQ2FFRk1Yc0xEOE12NTMzUTB2czg5WE9QS2ZxQjFUZGhOYXJCRC0yYVl1OWlVdHk5NzV3WDhtRzdHR0ZoTHBhNzBWUE1NZk5JSXNzbzdrbTZSRTVfRlBEbnpjV0V1WlRwVnRidU10ZzlZdVpLbUhlcGwtT2ZXM3k5NFVVVHB1TkExeHlGd2VUdWc?oc=5\" target=\"",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Fed Minutes Point to More, Possibly Faster Rate Hikes",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWFSMmFyS1Z1bU9VNFZYenFDX3B1TDBtRmdPeFJ3ekl0cGlXZ0haUHVUd05Kb1QtOGZWSWRNa1ZZamYxVXhhNDBvY1E5V2xDclBKZ09YQ3hLSVNYRTdWazFYTWxSb1V1dXRVTWFERzBIeTBsT3QzZndUa1BBS1UzTk0tcmVHMkV0QWIxc0s5a25UU2FvYVVLVA?oc=5",
+   "date": "2026-12-30T21:18:00.000Z",
+   "source": "Newser",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWFSMmFyS1Z1bU9VNFZYenFDX3B1TDBtRmdPeFJ3ekl0cGlXZ0haUHVUd05Kb1QtOGZWSWRNa1ZZamYxVXhhNDBvY1E5V2xDclBKZ09YQ3hLSVNYRTdWazFYTWxSb1V1dXRVTWFERzBIeTBsT3QzZndUa1BBS1UzTk0tcmVHMkV0QWIxc0s5a25UU2FvYVVLVA?oc=5\" target=\"_blank\">Fed Minutes Point to ",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "Bitcoin Little Changed After Fed Minutes Signal More Rate Hikes -- Update",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczl1Z01hM3pKNHRoc3ptazJneE8xM3ZxZW9RMWUxNWJfSGhYRkFJZ0VxVm03NE9CX0drVlN1cWtmRVFNSFk2bjV4U1NSNnliWjdncEJwM0ljeW9Cbjd4Umd1NFlZZ2lXZFdhSFZXLWpQSTN4d0lJZ3hPUmJmYU9LM3VjSUdQdnFPamZGNzRxVjh2U1JpTDMtd2FJdVdkcGNjcXZQSWVid1FDNXM?oc=5",
+   "date": "2026-12-30T21:17:53.000Z",
+   "source": "Moomoo",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczl1Z01hM3pKNHRoc3ptazJneE8xM3ZxZW9RMWUxNWJfSGhYRkFJZ0VxVm03NE9CX0drVlN1cWtmRVFNSFk2bjV4U1NSNnliWjdncEJwM0ljeW9Cbjd4Umd1NFlZZ2lXZFdhSFZXLWpQSTN4d0lJZ3hPUmJmYU9LM3VjSUdQdnFPamZGNzRxVjh2U1JpTDMtd2FJdVdkcGNjcXZQSWVid1FDNXM?oc=5\" target=\"_bla",
+   "score": -3,
+   "sentiment": "bear",
+   "category": "Fed / taux",
+   "hits": [
+    "rate hikes"
+   ],
+   "strength": 0.6
+  },
+  {
+   "title": "3 things to look out for on Thursday (SP500)",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhTVVTelNES3dBdjRsRExwVVFKOFRKQXd5TE1xZFo2ZmRBVkhaMzJydGFPNmRuYzRzczBuQWo3dTNpdEJlekQyQjQwaEN6bzV3QVRLRTNrZng2S0FxZGJ0bFlhNkVvSWo1Vk83bFVBNXZhbTdFaGRIR3hldUZtT2M?oc=5",
+   "date": "2026-12-30T21:17:17.000Z",
+   "source": "Seeking Alpha",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBhTVVTelNES3dBdjRsRExwVVFKOFRKQXd5TE1xZFo2ZmRBVkhaMzJydGFPNmRuYzRzczBuQWo3dTNpdEJlekQyQjQwaEN6bzV3QVRLRTNrZng2S0FxZGJ0bFlhNkVvSWo1Vk83bFVBNXZhbTdFaGRIR3hldUZtT2M?oc=5\" target=\"_blank\">3 things to look out for on Thursday (SP500)</a> <font c",
+   "score": 0,
+   "sentiment": "neutral",
+   "category": "Tech",
+   "hits": [],
+   "strength": 0
+  },
+  {
+   "title": "Wall Street recule sur fond d'inquiétudes liées à l'IA. Encore une fois",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWDVvdDBqRVdRYlp0T3NCQ3BrTG5zUzJCaVVUc052MVdyRkMzTk53ZW05VS1SYUl2TTRpSV9TWG53NUpVT2U0al9kd3RhYmg2VVRCanhUZDN1X1pidi04WFc2ZUxDb2xaSUljXzhsbk1hQXpXSmRaYVpLeEdtaFFWb1BJbGhLZlh6aElOYUM1bGxXVE8wZ3F5cWFEQTJMM093ZGdpUTNDa0d1VUlYQkhtdENocHl0MTVLNFRMQlJtQU1aZUFJS3l4YmFVNFE1dHJ2N0dZck14SFlwTm81Z0pCRGNR0gHnAUFVX3lxTE1tM3Z5dFE2RENOc1VQN2xtUkdpRzNZQ0FabnVHZDRXZ2Q4WGJxSk1uU1FaeEM4eGlmT0lJRjNRTk4yb1JNMDIwYk5pNk01aFJ6YVA2emgyYWZId3JaZ1lTZThyRS1Ea2g1Y0dzNnYwWlhjODBMTHZBZUc5RUZXVUxvSkFhMVpnMUstTnFvR1hFRktjS3I0ekpHZFRYVElzUmRrMGRGcXdMUUMySTBlbURidDJWdW5LTFM2Yy1sajM3OEhuQ05tNlJXbWQ3VldBSHdCbmQ5dEFpY3VUQjIxdXVpTE9OZk5hWQ?oc=5",
+   "date": "2026-12-30T21:16:48.000Z",
+   "source": "Boursorama",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWDVvdDBqRVdRYlp0T3NCQ3BrTG5zUzJCaVVUc052MVdyRkMzTk53ZW05VS1SYUl2TTRpSV9TWG53NUpVT2U0al9kd3RhYmg2VVRCanhUZDN1X1pidi04WFc2ZUxDb2xaSUljXzhsbk1hQXpXSmRaYVpLeEdtaFFWb1BJbGhLZlh6aElOYUM1bGxXVE8wZ3F5cWFEQTJMM093ZGdpUTNDa0d1VUlYQkhtdENocHl0MTVLNF",
+   "score": -2,
+   "sentiment": "bear",
+   "category": "Tech",
+   "hits": [
+    "recule",
+    "inquiétudes"
    ],
    "strength": 0.4
   },
   {
-   "title": "Uber, Lyft Suffer Worst Years Since 2022 as Rideshare Tides Turn",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/uber-lyft-suffer-worst-years-161938822.html?.tsrc=rss",
-   "date": "2026-12-30T16:19:38.000Z",
-   "source": "finance.yahoo.com",
+   "title": "SA analyst warns that Fed minutes signal a difficult 2027 ahead",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEFobGNCcWpXRlBaYWpzTHg3bzg0OXpsWWtkT2RGcTVtRmF0VmhlajRxbUlfOWZVRnVKdm5kRkJraUJ1ekw0N1NBd2dlSF92UUExSkFqemRLTFBfcHpsQi02RE4tNlcwWGFSOFVNUG1CTVlwV3BpY3ljVlgtU05PRUN3Z0VOdkRtczR5R2ZieC1YLTY2blB3OUY0QUdHME01VjJr?oc=5",
+   "date": "2026-12-30T21:13:54.000Z",
+   "source": "Seeking Alpha",
    "lang": "en",
-   "summary": "Investors are fleeing shares of Uber Technologies Inc. and Lyft Inc. amid intensifying concern that autonomous driving competitors will threaten incumbent ride-hailing services.",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Marché",
-   "hits": [
-    "concern"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "date": "2026-12-30T16:13:49.000Z",
-   "source": "Bloomberg.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5\" tar",
-   "score": -1,
-   "sentiment": "bear",
-   "category": "Fed / taux",
-   "hits": [
-    "climb",
-    "yields climb"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "date": "2026-12-30T16:13:43.000Z",
-   "source": "Reuters",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5\" target=\"_blank\">Global, Wall Street shares slip ahead of Federal ",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEFobGNCcWpXRlBaYWpzTHg3bzg0OXpsWWtkT2RGcTVtRmF0VmhlajRxbUlfOWZVRnVKdm5kRkJraUJ1ekw0N1NBd2dlSF92UUExSkFqemRLTFBfcHpsQi02RE4tNlcwWGFSOFVNUG1CTVlwV3BpY3ljVlgtU05PRUN3Z0VOdkRtczR5R2ZieC1YLTY2blB3OUY0QUdHME01VjJr?oc=5\" target=\"_blank\">SA anal",
    "score": 0,
    "sentiment": "neutral",
    "category": "Fed / taux",
@@ -571,506 +1062,59 @@
    "strength": 0
   },
   {
-   "title": "Les marchés mondiaux et Wall Street reculent avant la publication du compte rendu de la Réserve fédérale",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM0h1cjJHeUFvY1R1MTNJaVJPMEx6RTlraW9KYW9hLUI5OHhuWkNoVmczM21pbWcwNlFNRlBHSW1wNWp1aEJZSXJpNFRwV3I5Y0NlZXVSaS1EaHZDR1pQMTRfbFctTzF4VWZDUnZfbmZSb2tsTGU1andNM0U3NnlBQUJwaFBtd001VDV5WXZ1SGI4dDdNWEhfakxzNllqUEJ1Q2hQOEtMUk92dG9UR0lEMWg1Nm5ZcXNaRTYzVWlfcV84WnFxTmFqVFhmMURyWEc1VTJqNlZYcXdUUlpGSFd2VGpxODBCTkNOUkxDZ0V4bFY4dw?oc=5",
-   "date": "2026-12-30T16:13:19.000Z",
-   "source": "Zonebourse Suisse",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM0h1cjJHeUFvY1R1MTNJaVJPMEx6RTlraW9KYW9hLUI5OHhuWkNoVmczM21pbWcwNlFNRlBHSW1wNWp1aEJZSXJpNFRwV3I5Y0NlZXVSaS1EaHZDR1pQMTRfbFctTzF4VWZDUnZfbmZSb2tsTGU1andNM0U3NnlBQUJwaFBtd001VDV5WXZ1SGI4dDdNWEhfakxzNllqUEJ1Q2hQOEtMUk92dG9UR0lEMWg1Nm5ZcXNaRT",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Les Bourses mondiales et Wall Street reculent avant le compte rendu de la Réserve fédérale",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOFgwckcwT29mdW1RZXJIYzN2QzUzV1RNTkY3dEpOblA0YThaTXExTkd2MjM5TmhhNG9IcFNFekRxWUFOcHdraV9UWVZfbWJ6R0NwS3dBWDNudEhtMzdnZXJvT2JlcVdJZVZmZHczMkJhQkVGMHp6dm1NQkJGS3pMSm1BZGdiYWt1ZDB5US1oMVNPaVVKTGw2YzRKcFhteFFwNk5Ec1ljdXRON1UxUUQ4cXhrbWRSckpZcGVpOF9HWC1PckZ5cVdFaEdxeGlXOEE0dFFCekhsbGFNUmhWZGNhc0tjMGsxN1NIWGVDMWRzXzJqSndWUUJ6VGtpVUHSAYICQVVfeXFMT3FzODljdXJxeUtreWE3Vy1waFBYQXlXczd0TVFzb3paLU82cVhtbWpXdzhlZm1VcTk1emlVazBDUGZ1MGRxVmFoc3cwUmtmaHVFeTNweW5LdF9QOW5GcHFMSk9ReFV1RDRDOVI0ZV9pdXZCSV9QSzktUzRDdi1zTnZfQjF1N29iTXZaWHE2Q1ZWTHhmb1ZHSElOaTFuMXd6LVhzYUtpT1lyN3ZiX0g1c0tCbm1WcUlJWHY5MjNlck5RZUVoOXNqM3ZkYV9aTDE3SzVTTmNick9KX1hwTEw4VWlndGdHeTEzN2JTb1gzUWpXZzFZUVZPMjJCeTNaWF9JazB3?oc=5",
-   "date": "2026-12-30T16:12:47.000Z",
-   "source": "Boursorama",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOFgwckcwT29mdW1RZXJIYzN2QzUzV1RNTkY3dEpOblA0YThaTXExTkd2MjM5TmhhNG9IcFNFekRxWUFOcHdraV9UWVZfbWJ6R0NwS3dBWDNudEhtMzdnZXJvT2JlcVdJZVZmZHczMkJhQkVGMHp6dm1NQkJGS3pMSm1BZGdiYWt1ZDB5US1oMVNPaVVKTGw2YzRKcFhteFFwNk5Ec1ljdXRON1UxUUQ4cXhrbWRSckpZcG",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Okta Stock Is Having the Best Year in Its History, Up 180%",
-   "link": "https://247wallst.com/investing/2026/12/30/okta-stock-is-having-the-best-year-in-its-history-up-180/?.tsrc=rss",
-   "date": "2026-12-30T16:12:19.000Z",
-   "source": "finance.yahoo.com",
+   "title": "Australian Stock Market Today: ASX 200 Futures Ease On Higher For Longer Rate Fears",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkJTNDJ0czFhbmpCRS1BNUdzMXdBZGt1dV9uLWIzdVNkWTVxWDBqWTU2Z1oyUGxHeXk4ZURZOE5zLVQyODdURDhxdU5VdU1Zd1NxTmZ1cTBvcG1rTWhJTklwbmV5ZDVpMFhFamZRRkpmeHJraFJFQ1FueHNFVUtiMEdCTC1UVy05Tnhzb185dThTZkdaS3RIdVJEME14UE5GMTVsLUh2OTB2MnphVzNYWjBDWkhnaVJoeWVFZnp5TXJoQkRDUFJORDVDQzdGVUZ50gHWAUFVX3lxTE5xZF9GVXhDR1lwRHRjNTNvOFR4eG9CNGQtVnZOeVZndUZ2eE5hTFZ3Zm9ldUFtWVpJN3k5RC1oTjJZREZCTi1vUUs0TFloOEwyc1l3QlhFT1NRZXNOSExGeV9qVHcxS2xYTWpZUkp2MzQ2M3BRVWpDZmZ0R2xsX19lY3BjOGgtWHB5c2dKaVJva1J0bEw5d0h2cy13N3MyZUpKSTlodVg3eFVWZ3d1bWNHcF90Z2V3ajhvSGtpUmlZVXVWRkx1MGVvMEg3YU9QUE9fdlpTcnc?oc=5",
+   "date": "2026-12-30T21:11:23.000Z",
+   "source": "Simply Wall St",
    "lang": "en",
-   "summary": "A Google breach and a state-level cyberattack sent Okta soaring to a four-year high, yet the company itself said nothing and its growth is slowing. Is the market pricing in a boom that the guidance does not show?",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Résultats",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "ETF SPY : ce fonds indiciel S&P 500 est-il intéressant en 2027 ?",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmpUOTNlM2EtVDBVWlpqVzF1T0FoTU5jUkl6NkxsRUZ4bDVKQWFOYVhkZWppLWF5WUgxU2tHSGhENHJROGJBeFd5Q0hVR0ZwLS1ObDlLekVULWh1MENRWEpaMnB5Q2w2aU13WFY2YWNfaDg2VmpPenhtWG8tU1RJSXdHbVJsYWs1b3dzbmhhN3lxbFJha0tSY1Fva3JKdERScVRCWk9zZ20zeXM?oc=5",
-   "date": "2026-12-30T16:11:00.000Z",
-   "source": "Invezz",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmpUOTNlM2EtVDBVWlpqVzF1T0FoTU5jUkl6NkxsRUZ4bDVKQWFOYVhkZWppLWF5WUgxU2tHSGhENHJROGJBeFd5Q0hVR0ZwLS1ObDlLekVULWh1MENRWEpaMnB5Q2w2aU13WFY2YWNfaDg2VmpPenhtWG8tU1RJSXdHbVJsYWs1b3dzbmhhN3lxbFJha0tSY1Fva3JKdERScVRCWk9zZ20zeXM?oc=5\" target=\"_bla",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Voya Investment : le S&P 500 à 8 000 en 2027 ? En savoir plus",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVhsUHYxYWE3WjVDNDRHNUJGejdjSEhIRUJtbUZNNDVBaURfNmpZNWVJNWkyZWloblhITllQcmxKWnhWcG1USkJPanRfcnFuQ1VVNjMwRk5RT2cwMUo0aFhIN1BWQl91SWVkWkJSZkp1UldfWkhZRXR6cE5qcUs0dm9RbEdDNmwwY2pGTU92SDRPR1VuNDRUN0JHakk5cWo4b2gwWG1nbm95NVE?oc=5",
-   "date": "2026-12-30T16:10:00.000Z",
-   "source": "Invezz",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQVhsUHYxYWE3WjVDNDRHNUJGejdjSEhIRUJtbUZNNDVBaURfNmpZNWVJNWkyZWloblhITllQcmxKWnhWcG1USkJPanRfcnFuQ1VVNjMwRk5RT2cwMUo0aFhIN1BWQl91SWVkWkJSZkp1UldfWkhZRXR6cE5qcUs0dm9RbEdDNmwwY2pGTU92SDRPR1VuNDRUN0JHakk5cWo4b2gwWG1nbm95NVE?oc=5\" target=\"_bla",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Voya Investment sees S&P 500 hitting 8,000 in 2027: find out more",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTBqSV90V29KZDVzaFJodGJ5aFdIU1E3dDNmdmJEMlV0dlJJd1d2YS1JLVZRdUNBUWdfWXk0YXB4akNGT09OaDFvRWdSUEJzYVdOaHc1YWpRSHhzT01zZnlUM2NoaGExdDQ3c3F4V25EaWxxT0RSUWpvQVlEdl9QbDc3Z3Rnd1hHVG5mcjFSdnlpWjkxRzUwaDM4VGR2bmFWRzJPcU9JSE43bndyRkNjWVhCLUdqYk02aERkRXRR?oc=5",
-   "date": "2026-12-30T16:09:19.000Z",
-   "source": "TradingView",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTBqSV90V29KZDVzaFJodGJ5aFdIU1E3dDNmdmJEMlV0dlJJd1d2YS1JLVZRdUNBUWdfWXk0YXB4akNGT09OaDFvRWdSUEJzYVdOaHc1YWpRSHhzT01zZnlUM2NoaGExdDQ3c3F4V25EaWxxT0RSUWpvQVlEdl9QbDc3Z3Rnd1hHVG5mcjFSdnlpWjkxRzUwaDM4VGR2bmFWRzJPcU9JSE43bndyRkNjWVhCLUdqYk02aE",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street sous pression avant les minutes de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPT1hGZkJFcGhQQ3JuSm01ODJrVnlBVkEzMk1vZjI3VUN4aVNjNUlSX1JONGFENkJaWGg0M0k5SHlrWUFoTE9ZbzlTQzA0c2U4ams2RkFjSjNGWjJFdUdsZ3puSks5RVl1MnZGS01EZzlSLWVnazgyT0hkNGtjTFpJZmZLbFRscjkteFZ3cnNJYXhrNTUtbGZTU2Y5ZnExbGl0UENVVzNmZUdqQWU2eUlvdGZZTFpYUjJYaG53UF9kVUxuRkxzTkg1by1KVFZtSHppWHM5QmttQXlMZGZkWXRJamtBNTA4bURHVlRtT0otbU9GM0swMkVUWi11M1F0N1ZkX3B0eldIaE5EU25CVl9NMThJQzE?oc=5",
-   "date": "2026-12-30T16:09:00.000Z",
-   "source": "Bourse Direct",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxPT1hGZkJFcGhQQ3JuSm01ODJrVnlBVkEzMk1vZjI3VUN4aVNjNUlSX1JONGFENkJaWGg0M0k5SHlrWUFoTE9ZbzlTQzA0c2U4ams2RkFjSjNGWjJFdUdsZ3puSks5RVl1MnZGS01EZzlSLWVnazgyT0hkNGtjTFpJZmZLbFRscjkteFZ3cnNJYXhrNTUtbGZTU2Y5ZnExbGl0UENVVzNmZUdqQWU2eUlvdGZZTFpYUjJYaG",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "DJCO Incurs a Loss in Fiscal 2026 as Consulting Revenues Weaken",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/djco-incurs-loss-fiscal-2026-160900274.html?.tsrc=rss",
-   "date": "2026-12-30T16:09:00.000Z",
-   "source": "finance.yahoo.com",
-   "lang": "en",
-   "summary": "Daily Journal's fiscal 2026 loss per share hurt by consulting weakness, rising operating costs and investment losses, while higher licensing and public service fees support revenue growth.",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Résultats",
-   "hits": [
-    "rising",
-    "losses"
-   ],
-   "strength": 0
-  },
-  {
-   "title": "Les bourses en direct | L’Europe termine sa dernière séance complète en positif, Wall Street évolue dans le rouge",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN3dMQVBIY0FEc3haUzgyY2tkaFBqZG43M0E1cURmY3RmeV9iOGd6SmJRQXdrUTJLQUxlZWdqM1d3Nll2amVZLU9fM0wtR0QxUF9uVU0zRWdoMWdpTS11LTNJYXZfaGJFNkdDQURSd0Q0LVVLTXZfaXd5dTRUR29yclZjZmhObnlUMkxFX0N6NkpUZVZXZno5MUFrLU92VUN6NUxGUndIRWt0SHNZUEkydDF6bGdid3FKMWp0WDhVemV3Y2VWcTR2MG10R08zNGh1Q0tJcWtnY0c1a2Y0UGhad0Z4azBqSE5LeVE?oc=5",
-   "date": "2026-12-30T16:08:09.000Z",
-   "source": "L'Echo",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN3dMQVBIY0FEc3haUzgyY2tkaFBqZG43M0E1cURmY3RmeV9iOGd6SmJRQXdrUTJLQUxlZWdqM1d3Nll2amVZLU9fM0wtR0QxUF9uVU0zRWdoMWdpTS11LTNJYXZfaGJFNkdDQURSd0Q0LVVLTXZfaXd5dTRUR29yclZjZmhObnlUMkxFX0N6NkpUZVZXZno5MUFrLU92VUN6NUxGUndIRWt0SHNZUEkydDF6bGdid3FKMW",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street Slips as Fed Minutes Loom Amid Market Pressure",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
-   "date": "2026-12-30T16:05:01.000Z",
-   "source": "Eurasia Business News",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "The S&P 500 just flashed a dreaded ‘death cross’ signal. Here’s what that means.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3Vjb0EwcVpBMVBHVUlkZnMwUXJDRmYwREhoZDhBMkUzejVpRFNGMkJRVFcxaDBPSFVJMVo5Qjl1VHRUYVpQLW82Q0VxeEJwOEhxNFVUZ2luZkYtRmlHNVR0NmsyZHdZbXlHNVlUSUd6bjJDZU5SN2xfanJIcGtNaGNsZWI4dUV2MEl1YVNlQnpZYURIMFhLSE5acw?oc=5",
-   "date": "2026-12-30T16:04:00.000Z",
-   "source": "Business Insider",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3Vjb0EwcVpBMVBHVUlkZnMwUXJDRmYwREhoZDhBMkUzejVpRFNGMkJRVFcxaDBPSFVJMVo5Qjl1VHRUYVpQLW82Q0VxeEJwOEhxNFVUZ2luZkYtRmlHNVR0NmsyZHdZbXlHNVlUSUd6bjJDZU5SN2xfanJIcGtNaGNsZWI4dUV2MEl1YVNlQnpZYURIMFhLSE5acw?oc=5\" target=\"_blank\">The S&P 500 just ",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5",
-   "date": "2026-12-30T16:03:00.000Z",
-   "source": "Barron's",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5\" target=\"_blank\">Amazon Stock Looks Set to Soar in 2027. How ",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Résultats",
-   "hits": [
-    "soar"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "S&P 500 Holds Steady As Tech Stocks Recover",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmUWt0ZzFsMmZtM25iOTBaWUVYWTdZTElMWWNXUVh1NnV0WldMY21PeHlhT2UxRUF0UTYtc180U2JaTVk5eTB5RVR0NHc3UklPd0k0OVowS0ZnMW5USVlJclVjVUlpWDY3cWdpbWhfamJkdVVjVURqbGc1MA?oc=5",
-   "date": "2026-12-30T16:00:00.000Z",
-   "source": "Finimize",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBmUWt0ZzFsMmZtM25iOTBaWUVYWTdZTElMWWNXUVh1NnV0WldMY21PeHlhT2UxRUF0UTYtc180U2JaTVk5eTB5RVR0NHc3UklPd0k0OVowS0ZnMW5USVlJclVjVUlpWDY3cWdpbWhfamJkdVVjVURqbGc1MA?oc=5\" target=\"_blank\">S&P 500 Holds Steady As Tech Stocks Recover</a> <font color=\"",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street se retourne dans le rouge pour son avant-dernière séance de 2026...",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWFRSDBtS2hVdGtXcHdvRVRLQzc2a1Q2eW1VQ1hLTDloMWpqenRmVFBzUVZWTDhpNk9URkJJMjVaVGtPN3FzdjhnclpYRGtIRl9FTHpMM2Rlc2VtcjdBdzdVMzZKdWhiS3l5anJ0ZVBoS1E1U2RGcTE5RmkxaFMyREpNNXBLYXk3NHctTDBoYUxaYTVhakdJdUdhQ29Od2VqeE9Oc3BwRThDbkE2V1NkVmJEMjc5RmNNNDFobDJn0gHDAUFVX3lxTE82UVpJVENrOWFkaGotUmtMZ3dGYmJoWTFaaEVOQW0zMm5nYTFrdUdtYjY5MG5vZDhZS0hqSC1Gak1Jcm9UeHJveGhKX3ZQOTFPc3dDRFFKYVY4ZmVtaTNCME4walBubTVyNVVKNkxTNC0yLTl5YlU0TFgtS2JkNmFZaUtDN2h4OUgzYzZid3BNRmhJQlhScUNpMmk2YWdKMTVVa09BZ2sya05pUThiZ180bzBXa09ldVdHRUlkUFI0S3RtNA?oc=5",
-   "date": "2026-12-30T16:00:00.000Z",
-   "source": "Fortuneo",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWFRSDBtS2hVdGtXcHdvRVRLQzc2a1Q2eW1VQ1hLTDloMWpqenRmVFBzUVZWTDhpNk9URkJJMjVaVGtPN3FzdjhnclpYRGtIRl9FTHpMM2Rlc2VtcjdBdzdVMzZKdWhiS3l5anJ0ZVBoS1E1U2RGcTE5RmkxaFMyREpNNXBLYXk3NHctTDBoYUxaYTVhakdJdUdhQ29Od2VqeE9Oc3BwRThDbkE2V1NkVmJEMjc5RmNNND",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall St muted as megacaps, chips seesaw ahead of Fed minutes",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "date": "2026-12-30T15:54:07.000Z",
-   "source": "Reuters",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5\" targe",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street en demi-teinte, les mégacapitalisations et les valeurs des semi-conducteurs évoluant en ordre dispersé avant le compte rendu de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLWtrdXZDRU9SbE1IOU1qcVRQVFE4X1pfSVhraDdhQUt3X2NDMjBGd3I1Y21DVFUwN1BER2MzUWlHNTBOWXp5LVRHQU1WcFQzcEp4Qk14QlpDcHZFVG1UQzJ0WW9wUzRva295RWFPcmlPWVpmLTJscWhEYWNFRmxBTk9GYjhCTlpDNkFGUzhQYTRFS1BoOW12XzVuOE1jc0JfRi1WT3N3T1QxTDI2SHE1NjN0REJSOXduUVdJc09fNGpkRzk5VElpcUgyX1hSSzlLSDIzelpBQmljMDVOVVV4WFVSTHRQaE5LbE00WEFfQQ?oc=5",
-   "date": "2026-12-30T15:53:14.000Z",
-   "source": "Zonebourse Suisse",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLWtrdXZDRU9SbE1IOU1qcVRQVFE4X1pfSVhraDdhQUt3X2NDMjBGd3I1Y21DVFUwN1BER2MzUWlHNTBOWXp5LVRHQU1WcFQzcEp4Qk14QlpDcHZFVG1UQzJ0WW9wUzRva295RWFPcmlPWVpmLTJscWhEYWNFRmxBTk9GYjhCTlpDNkFGUzhQYTRFS1BoOW12XzVuOE1jc0JfRi1WT3N3T1QxTDI2SHE1NjN0REJSOXduUV",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street reste hésitante alors que les mégacapitalisations et le secteur des semi-conducteurs fluctuent",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOV9qN1hIZHNaMWdyTHk4TmtRZXJHR1F5THV4MV9NWUFpcHdFUVpjakpuSVNlc0JJbE5veXB6Q3g0ZE11dkVxcmJvcTVta2dxbEpReWE1eENhOUFFS3UwQmpoRHZpWnZ6QUpGM1BOcXFwZHRmNzJPaVZGVVQ3YzJQUmtaRXUyQi1Gd3RlTnhJU05rd3VRa2tSTlZyWmNLM2ZKU3ZycVl0cXNYdW0za0w5VmYwclpnalBCaDROZTdZZFlUWmtOQmxmSmZITzdWQmVCX1NFTXVFVzhLM2VrOE5DcU9ybm56aTRWOWc0V1lPUFdEeEpNdmRJRlVuUkltU0dwdVVWSjU5VUZrd2x3Y0RiaVZ30gGXAkFVX3lxTE5FUXB1UDRPZ0dyMFJua2QwamdabGJHWU44LTZnTGJVbUhFeEtrdDJjX01pUW9hQkpaTWpsbndzblNhQ1BjajZ1Umd5aWdEbXd5ek9LZTM5cUwtM3poZ2NhejhZdkM5WDB2X0Q3RGIxTjFfc3B3cTZiellGbW0xc0tZZ2F5RWtlNkc3Vlp3VngtdXJ3VDdhS0ZHdUV4NkFvbUphQ1MxczFJUjIyV0tlM3VfMV9Kb1RIRzY4LW5MQU5GQ1VnZ3IxcFl5dWpNTHJoQkpxZkFGXzRySlVyTGNNRXJEd2xtU0QzbFgxbGgtaWhuVzAxUy1IZ3ZYaG1qSGZrZGJqSkNleWR2V003Z2pKOFdLd3RkUEhEbw?oc=5",
-   "date": "2026-12-30T15:53:00.000Z",
-   "source": "Boursorama",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxPOV9qN1hIZHNaMWdyTHk4TmtRZXJHR1F5THV4MV9NWUFpcHdFUVpjakpuSVNlc0JJbE5veXB6Q3g0ZE11dkVxcmJvcTVta2dxbEpReWE1eENhOUFFS3UwQmpoRHZpWnZ6QUpGM1BOcXFwZHRmNzJPaVZGVVQ3YzJQUmtaRXUyQi1Gd3RlTnhJU05rd3VRa2tSTlZyWmNLM2ZKU3ZycVl0cXNYdW0za0w5VmYwclpnalBCaD",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm45dWU1MXo3UGlheVplUU04X3F0QnMyLThCUGpFWnk4Szg5YXhodllySXVsLVlKUzV2dnZDV2MzYmoybWpORDJmOGdfZUZZbDBSc0hvekhSTFNyblR4M01ZZUQwX2xQVzlQOE5uX2k3VlV5SUJBckJhQUpwQ2l6ZFNYaQ?oc=5",
-   "date": "2026-12-30T15:49:29.000Z",
-   "source": "Stocktwits",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAJBVV95cUxNcHk4elRDaDlyMmlOOG5lOU5QSWRyWEZDWXNXOVNOanpYd0V2VEZLaUJ1eU41ZkZTdEg0Q0ZRUXhEMGgwNk5wbG9kZ2VNS21HNktvWVI0Ny1EbzZlemlXM0E4M240TDJBSzI1b2lrczVLaE1hLXMtS3dKZjI3SXgwVGFSeUkzUFNKdWRFTkxFanoxS0hLdHoxZE82NjlPRHNiZjZWMFBqU3hTNVdBVXhSdlZLLU1Tc1lyZm",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Goldman Sachs ETF Trust Goldman Sachs S&P 500 Premium Income ETF (GPIX) ETF Price and Holdings",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWQ3blF4cFhSeWJnWnhySU40bS1QQ1c3a2pGTTNZNXdhMm5fZ1lHaFA0ZDlReWxHTWlBWjRWeThBWlpKb3RJalEtVUhaVnpZLWlLZGE3V3kxUDB3NWczVllMeGJhSl9sVGVVV3hGck5jRmdPdUFXWHpFOG0xVmpkZThkdTloVGZ5VDlJWVNENElVd2JkV2tULTN0TWpoZw?oc=5",
-   "date": "2026-12-30T15:41:01.000Z",
-   "source": "Business Insider",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPLWQ3blF4cFhSeWJnWnhySU40bS1QQ1c3a2pGTTNZNXdhMm5fZ1lHaFA0ZDlReWxHTWlBWjRWeThBWlpKb3RJalEtVUhaVnpZLWlLZGE3V3kxUDB3NWczVllMeGJhSl9sVGVVV3hGck5jRmdPdUFXWHpFOG0xVmpkZThkdTloVGZ5VDlJWVNENElVd2JkV2tULTN0TWpoZw?oc=5\" target=\"_blank\">Goldman Sachs",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Wall Street ouvre sans élan à l’approche du Nouvel an",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdk5hRkZtSlFKZUYwN09leUdDTE9xVXdUeENKOF9DczlVWC1qbHg1d3ZWejd6cHo5eDZ4OGItSkZ5amZfQ1h1M3hsVEhLcDZIb1E1eTNWUTJrVXFoZHk2TEs2Zzk4ajhvWDRzOWY3N0VDWEtkdjl6VWZkLS1CWVNMR0QwTUNOVFQ4N1NJ?oc=5",
-   "date": "2026-12-30T15:37:00.000Z",
-   "source": "agefi.com",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdk5hRkZtSlFKZUYwN09leUdDTE9xVXdUeENKOF9DczlVWC1qbHg1d3ZWejd6cHo5eDZ4OGItSkZ5amZfQ1h1M3hsVEhLcDZIb1E1eTNWUTJrVXFoZHk2TEs2Zzk4ajhvWDRzOWY3N0VDWEtkdjl6VWZkLS1CWVNMR0QwTUNOVFQ4N1NJ?oc=5\" target=\"_blank\">Wall Street ouvre sans élan à l’approch",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
-   "date": "2026-12-30T15:36:20.000Z",
-   "source": "International Business Times UK",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5\" target=\"_blank\">Paul Krugman Says Markets See Trump as an 'Impote",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Sandisk Was the Second-Best S&P 500 Performer in 2026. Can It Be the Best in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnN6VzNOUFNPT0RYQW9KRzNEWVJ6ZEtLeTNqbzNsOHlMendEajRfaGt3dHNGeU1OQlJPeDAyUkhNbnh5TE10TVFPYUtHWUVobnpCelpuTGpUbGFKbm41M0xNcHdSOVJfMHdnSXE3X0Y2Y1NHWVYxWGtaSVNZMlVmSjNPZktQbzYyc0trOUxVMWdMRTlDU3VHUlNGTFJ0UQ?oc=5",
-   "date": "2026-12-30T15:36:00.000Z",
-   "source": "Nasdaq",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOWnN6VzNOUFNPT0RYQW9KRzNEWVJ6ZEtLeTNqbzNsOHlMendEajRfaGt3dHNGeU1OQlJPeDAyUkhNbnh5TE10TVFPYUtHWUVobnpCelpuTGpUbGFKbm41M0xNcHdSOVJfMHdnSXE3X0Y2Y1NHWVYxWGtaSVNZMlVmSjNPZktQbzYyc0trOUxVMWdMRTlDU3VHUlNGTFJ0UQ?oc=5\" target=\"_blank\">Sandisk Was t",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "S&P 500 Gap-Down Stocks: Session Movers Including SKYD, ULTA, LRCX",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0NSek5pRzJNZ0JQM2F4ZHREV2tjZmF2ZjVkUU52VFNxYlQ2MnlnblpXcERTS3pEYVhBdWZ0NjA4eVBTQ0Vpdy0zLW5MeExMMTZwM0g1U1NPVjVCalMtVmRkUW10XzM0aTVueGItRmRYZWtkVV83emh0MmNKb2syUkFVWmowU0pMSWZYUjVXejh0N0dmWHB3MnZOT05aTXc5T1RrUXI4RG8tM21iZS1RRS1n?oc=5",
-   "date": "2026-12-30T15:35:54.000Z",
-   "source": "ChartMill",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0NSek5pRzJNZ0JQM2F4ZHREV2tjZmF2ZjVkUU52VFNxYlQ2MnlnblpXcERTS3pEYVhBdWZ0NjA4eVBTQ0Vpdy0zLW5MeExMMTZwM0g1U1NPVjVCalMtVmRkUW10XzM0aTVueGItRmRYZWtkVV83emh0MmNKb2syUkFVWmowU0pMSWZYUjVXejh0N0dmWHB3MnZOT05aTXc5T1RrUXI4RG8tM21iZS1RRS1n?oc=5\" tar",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuRnNVelR1LWFUa1lEbkZCUDJnSVZCWFF2OE9WQWNYS29odmU0VjQtS1E0VC1fQ283eHlnVVJ1NlpBWURXU0xNY0NyXzFvUHNiZ1dOUFBsNUFzNkhUNHdFRGFjS1lQT3VEcEdqV2E5QS1lc1k2US04?oc=5",
-   "date": "2026-12-30T15:35:36.000Z",
-   "source": "CNBC",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBuRnNVelR1LWFUa1lEbkZCUDJnSVZCWFF2OE9WQWNYS29odmU0VjQtS1E0VC1fQ283eHlnVVJ1NlpBWURXU0xNY0NyXzFvUHNiZ1dOUFBsNUFzNkhUNHdFRGFjS1lQT3VEcEdqV2E5QS1lc1k2US04?oc=5\" target=\"_blank\">Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall St",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkJTNDJ0czFhbmpCRS1BNUdzMXdBZGt1dV9uLWIzdVNkWTVxWDBqWTU2Z1oyUGxHeXk4ZURZOE5zLVQyODdURDhxdU5VdU1Zd1NxTmZ1cTBvcG1rTWhJTklwbmV5ZDVpMFhFamZRRkpmeHJraFJFQ1FueHNFVUtiMEdCTC1UVy05Tnhzb185dThTZkdaS3RIdVJEME14UE5GMTVsLUh2OTB2MnphVzNYWjBDWkhnaVJoeW",
    "score": -3,
    "sentiment": "bear",
    "category": "Fed / taux",
    "hits": [
-    "hawkish"
+    "higher for longer",
+    "higher",
+    "fears"
    ],
    "strength": 0.6
   },
   {
-   "title": "Opinion: “Don’t Hesitate. It’s Go Time,” per Morgan Stanley’s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaEh4NE40RVBzUGt6SC1jVE9FUGc4YlgwYjd3eU56VWVkZ3dxTzU1UnhsbktaNHNzYUxpaU9hM003anJ1dVVCZWNoeFVhRG1oOXlVYWZQU0xZUHF1anBrNzExVnZYS1d3Q1VTRU9XVjgwSzdvU0xMLVNXVnlwU1NMbVhCNFhZZXhuMkJyZUZ6YWladVlJRTM0cDFTX2JvSnQ2cVI4QVFMNnJ1RnZTOEp1cnM2ZER4aE1BMmczaTcxT0VESl9qN0QxcU1JZ2p2REU?oc=5",
-   "date": "2026-12-30T15:28:46.000Z",
-   "source": "TIKR.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNaEh4NE40RVBzUGt6SC1jVE9FUGc4YlgwYjd3eU56VWVkZ3dxTzU1UnhsbktaNHNzYUxpaU9hM003anJ1dVVCZWNoeFVhRG1oOXlVYWZQU0xZUHF1anBrNzExVnZYS1d3Q1VTRU9XVjgwSzdvU0xMLVNXVnlwU1NMbVhCNFhZZXhuMkJyZUZ6YWladVlJRTM0cDFTX2JvSnQ2cVI4QVFMNnJ1RnZTOEp1cnM2ZER4aE1BMm",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "date": "2026-12-30T15:28:04.000Z",
-   "source": "Reuters",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5\" target=\"_blank\">Gold ",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Trump Refused to Sign the Chip Bill—Why That Quiet Move Has Me Buying ASML Now",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPczJxbVM4empVVkhIb2Q3SWFYemQxX2tad0owTFdHMWthRl9OZXY2MU5vbTQwVFhvR3JPcUVCTmIwWVF5N0ZXa2IzcVZsWjNFTE54bXhkODBIYWlxZll2bWFlNEY5Skw3bnlOMWt6UTVpdnpnYk9rOGUxcG84S1Z3b2N4UXI5R00yUnpuNlBqLVg1Q2pKSHBEZVd6NDVKSWF4Z0Qyb201YVdHd1NBYUF3Y1VTd0pqOU1nUndNUHpJWk91bENwOGNaNU5oTzEtVFlNREcxR2RVR1I2VjdJUm1peTAzOTdpekRjc0w2eW9B?oc=5",
-   "date": "2026-12-30T15:27:00.000Z",
-   "source": "24/7 Wall St.",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPczJxbVM4empVVkhIb2Q3SWFYemQxX2tad0owTFdHMWthRl9OZXY2MU5vbTQwVFhvR3JPcUVCTmIwWVF5N0ZXa2IzcVZsWjNFTE54bXhkODBIYWlxZll2bWFlNEY5Skw3bnlOMWt6UTVpdnpnYk9rOGUxcG84S1Z3b2N4UXI5R00yUnpuNlBqLVg1Q2pKSHBEZVd6NDVKSWF4Z0Qyb201YVdHd1NBYUF3Y1VTd0pqOU1nUn",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Santa Rally Meets S&P 500 Death Cross for the First Time Ever: Here's What Could Happen Next",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjc2ZjN1ZnBhNEFYdGlVanpHOHhadUJyUTloVVpKREFxeGZva0l2eGxNUmtPSjJwTzFNSngzUVJkTWJzZDRYZlBrSV84SWZVS0pQbFRrby1ZdHFiYzU4eXdVTzJEZFB0LTJudmRPQ2IyOHFNS3Fud2QzNV96Z1RYNW95b1RuRmNxZkRzdlFqTjl4aXg3cU9DdUR1ZG1yR1R6emxCTEJBT0M4c1Bhd2tFUldmNGFJUkNBMjh4RWhpd3phOE1zdDNCbzVRZENRVGY3dllKZWczcGliYV83UVE0RHZWX2k?oc=5",
-   "date": "2026-12-30T15:26:54.000Z",
-   "source": "TradingView",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjc2ZjN1ZnBhNEFYdGlVanpHOHhadUJyUTloVVpKREFxeGZva0l2eGxNUmtPSjJwTzFNSngzUVJkTWJzZDRYZlBrSV84SWZVS0pQbFRrby1ZdHFiYzU4eXdVTzJEZFB0LTJudmRPQ2IyOHFNS3Fud2QzNV96Z1RYNW95b1RuRmNxZkRzdlFqTjl4aXg3cU9DdUR1ZG1yR1R6emxCTEJBT0M4c1Bhd2tFUldmNGFJUkNBMj",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "rally"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Santa Rally Hits S&P 500 Death Cross: What Happens Next? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGJtVWpyN1IxZXZid2hzZC1CYlktblNEdG9lcS11eC1NYUpPcFlFb20zemJvb1BGUFFuNmJmZUQ0YjVBUUlLYnBuZWxoV090RFB3MFU5ZEl3eE5iUFV4Z0V1eFF0cEdzcm9EajhTd29MdnBjU0Q2S1gtU2tzbXJwYU5EQ0JPNGdXekV0eUpjYV95ZDZGbV9ZNlN4NmdFblV2M2JkQWpRcw?oc=5",
-   "date": "2026-12-30T15:26:54.000Z",
-   "source": "Benzinga",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGJtVWpyN1IxZXZid2hzZC1CYlktblNEdG9lcS11eC1NYUpPcFlFb20zemJvb1BGUFFuNmJmZUQ0YjVBUUlLYnBuZWxoV090RFB3MFU5ZEl3eE5iUFV4Z0V1eFF0cEdzcm9EajhTd29MdnBjU0Q2S1gtU2tzbXJwYU5EQ0JPNGdXekV0eUpjYV95ZDZGbV9ZNlN4NmdFblV2M2JkQWpRcw?oc=5\" target=\"_blank\">S",
-   "score": 1,
-   "sentiment": "bull",
-   "category": "Tech",
-   "hits": [
-    "rally"
-   ],
-   "strength": 0.2
-  },
-  {
-   "title": "Wall Street ouvre sans élan avant le Nouvel an",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PT3lOdjNJemVGSzl4R2NzNnJjOVhtLXcyd0hWT0FKcDhPWUYxU1pnV1lYeGZ5SHROZ082R2Zsa3VEMUx2bTlMN3FZTzlzWWlzMGJnQlhuSEJGYXpoWXVIRmJ3?oc=5",
-   "date": "2026-12-30T15:22:45.000Z",
-   "source": "TradingView",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PT3lOdjNJemVGSzl4R2NzNnJjOVhtLXcyd0hWT0FKcDhPWUYxU1pnV1lYeGZ5SHROZ082R2Zsa3VEMUx2bTlMN3FZTzlzWWlzMGJnQlhuSEJGYXpoWXVIRmJ3?oc=5\" target=\"_blank\">Wall Street ouvre sans élan avant le Nouvel an</a> <font color=\"#6f6f6f\">TradingView</font>",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Bourse: Wall Street ouvre sans élan avant le Nouvel an",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVPaDNZTmtlOVYxNHg5OVZ4dHBIZm1WUF9mRHMzYVd6RWNKaU9uMXVxQlYtak5TRzljem1tYlptdE83dXl0MmVCQ3A0OTN4dFh4eGV4dDE2cC1kMUF3ZjUwa2R4M3EwbVJ5cG9BNXA4TzlqTkFwck5xRzZ3cXRnUzVoSWRCTjIwdEVSc21OOUdCdjJ3ZXRBN2RRMkk2WGs?oc=5",
-   "date": "2026-12-30T15:21:33.000Z",
-   "source": "Les Affaires",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVPaDNZTmtlOVYxNHg5OVZ4dHBIZm1WUF9mRHMzYVd6RWNKaU9uMXVxQlYtak5TRzljem1tYlptdE83dXl0MmVCQ3A0OTN4dFh4eGV4dDE2cC1kMUF3ZjUwa2R4M3EwbVJ5cG9BNXA4TzlqTkFwck5xRzZ3cXRnUzVoSWRCTjIwdEVSc21OOUdCdjJ3ZXRBN2RRMkk2WGs?oc=5\" target=\"_blank\">Bourse: Wall",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "FOMC minutes set to reinforce hawkish Fed expectations",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkdXUWpuMGtQNk1Jbmwzbnpod2xNbVZtbzJhdi1lUjVPLXV6SGNlUFhsTWkyeG42X0JfNm5kR3lHTkM1LXNDVERRekVSbjdzVE44enpUekR1RjROM0JuSU40OEhHR2FOTE9ON0tUUm5RUmp3clBjNHJ2SFVmZTdEaUNvSE16NTdnUmN1cTB6djZmV3lPei1aSXZJQmd6QXM0X3pCV2JKSWJTY2ZJZEZCamVaa3RNVktsaWlDUQ?oc=5",
-   "date": "2026-12-30T15:18:41.000Z",
-   "source": "www.tmgm.com",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkdXUWpuMGtQNk1Jbmwzbnpod2xNbVZtbzJhdi1lUjVPLXV6SGNlUFhsTWkyeG42X0JfNm5kR3lHTkM1LXNDVERRekVSbjdzVE44enpUekR1RjROM0JuSU40OEhHR2FOTE9ON0tUUm5RUmp3clBjNHJ2SFVmZTdEaUNvSE16NTdnUmN1cTB6djZmV3lPei1aSXZJQmd6QXM0X3pCV2JKSWJTY2ZJZEZCamVaa3RNVktsaW",
-   "score": -3,
-   "sentiment": "bear",
-   "category": "Fed / taux",
-   "hits": [
-    "hawkish"
-   ],
-   "strength": 0.6
-  },
-  {
-   "title": "Intercontinental Exchange plans futures on U.S. jobs and inflation data to rival Kalshi",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkN1pidk13M1VuVWdaYU5vbDI3SUdJV2U2bnJTTmlnOUQ0RXZDdUJaeE5henA4SmloUkZWOWZmLUVHeE1WVXVoRWVGSnpvVkh6YlRJR2VNN0dzZVBlalc1ZlZiTU1SdUJCWXVNRA?oc=5",
-   "date": "2026-12-30T15:16:54.000Z",
-   "source": "Quartz",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBkN1pidk13M1VuVWdaYU5vbDI3SUdJV2U2bnJTTmlnOUQ0RXZDdUJaeE5henA4SmloUkZWOWZmLUVHeE1WVXVoRWVGSnpvVkh6YlRJR2VNN0dzZVBlalc1ZlZiTU1SdUJCWXVNRA?oc=5\" target=\"_blank\">Intercontinental Exchange plans futures on U.S. jobs and inflation data to rival ",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "S&P 500 - Les actions à suivre mercredi: Oracle, Broadcom, NRG, SK Hynix, American Airlines, Delta Air Lines",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGRRZ0Q2QU5wSFlEb1FzWllVMF93MzFoS1pjUVJCc0J6dm9LTGI1ZmpEeXgwdER2Y2V3cFByZGJpX05fbHpWN1doUlpRU29teTA4bU9JOTN5d0l5azBRTEhYcTlPNHl3UnlUQWgzbDdGOWdfRTJzNnVjal9CWFpMeHBHeHlkaS02djd1b1d2S3dtTWxuVTlCdFoteTlvdVkwZDZmWWJaLUE0ZjhaV2NuUFZRXy0?oc=5",
-   "date": "2026-12-30T15:15:48.000Z",
-   "source": "ABC Bourse",
-   "lang": "fr",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGRRZ0Q2QU5wSFlEb1FzWllVMF93MzFoS1pjUVJCc0J6dm9LTGI1ZmpEeXgwdER2Y2V3cFByZGJpX05fbHpWN1doUlpRU29teTA4bU9JOTN5d0l5azBRTEhYcTlPNHl3UnlUQWgzbDdGOWdfRTJzNnVjal9CWFpMeHBHeHlkaS02djd1b1d2S3dtTWxuVTlCdFoteTlvdVkwZDZmWWJaLUE0ZjhaV2NuUFZRXy0?oc=5\" ",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Tech",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Nvidia Stock Slips Below $139 as China Chip Law Nears and Investors Question Its Grip on the AI Market",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckhKN1poR3cxV0VhU2lZTDBvMC1URWdaaFljM1AyakZXYXJxeUg3RGxGUmprQVZBS3FWVGwzSVFqYmVQUXlSZW40NENTbDc3TmFtYzU4aU1Zcy1MYjMyd3c1X2FaVGUzMHo3anFFWkd0MjR2R05aYzZKalBVSWV1Q2tIVkpJd1VJU1RYcGRR?oc=5",
-   "date": "2026-12-30T15:15:40.000Z",
-   "source": "International Business Times Australia",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPckhKN1poR3cxV0VhU2lZTDBvMC1URWdaaFljM1AyakZXYXJxeUg3RGxGUmprQVZBS3FWVGwzSVFqYmVQUXlSZW40NENTbDc3TmFtYzU4aU1Zcy1MYjMyd3c1X2FaVGUzMHo3anFFWkd0MjR2R05aYzZKalBVSWV1Q2tIVkpJd1VJU1RYcGRR?oc=5\" target=\"_blank\">Nvidia Stock Slips Below $139 as Ch",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Géopolitique",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "ICE to Launch Macro Economic Futures on US Jobs, Inflation",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUm1MSG81VGFtaHc1Vk45S1VmV2p3ZUx6bnFQSEkzU1h6cmhMTHUtejJEaEo2aEFMUXh6ZzU3ZHBpRHJaY2lodFU5b2tJWWRpWHdRQkJ4cEZCNE43UUhyNTg3ekdzX3hWcl9zU1B2NW5LaXBjVWh2bDk3Mi1vSTlmNGF0SzVtWERSc1loaUhPRGtGdWZDZWV5LWpjVEM?oc=5",
-   "date": "2026-12-30T15:10:47.000Z",
-   "source": "GuruFocus",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNUm1MSG81VGFtaHc1Vk45S1VmV2p3ZUx6bnFQSEkzU1h6cmhMTHUtejJEaEo2aEFMUXh6ZzU3ZHBpRHJaY2lodFU5b2tJWWRpWHdRQkJ4cEZCNE43UUhyNTg3ekdzX3hWcl9zU1B2NW5LaXBjVWh2bDk3Mi1vSTlmNGF0SzVtWERSc1loaUhPRGtGdWZDZWV5LWpjVEM?oc=5\" target=\"_blank\">ICE to Launch Ma",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Inflation",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "Fed to publish details of its latest meeting as markets look for signals on the future of interest rates",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmdYZm10aHQzV2VyZ1h1Ql9YYTd3SnByLTg1UjdYSFgwUVhDNHliZTNKS0FTbE91dnA3YnFxUWFwMWZOWDRxSHJvWXJncG16dHNZU0Ytc3JvX2d6SDh3NjhvZXEtTFZwTDVmN0U3MTZOWVdYRV84T00xUWFpYU8zeF85eEFvcDE3N29ZOUktOGo1aE1LVms1aW1oOGhpRUhlX0loSXJlT1FaeGRjbjdWRllVMjZmaWdEOTByS1dlRGpBZDhEY3RFZ1hKeU9YZ01zYTNrNzIxUGtBeFdXQ2k1S1Nwa2NheThHaTJuVVM0ejRzdzdP?oc=5",
-   "date": "2026-12-30T15:10:36.000Z",
-   "source": "WEEX",
-   "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmdYZm10aHQzV2VyZ1h1Ql9YYTd3SnByLTg1UjdYSFgwUVhDNHliZTNKS0FTbE91dnA3YnFxUWFwMWZOWDRxSHJvWXJncG16dHNZU0Ytc3JvX2d6SDh3NjhvZXEtTFZwTDVmN0U3MTZOWVdYRV84T00xUWFpYU8zeF85eEFvcDE3N29ZOUktOGo1aE1LVms1aW1oOGhpRUhlX0loSXJlT1FaeGRjbjdWRllVMjZmaWdEOT",
-   "score": 0,
-   "sentiment": "neutral",
-   "category": "Fed / taux",
-   "hits": [],
-   "strength": 0
-  },
-  {
-   "title": "The S&P 500 just formed a death cross. History says don't freak out.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUM5ZkM1WXRJM2VPQW8ycUhWNjJNakc1TERmY2lXWWlsWnBxV3JiRGUyTnN2NERZNUVGNnVXeTFiVnVHNzU0X2NuVVZnOExkSlFQRmxSMHI5LXIxeHpaVmdlVUtvNWpTbEhnaXZHaHA1cmFaaXZ6YTF6WTBoLUEwS0dVNTZ6MFFGTHA4aXFPSWJIVUZBalUyOS1SQkR6dnlWQjk3aUx6RDBtQnZ2dko2RA?oc=5",
-   "date": "2026-12-30T15:09:46.000Z",
+   "title": "Australian Stock Market Today: ASX 200 Futures Slip On Higher US Yield Pressure",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjlyMHhqV0UyRWZub1cxVm1GU2xKRlNqalJGcnRIVW5GSS1QMmVZWW5QZnVRZTZvbm5ZUGE5LWhwZFl5UGRLSmFLd3EtWWU0aHVJMVVScXFmUVdMaHBVcUZVemZpRW5IQTVKSzNKRWtDcklfUUpPZ19YN2F6TGE5XzRzVWJ1WDdJUVV2Yi12VWd1YUJoZktRX1A5djB4NDg?oc=5",
+   "date": "2026-12-30T21:09:35.000Z",
    "source": "Yahoo Finance",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUM5ZkM1WXRJM2VPQW8ycUhWNjJNakc1TERmY2lXWWlsWnBxV3JiRGUyTnN2NERZNUVGNnVXeTFiVnVHNzU0X2NuVVZnOExkSlFQRmxSMHI5LXIxeHpaVmdlVUtvNWpTbEhnaXZHaHA1cmFaaXZ6YTF6WTBoLUEwS0dVNTZ6MFFGTHA4aXFPSWJIVUZBalUyOS1SQkR6dnlWQjk3aUx6RDBtQnZ2dko2RA?oc=5\" targe",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjlyMHhqV0UyRWZub1cxVm1GU2xKRlNqalJGcnRIVW5GSS1QMmVZWW5QZnVRZTZvbm5ZUGE5LWhwZFl5UGRLSmFLd3EtWWU0aHVJMVVScXFmUVdMaHBVcUZVemZpRW5IQTVKSzNKRWtDcklfUUpPZ19YN2F6TGE5XzRzVWJ1WDdJUVV2Yi12VWd1YUJoZktRX1A5djB4NDg?oc=5\" target=\"_blank\">Australian S",
+   "score": 1,
+   "sentiment": "bull",
+   "category": "Fed / taux",
+   "hits": [
+    "higher"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Wall Street termine en baisse, l'incertitude sur l'IA s'accentue",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVpUMEdfX2JrcXdDTWN3Q2Q3SlpFMzVaMDF2S0tOUl9Xb2RIMUJ1TEFHR1hTV00tWHBZdUJOZEJ6YTlRTDlQRklKNmc3Y0ZNZ1V1anRZUnlMMzdRMHMtRkJNOU1LVFB4TnhmVFc1ek81S2RVVXdTLVlyQTFINS1kQUF4Tk9iVXFLNmFDTDFVdHAySENRXzd3c0xydjFacnUxQ25xbkNpTTREbjdEMVVZbC1NMFEtbkFCbnNZQ0Fsb1pyQ1g5T2N3d1VXUjFmNF9MYk9KYUwydHjSAd4BQVVfeXFMTUdSVnp1Tm5PbmRhT2pIdkRQQVk1cmpFbldEaFhaZV9WZXlnSHBTaktJa0RRWFdzeHhXMENzcGktcGFNeFFqQ29xYmt1MjAzdm9jQXZnZnNHVTlWZjhhaWRnOUwyUUwybmxDczBqMkhVaTlIcFBySzRTU0pEVXRrVGF4Sm9NT1FVWG9QaWJQa0ZIRjdCV0pZakkxbUU1MGRyTjBGSEQyYUQ3dzVBMnRtWDRNeEtFY3pyR1o2U3BmcTJNeUR6REpNYVJkUlVwcDBUenYySG9ra1BMY0ZFdEln?oc=5",
+   "date": "2026-12-30T21:06:17.000Z",
+   "source": "Boursorama",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVpUMEdfX2JrcXdDTWN3Q2Q3SlpFMzVaMDF2S0tOUl9Xb2RIMUJ1TEFHR1hTV00tWHBZdUJOZEJ6YTlRTDlQRklKNmc3Y0ZNZ1V1anRZUnlMMzdRMHMtRkJNOU1LVFB4TnhmVFc1ek81S2RVVXdTLVlyQTFINS1kQUF4Tk9iVXFLNmFDTDFVdHAySENRXzd3c0xydjFacnUxQ25xbkNpTTREbjdEMVVZbC1NMFEtbkFCbn",
+   "score": -1,
+   "sentiment": "bear",
+   "category": "Tech",
+   "hits": [
+    "incertitude"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Wall Street : le rallye de Noël tourne au sapin",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQME1uWHlETVpLUWYxNlgzOHlFMW9nQUFhcWxaX2swMlZEUFFZQy13UWZGQ2ZUUmxGV2o0ckNHNHBURTMwajQ1eTBrT2ZxcGJHSGEtUXRhTXhMVmVNejQxbzByOWViSFVHVk9LWks5WHE5OHJ2NUhuaHNnZnFUYUpuS0V2bVNkXzZEQXVMMDBWcUNHOWVQczNaaFE1QUxydW0xaW5hVWV5YVlBUHQxUU5xdi1tS1dIcHI3VmJJUkE0RWpJWGFpMjhxUExPRlNOc1g3OXA2WHJJVzFiWllSakVqa0xyM0FxRUI4Z281WGJJX29MbEZiVXg5djZYbGZ4VHQ0bV9VX25CNVAtQQ?oc=5",
+   "date": "2026-12-30T21:06:00.000Z",
+   "source": "Bourse Direct",
+   "lang": "fr",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxQME1uWHlETVpLUWYxNlgzOHlFMW9nQUFhcWxaX2swMlZEUFFZQy13UWZGQ2ZUUmxGV2o0ckNHNHBURTMwajQ1eTBrT2ZxcGJHSGEtUXRhTXhMVmVNejQxbzByOWViSFVHVk9LWks5WHE5OHJ2NUhuaHNnZnFUYUpuS0V2bVNkXzZEQXVMMDBWcUNHOWVQczNaaFE1QUxydW0xaW5hVWV5YVlBUHQxUU5xdi1tS1dIcHI3Vm",
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
@@ -1078,27 +1122,43 @@
    "strength": 0
   },
   {
-   "title": "Hawkish Fed expectations set for support from FOMC minutes",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmlnblY3QW5oV3kwdVZtbl9HSHRMNUtvQ3hLcm02VWd5VTRNVnE1RFpEZHpJOEJEVVpCY3dPamhhUUZKQ0s4d3ZIN3J5bFhRTC1PS0hfMHVLa1E1QXpCZ3hqUU9OWGQ3VEtPQ2Q0V0tJaV9vUWJoUnBYYVpBcFkyZ2xOS0w2NDNfRU5WVWJGbl9uSUpCbHdBRnVKSkhpWTJ3SU9vY1pTU2k5c0ttT2NNeWRVTHBrU0lrbW1iNzRB?oc=5",
-   "date": "2026-12-30T15:06:36.000Z",
-   "source": "www.tmgm.com",
+   "title": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+   "date": "2026-12-30T21:05:44.000Z",
+   "source": "Bloomberg",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmlnblY3QW5oV3kwdVZtbl9HSHRMNUtvQ3hLcm02VWd5VTRNVnE1RFpEZHpJOEJEVVpCY3dPamhhUUZKQ0s4d3ZIN3J5bFhRTC1PS0hfMHVLa1E1QXpCZ3hqUU9OWGQ3VEtPQ2Q0V0tJaV9vUWJoUnBYYVpBcFkyZ2xOS0w2NDNfRU5WVWJGbl9uSUpCbHdBRnVKSkhpWTJ3SU9vY1pTU2k5c0ttT2NNeWRVTHBrU0lrbW",
-   "score": -3,
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5\" t",
+   "score": -2,
    "sentiment": "bear",
-   "category": "Fed / taux",
+   "category": "Tech",
    "hits": [
-    "hawkish"
+    "fall",
+    "worry"
    ],
-   "strength": 0.6
+   "strength": 0.4
   },
   {
-   "title": "2 high-quality S&P 500 stocks to consider buying in January",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3R0l6WlladVpvYVYta1h3Mm5TdHQ0TEJncURfX05RN0dVLUcyNmlTbE1HTWpMSnpmM2ZzekROclh0ODI0X1pZRHBfSlQ2UUhQVjlMZjFDWkIxQm44V2lTVGhGbTh5ZW5OLXdVaG5GNVBZUzBmTVNiYg?oc=5",
-   "date": "2026-12-30T15:05:49.000Z",
-   "source": "Yahoo Finance UK",
+   "title": "S&P 500 Ends 2026 5.4% Below Record; History Says Hold, Not Sell",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyam0yMVVDbFVIb3VjSk9xNlN6bk0tQ3JtUmNMWUM3MGFPNmp6UFY1SW94TXNCamphT3FWMHpla2ljdnp4MFMzWDFiMEVMN0MzeDhHd3V3eW1ZNk9XQ2FaTGFueG1CeXV4QTQtVHZUYzktbExPZEE?oc=5",
+   "date": "2026-12-30T21:05:00.000Z",
+   "source": "BigGo Finance",
    "lang": "en",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB3R0l6WlladVpvYVYta1h3Mm5TdHQ0TEJncURfX05RN0dVLUcyNmlTbE1HTWpMSnpmM2ZzekROclh0ODI0X1pZRHBfSlQ2UUhQVjlMZjFDWkIxQm44V2lTVGhGbTh5ZW5OLXdVaG5GNVBZUzBmTVNiYg?oc=5\" target=\"_blank\">2 high-quality S&P 500 stocks to consider buying in January</a> <",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAyam0yMVVDbFVIb3VjSk9xNlN6bk0tQ3JtUmNMWUM3MGFPNmp6UFY1SW94TXNCamphT3FWMHpla2ljdnp4MFMzWDFiMEVMN0MzeDhHd3V3eW1ZNk9XQ2FaTGFueG1CeXV4QTQtVHZUYzktbExPZEE?oc=5\" target=\"_blank\">S&P 500 Ends 2026 5.4% Below Record; History Says Hold, Not Sell</a>",
+   "score": 1,
+   "sentiment": "bull",
+   "category": "Tech",
+   "hits": [
+    "record"
+   ],
+   "strength": 0.2
+  },
+  {
+   "title": "Why Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRi0xdlJSX2hGaE1uVUQwLUtvelVRMkw0YXlkRURzMFR4WWNJd2tjVloxMzZwQkxxY2FRbFZiZXVDcG1Obm1rZG5xZWwzaXNCY2NISFRBQUJ6Um5LQkZPMzlZS28wSHVSTHlUSEI0YWZNVHg2U2NySFJWaTVheXF4ZU9GS0dCVV9iWXU4QnI1X193NFVpVnRrWUltWkJjaTgyTldNM2otWEg1Zw?oc=5",
+   "date": "2026-12-30T21:04:18.000Z",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRi0xdlJSX2hGaE1uVUQwLUtvelVRMkw0YXlkRURzMFR4WWNJd2tjVloxMzZwQkxxY2FRbFZiZXVDcG1Obm1rZG5xZWwzaXNCY2NISFRBQUJ6Um5LQkZPMzlZS28wSHVSTHlUSEI0YWZNVHg2U2NySFJWaTVheXF4ZU9GS0dCVV9iWXU4QnI1X193NFVpVnRrWUltWkJjaTgyTldNM2otWEg1Zw?oc=5\" target=\"_blan",
    "score": 0,
    "sentiment": "neutral",
    "category": "Tech",
